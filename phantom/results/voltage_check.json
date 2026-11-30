@@ -1,0 +1,25 @@
+{
+ "phantom_input_events": 90,
+ "spikes_off": 0,
+ "spikes_on": 90,
+ "neurons_spiking_on": [
+  720575940616103218,
+  720575940637763135
+ ],
+ "right (720575940626826288)": {
+  "mean_change_mV": -7.38,
+  "largest_drop_mV": -29.8
+ },
+ "left (720575940624600840)": {
+  "mean_change_mV": -3.83,
+  "largest_drop_mV": -12.4
+ },
+ "drives right MN9 (720575940607272649)": {
+  "mean_change_mV": 0.0,
+  "largest_drop_mV": 0.0
+ },
+ "drives left MN9 (720575940623211725)": {
+  "mean_change_mV": 0.0,
+  "largest_drop_mV": 0.0
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "brian2": "2.11.0",
+ "bias_term": true,
+ "results": [
+  {
+   "experiment": "phantom",
+   "seed": 102,
+   "spikes_authors": 98,
+   "spikes_runner": 98,
+   "neurons_active": 2,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 6.3,
+   "seconds_runner": 8.0
+  },
+  {
+   "experiment": "roundup",
+   "seed": 102,
+   "spikes_authors": 3483,
+   "spikes_runner": 3483,
+   "neurons_active": 218,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 6.3,
+   "seconds_runner": 5.5
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via silence_ids",
+   "seed": 102,
+   "spikes_authors": 3275,
+   "spikes_runner": 3275,
+   "spikes_removed_by_silencing": 208,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via cut_pairs",
+   "seed": 102,
+   "spikes_authors": 3275,
+   "spikes_runner": 3275,
+   "spikes_removed_by_silencing": 208,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "peacock",
+   "seed": 102,
+   "spikes_authors": 210054,
+   "spikes_runner": 210054,
+   "neurons_active": 8415,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 10.5,
+   "seconds_runner": 5.2
+  }
+ ]
+}

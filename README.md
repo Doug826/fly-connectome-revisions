@@ -128,6 +128,10 @@ This project adds recovery of changed neuron IDs, 30 trials per condition, and a
 A November 2026 preprint by Asis studies odour learning in a whole-brain model based on Shiu et al.'s. Its v783 validation drops connections with fewer than five synapses and flips the signs of 44 antennal-lobe neurons, reporting reproduction of 8 of 13 benchmark results. Those model changes need to be considered when comparing its results with the original. [Preprint](https://arxiv.org/abs/2611.09930)
 
 
+## Next study: Phantom
+
+I have added a [Phantom study runner](phantom/README.md) for paired trials with replayed input events, connection cuts and voltage recording. Its saved checks compare it spike for spike with the authors' code. The voltage check measures Phantom's effect on Scapula in the silent model; it is a check of the runner, not a test of whether that pathway explains feeding. The circuit-state experiments are the next stage.
+
 ## Repository contents
 
 ```text
