@@ -1,0 +1,418 @@
+{
+ "score_definition": "syn(T->X) * syn(X->P) * syn(P->MN9 left+right); X inhibitory, P excitatory",
+ "phantom_score": 31793642.0,
+ "inhibitory_screen_types": 49,
+ "lab_negative_inhibitory_types": 44,
+ "lab_negative_types_scoring_above_phantom": 7,
+ "control_panel_skipped_for_overlap": [
+  {
+   "cell_type": "nori",
+   "overlaps": [
+    720575940616851030,
+    720575940630670454,
+    720575940630679801
+   ]
+  }
+ ],
+ "control_panel": [
+  {
+   "cell_type": "pleco",
+   "ids": [
+    720575940615583647,
+    720575940611502286
+   ],
+   "n_listed": 2,
+   "n_in_v783": 2,
+   "score_relative_to_phantom": 2.18
+  },
+  {
+   "cell_type": "tundra",
+   "ids": [
+    720575940621573542,
+    720575940621538142
+   ],
+   "n_listed": 2,
+   "n_in_v783": 2,
+   "score_relative_to_phantom": 1.76
+  },
+  {
+   "cell_type": "genie",
+   "ids": [
+    720575940626179614,
+    720575940636029807,
+    720575940615323298,
+    720575940627366675
+   ],
+   "n_listed": 4,
+   "n_in_v783": 4,
+   "score_relative_to_phantom": 1.74
+  },
+  {
+   "cell_type": "handle",
+   "ids": [
+    720575940634726113,
+    720575940620879476,
+    720575940628306114,
+    720575940629592567
+   ],
+   "n_listed": 4,
+   "n_in_v783": 4,
+   "score_relative_to_phantom": 1.73
+  },
+  {
+   "cell_type": "oink",
+   "ids": [
+    720575940633571020,
+    720575940633156799,
+    720575940616851030,
+    720575940635613358,
+    720575940630670454,
+    720575940626348106,
+    720575940630679801,
+    720575940613222195,
+    720575940626376600
+   ],
+   "n_listed": 9,
+   "n_in_v783": 9,
+   "score_relative_to_phantom": 1.68
+  },
+  {
+   "cell_type": "cradle",
+   "ids": [
+    720575940620979638,
+    720575940625716357
+   ],
+   "n_listed": 2,
+   "n_in_v783": 2,
+   "score_relative_to_phantom": 1.28
+  },
+  {
+   "cell_type": "buddy",
+   "ids": [
+    720575940626961241,
+    720575940618028125,
+    720575940647010356
+   ],
+   "n_listed": 3,
+   "n_in_v783": 3,
+   "score_relative_to_phantom": 0.95
+  },
+  {
+   "cell_type": "moor",
+   "ids": [
+    720575940635574958,
+    720575940611849826
+   ],
+   "n_listed": 2,
+   "n_in_v783": 2,
+   "score_relative_to_phantom": 0.81
+  }
+ ],
+ "phantom_routes_top5": [
+  {
+   "cell_type": "CB0219",
+   "share": 0.515,
+   "neurons": [
+    720575940624600840,
+    720575940626826288
+   ]
+  },
+  {
+   "cell_type": "CB0891",
+   "share": 0.199,
+   "neurons": [
+    720575940607162754,
+    720575940630691958
+   ]
+  },
+  {
+   "cell_type": "CB0620",
+   "share": 0.161,
+   "neurons": [
+    720575940620982437,
+    720575940630991311
+   ]
+  },
+  {
+   "cell_type": "CB0250",
+   "share": 0.065,
+   "neurons": [
+    720575940614736290,
+    720575940619042427
+   ]
+  },
+  {
+   "cell_type": "untyped_720575940628815381",
+   "share": 0.015,
+   "neurons": [
+    720575940628815381
+   ]
+  }
+ ],
+ "tentacular_ids": [
+  720575940620673985,
+  720575940621399899
+ ],
+ "tentacular_routes_top5": [
+  {
+   "cell_type": "CB0786",
+   "share": 0.581,
+   "neurons": [
+    720575940616038294,
+    720575940629564688
+   ]
+  },
+  {
+   "cell_type": "CB0733",
+   "share": 0.176,
+   "neurons": [
+    720575940619898526,
+    720575940626860421
+   ]
+  },
+  {
+   "cell_type": "CB0022",
+   "share": 0.041,
+   "neurons": [
+    720575940620353300,
+    720575940626960536
+   ]
+  },
+  {
+   "cell_type": "CB0896",
+   "share": 0.031,
+   "neurons": [
+    720575940608498780,
+    720575940626626597
+   ]
+  },
+  {
+   "cell_type": "CB0503",
+   "share": 0.022,
+   "neurons": [
+    720575940613154582,
+    720575940626528252
+   ]
+  }
+ ],
+ "sham": {
+  "rule": "inhibitory, central, not in the screen, no path of 3 steps or fewer (edges of 5+ synapses) to Scapula, Roundup, CB0493, DNge080 or MN9; closest output size to each Phantom neuron",
+  "neurons": [
+   720575940628014488,
+   720575940608207317
+  ],
+  "output_synapses": [
+   1126,
+   1053
+  ],
+  "phantom_output_synapses": [
+   1126,
+   1053
+  ],
+  "candidates": 3435,
+  "neurons_within_3_steps": 38945,
+  "cell_types": [
+   "ER4d",
+   "FB2H_b"
+  ]
+ },
+ "bias": {
+  "no_bias_classes": [
+   "sensory",
+   "sensory_ascending",
+   "motor",
+   "optic"
+  ],
+  "neurons_biased": 44066,
+  "neurons_not_biased": 94573,
+  "calibration_groups": 8645,
+  "untyped_neurons_as_own_group": 318
+ },
+ "screen_types_with_missing_v783_ids": [
+  {
+   "cell_type": "aDT6",
+   "n_listed": 11,
+   "n_in_v783": 10
+  },
+  {
+   "cell_type": "aSG1",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "aster",
+   "n_listed": 4,
+   "n_in_v783": 3
+  },
+  {
+   "cell_type": "Asteroid",
+   "n_listed": 3,
+   "n_in_v783": 2
+  },
+  {
+   "cell_type": "bamboo",
+   "n_listed": 2,
+   "n_in_v783": 0
+  },
+  {
+   "cell_type": "basket",
+   "n_listed": 15,
+   "n_in_v783": 13
+  },
+  {
+   "cell_type": "brontosaraus",
+   "n_listed": 12,
+   "n_in_v783": 11
+  },
+  {
+   "cell_type": "damsel",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "doublescoop",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "earmuff",
+   "n_listed": 4,
+   "n_in_v783": 3
+  },
+  {
+   "cell_type": "gallinule",
+   "n_listed": 10,
+   "n_in_v783": 0
+  },
+  {
+   "cell_type": "gazebo",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "good_dog",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "horseshoe",
+   "n_listed": 9,
+   "n_in_v783": 8
+  },
+  {
+   "cell_type": "hound",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "justice",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "landslide",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "mandala",
+   "n_listed": 10,
+   "n_in_v783": 9
+  },
+  {
+   "cell_type": "meteor",
+   "n_listed": 2,
+   "n_in_v783": 0
+  },
+  {
+   "cell_type": "mime",
+   "n_listed": 14,
+   "n_in_v783": 13
+  },
+  {
+   "cell_type": "mist",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "mute",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "oval",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "peafowl",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "pSG1",
+   "n_listed": 6,
+   "n_in_v783": 4
+  },
+  {
+   "cell_type": "rocket",
+   "n_listed": 18,
+   "n_in_v783": 12
+  },
+  {
+   "cell_type": "ruby",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "Salivary_MN13",
+   "n_listed": 2,
+   "n_in_v783": 0
+  },
+  {
+   "cell_type": "shark",
+   "n_listed": 4,
+   "n_in_v783": 3
+  },
+  {
+   "cell_type": "spray",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "TH_VUM",
+   "n_listed": 1,
+   "n_in_v783": 0
+  },
+  {
+   "cell_type": "tinctoria",
+   "n_listed": 4,
+   "n_in_v783": 3
+  },
+  {
+   "cell_type": "TPN4",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "turner",
+   "n_listed": 2,
+   "n_in_v783": 1
+  },
+  {
+   "cell_type": "vice",
+   "n_listed": 6,
+   "n_in_v783": 5
+  },
+  {
+   "cell_type": "weaver",
+   "n_listed": 13,
+   "n_in_v783": 11
+  },
+  {
+   "cell_type": "web",
+   "n_listed": 6,
+   "n_in_v783": 4
+  }
+ ]
+}
