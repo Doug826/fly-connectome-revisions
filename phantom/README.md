@@ -37,3 +37,13 @@ The checks require the authors' repository at commit 91bdd1e, including `model.p
         --con Drosophila_brain_model/Connectivity_783.parquet
 
 `check_runner.py` takes about 5 minutes for 3 seeds and prints `ALL IDENTICAL` when every comparison matches.
+
+## Circuit state (bias, noise, starting voltages)
+
+`state.py` implements STAGE1.md sections 3 and 9: the biased set and calibration groups (44,066 neurons in 8,645 groups; the 14 biased neurons missing from the annotations are kept as biased, each in its own group, as in `wiring_choices.py`), starting voltages from `default_rng([seed, 0])`, background noise events from `default_rng([seed, 1])` and 50 Hz input trains from `default_rng([seed, 2, ID mod 2^32])`. Poisson streams are made per 0.1 ms step with probability rate x dt, like Brian's `PoissonInput`; an event at step k lands at time k x dt. Input trains run from 0.5 s to 1.5 s (section 5). The runner takes the noise events through a second spike generator (`Runner(..., noise_ids=...)`, off by default) whose synapses add +1 mV or -1 mV to v.
+
+With the state code added, `check_runner.py` still gives 15 of 15 identical, with and without the bias term (`results/runner_check_after_state.json`, `results/runner_check_bias_after_state.json`). `check_state.py` checks the helpers and the noise path (`results/state_check.json`):
+
+    python phantom/check_state.py --comp Drosophila_brain_model/Completeness_783.csv \
+        --con Drosophila_brain_model/Connectivity_783.parquet \
+        --annot PATH/Supplemental_file1_neuron_annotations.tsv
