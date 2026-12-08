@@ -1,5 +1,7 @@
 # Phantom study: runner (phase 1)
 
+The Stage 1 plan was pre-registered before calibration and confirmatory runs, with earlier pilot and runner checks disclosed in the plan. [Archived plan](https://doi.org/10.5281/zenodo.24973937)
+
 I am testing whether Phantom raises MN9 activity through Scapula when the circuit is in a state where that route can work. This first phase adds a runner for the paired experiments and checks it against the authors' model.
 
 ## Runner and checks
