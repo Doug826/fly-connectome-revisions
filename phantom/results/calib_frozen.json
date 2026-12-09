@@ -1,0 +1,7766 @@
+{
+ "note": "Stage 1 calibration on the frozen settings (official outcome run)",
+ "rule": "phantom/exploratory/FROZEN_CALIBRATION_RULE.md",
+ "settings": {
+  "per_round": 8,
+  "gain_start": 0.3,
+  "gain_min": 0.1,
+  "gain_max": 0.5,
+  "max_step_mV": 1.0,
+  "backoff_mV": 0.5,
+  "budget_min": 45.0,
+  "validate_after_min": 40.0,
+  "bias_limits_mV": [
+   0,
+   15.0
+  ],
+  "start_bias_mV": 0.0,
+  "comp": "/home/claude/ext/shiu_wt/Completeness_783.csv",
+  "con": "/home/claude/ext/shiu_wt/Connectivity_783.parquet",
+  "annot": "/home/claude/ext/annot/supplemental_files/Supplemental_file1_neuron_annotations.tsv"
+ },
+ "group_order": "numpy.unique of group labels of the biased set",
+ "states": {
+  "2Hz": {
+   "target_Hz": 2.0,
+   "rounds": [
+    {
+     "round": 0,
+     "seeds": [
+      4001,
+      4002,
+      4003,
+      4004,
+      4005,
+      4006,
+      4007,
+      4008
+     ],
+     "gain": 0.3,
+     "trial_mean_biased_Hz": [
+      10.6197,
+      10.6178,
+      10.5991,
+      0.0,
+      0.0253,
+      10.5847,
+      10.5977,
+      0.0
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4001,
+      4002,
+      4003,
+      4006,
+      4007
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.0333136658648391,
+      "mean_rate_biased_Hz": 6.630537148822222,
+      "groups_in_band": 308,
+      "groups_low": 6844,
+      "groups_high": 1493,
+      "neurons_low": 33686,
+      "neurons_high": 8912
+     },
+     "bias_before": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0025643353152090048,
+      "mean_rate_biased_Hz": 0.008441882630599555,
+      "groups_in_band": 52,
+      "groups_low": 8593,
+      "groups_high": 0,
+      "neurons_low": 43953,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4001,
+       "groups": 762,
+       "neurons": 6523
+      },
+      {
+       "seed": 4002,
+       "groups": 763,
+       "neurons": 6528
+      },
+      {
+       "seed": 4003,
+       "groups": 765,
+       "neurons": 6534
+      },
+      {
+       "seed": 4006,
+       "groups": 759,
+       "neurons": 6518
+      },
+      {
+       "seed": 4007,
+       "groups": 752,
+       "neurons": 6505
+      }
+     ],
+     "elapsed_s": 110.71601510047913
+    },
+    {
+     "round": 1,
+     "seeds": [
+      4009,
+      4010,
+      4011,
+      4012,
+      4013,
+      4014,
+      4015,
+      4016
+     ],
+     "gain": 0.24,
+     "trial_mean_biased_Hz": [
+      10.6104,
+      10.624,
+      0.0001,
+      10.608,
+      10.6064,
+      10.5889,
+      10.6276,
+      10.6132
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4009,
+      4010,
+      4012,
+      4013,
+      4014,
+      4015,
+      4016
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.04025779512549358,
+      "mean_rate_biased_Hz": 9.284831275813552,
+      "groups_in_band": 306,
+      "groups_low": 6736,
+      "groups_high": 1603,
+      "neurons_low": 32917,
+      "neurons_high": 9375
+     },
+     "bias_before": {
+      "mean": 0.5282587516222166,
+      "min": 0.0,
+      "max": 0.6238324625039507
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4009,
+       "groups": 749,
+       "neurons": 6507
+      },
+      {
+       "seed": 4010,
+       "groups": 756,
+       "neurons": 6519
+      },
+      {
+       "seed": 4012,
+       "groups": 740,
+       "neurons": 6493
+      },
+      {
+       "seed": 4013,
+       "groups": 755,
+       "neurons": 6522
+      },
+      {
+       "seed": 4014,
+       "groups": 757,
+       "neurons": 6525
+      },
+      {
+       "seed": 4015,
+       "groups": 750,
+       "neurons": 6528
+      },
+      {
+       "seed": 4016,
+       "groups": 746,
+       "neurons": 6506
+      }
+     ],
+     "elapsed_s": 226.90343594551086
+    },
+    {
+     "round": 2,
+     "seeds": [
+      4017,
+      4018,
+      4019,
+      4020,
+      4021,
+      4022,
+      4023,
+      4024
+     ],
+     "gain": 0.192,
+     "trial_mean_biased_Hz": [
+      10.633,
+      0.0001,
+      0.0001,
+      10.6445,
+      10.6053,
+      10.5905,
+      10.6228,
+      0.0001
+     ],
+     "trial_runaway": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4017,
+      4020,
+      4021,
+      4022,
+      4023
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.043026369536604187,
+      "mean_rate_biased_Hz": 6.637047270004085,
+      "groups_in_band": 355,
+      "groups_low": 6797,
+      "groups_high": 1493,
+      "neurons_low": 33241,
+      "neurons_high": 8929
+     },
+     "bias_before": {
+      "mean": 0.5269963063997003,
+      "min": 0.0,
+      "max": 0.6238324625039507
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0,
+      "mean_rate_biased_Hz": 9.077293151182318e-05,
+      "groups_in_band": 0,
+      "groups_low": 8645,
+      "groups_high": 0,
+      "neurons_low": 44066,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4017,
+       "groups": 746,
+       "neurons": 6479
+      },
+      {
+       "seed": 4020,
+       "groups": 739,
+       "neurons": 6476
+      },
+      {
+       "seed": 4021,
+       "groups": 740,
+       "neurons": 6462
+      },
+      {
+       "seed": 4022,
+       "groups": 742,
+       "neurons": 6481
+      },
+      {
+       "seed": 4023,
+       "groups": 738,
+       "neurons": 6432
+      }
+     ],
+     "elapsed_s": 327.8720941543579
+    },
+    {
+     "round": 3,
+     "seeds": [
+      4025,
+      4026,
+      4027,
+      4028,
+      4029,
+      4030,
+      4031,
+      4032
+     ],
+     "gain": 0.15360000000000001,
+     "trial_mean_biased_Hz": [
+      0.0466,
+      10.6187,
+      0.0008,
+      10.6374,
+      10.6037,
+      10.6228,
+      10.5959,
+      10.6161
+     ],
+     "trial_runaway": [
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4026,
+      4028,
+      4029,
+      4030,
+      4031,
+      4032
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.04500068079698634,
+      "mean_rate_biased_Hz": 7.967752916080425,
+      "groups_in_band": 373,
+      "groups_low": 6699,
+      "groups_high": 1573,
+      "neurons_low": 32820,
+      "neurons_high": 9263
+     },
+     "bias_before": {
+      "mean": 0.8666880025342134,
+      "min": 0.0,
+      "max": 1.0230852385064793
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.001089275178141878,
+      "mean_rate_biased_Hz": 0.023691735124585847,
+      "groups_in_band": 13,
+      "groups_low": 8613,
+      "groups_high": 19,
+      "neurons_low": 43976,
+      "neurons_high": 42
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4026,
+       "groups": 739,
+       "neurons": 6497
+      },
+      {
+       "seed": 4028,
+       "groups": 744,
+       "neurons": 6493
+      },
+      {
+       "seed": 4029,
+       "groups": 739,
+       "neurons": 6505
+      },
+      {
+       "seed": 4030,
+       "groups": 745,
+       "neurons": 6510
+      },
+      {
+       "seed": 4031,
+       "groups": 740,
+       "neurons": 6477
+      },
+      {
+       "seed": 4032,
+       "groups": 738,
+       "neurons": 6517
+      }
+     ],
+     "elapsed_s": 430.9461603164673
+    },
+    {
+     "round": 4,
+     "seeds": [
+      4033,
+      4034,
+      4035,
+      4036,
+      4037,
+      4038,
+      4039,
+      4040
+     ],
+     "gain": 0.12288000000000002,
+     "trial_mean_biased_Hz": [
+      10.604,
+      0.0014,
+      10.6243,
+      10.631,
+      10.5895,
+      10.6163,
+      0.0009,
+      10.61
+     ],
+     "trial_runaway": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "runaway_seeds": [
+      4033,
+      4035,
+      4036,
+      4037,
+      4038,
+      4040
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.05024281759179413,
+      "mean_rate_biased_Hz": 7.959671288521763,
+      "groups_in_band": 423,
+      "groups_low": 6679,
+      "groups_high": 1543,
+      "neurons_low": 32687,
+      "neurons_high": 9165
+     },
+     "bias_before": {
+      "mean": 1.1345245230492782,
+      "min": 0.0,
+      "max": 1.342487459308502
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0,
+      "mean_rate_biased_Hz": 0.0011346616438977896,
+      "groups_in_band": 0,
+      "groups_low": 8645,
+      "groups_high": 0,
+      "neurons_low": 44066,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4033,
+       "groups": 723,
+       "neurons": 6422
+      },
+      {
+       "seed": 4035,
+       "groups": 730,
+       "neurons": 6438
+      },
+      {
+       "seed": 4036,
+       "groups": 719,
+       "neurons": 6414
+      },
+      {
+       "seed": 4037,
+       "groups": 719,
+       "neurons": 6372
+      },
+      {
+       "seed": 4038,
+       "groups": 724,
+       "neurons": 6411
+      },
+      {
+       "seed": 4040,
+       "groups": 720,
+       "neurons": 6419
+      }
+     ],
+     "elapsed_s": 534.2465298175812
+    },
+    {
+     "round": 5,
+     "seeds": [
+      4041,
+      4042,
+      4043,
+      4044,
+      4045,
+      4046,
+      4047,
+      4048
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6259,
+      10.6155,
+      0.0017,
+      10.6335,
+      10.6408,
+      10.6047,
+      10.6367,
+      10.6474
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4041,
+      4042,
+      4044,
+      4045,
+      4046,
+      4047,
+      4048
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.05087822811237689,
+      "mean_rate_biased_Hz": 9.300787455180865,
+      "groups_in_band": 428,
+      "groups_low": 6582,
+      "groups_high": 1635,
+      "neurons_low": 32333,
+      "neurons_high": 9491
+     },
+     "bias_before": {
+      "mean": 1.350641787163835,
+      "min": 0.0,
+      "max": 1.5980092359501203
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4041,
+       "groups": 716,
+       "neurons": 6432
+      },
+      {
+       "seed": 4042,
+       "groups": 717,
+       "neurons": 6401
+      },
+      {
+       "seed": 4044,
+       "groups": 715,
+       "neurons": 6377
+      },
+      {
+       "seed": 4045,
+       "groups": 713,
+       "neurons": 6408
+      },
+      {
+       "seed": 4046,
+       "groups": 711,
+       "neurons": 6378
+      },
+      {
+       "seed": 4047,
+       "groups": 714,
+       "neurons": 6391
+      },
+      {
+       "seed": 4048,
+       "groups": 717,
+       "neurons": 6404
+      }
+     ],
+     "elapsed_s": 642.8541805744171
+    },
+    {
+     "round": 6,
+     "seeds": [
+      4049,
+      4050,
+      4051,
+      4052,
+      4053,
+      4054,
+      4055,
+      4056
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6269,
+      10.6096,
+      10.613,
+      0.0023,
+      10.6284,
+      10.5906,
+      10.6005,
+      0.0024
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4049,
+      4050,
+      4051,
+      4053,
+      4054,
+      4055
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.05528071529070031,
+      "mean_rate_biased_Hz": 7.9592089139018745,
+      "groups_in_band": 476,
+      "groups_low": 6638,
+      "groups_high": 1531,
+      "neurons_low": 32515,
+      "neurons_high": 9115
+     },
+     "bias_before": {
+      "mean": 1.3489198053303983,
+      "min": 0.0,
+      "max": 1.5980092359501203
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0,
+      "mean_rate_biased_Hz": 0.0023487496028684247,
+      "groups_in_band": 0,
+      "groups_low": 8645,
+      "groups_high": 0,
+      "neurons_low": 44066,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4049,
+       "groups": 706,
+       "neurons": 6360
+      },
+      {
+       "seed": 4050,
+       "groups": 706,
+       "neurons": 6363
+      },
+      {
+       "seed": 4051,
+       "groups": 705,
+       "neurons": 6325
+      },
+      {
+       "seed": 4053,
+       "groups": 715,
+       "neurons": 6379
+      },
+      {
+       "seed": 4054,
+       "groups": 700,
+       "neurons": 6340
+      },
+      {
+       "seed": 4055,
+       "groups": 704,
+       "neurons": 6344
+      }
+     ],
+     "elapsed_s": 738.3390727043152
+    },
+    {
+     "round": 7,
+     "seeds": [
+      4057,
+      4058,
+      4059,
+      4060,
+      4061,
+      4062,
+      4063,
+      4064
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6697,
+      0.0156,
+      10.6754,
+      0.0049,
+      10.6426,
+      10.6757,
+      0.0108,
+      10.6469
+     ],
+     "trial_runaway": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+     ],
+     "runaway_seeds": [
+      4057,
+      4059,
+      4061,
+      4062,
+      4064
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.06286025507193754,
+      "mean_rate_biased_Hz": 6.667697317659874,
+      "groups_in_band": 568,
+      "groups_low": 6581,
+      "groups_high": 1496,
+      "neurons_low": 32362,
+      "neurons_high": 8934
+     },
+     "bias_before": {
+      "mean": 1.5253785608549761,
+      "min": 0.0,
+      "max": 1.805953390118104
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0003177052602913811,
+      "mean_rate_biased_Hz": 0.01041619389098171,
+      "groups_in_band": 7,
+      "groups_low": 8638,
+      "groups_high": 0,
+      "neurons_low": 44052,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4057,
+       "groups": 713,
+       "neurons": 6389
+      },
+      {
+       "seed": 4059,
+       "groups": 722,
+       "neurons": 6414
+      },
+      {
+       "seed": 4061,
+       "groups": 713,
+       "neurons": 6349
+      },
+      {
+       "seed": 4062,
+       "groups": 715,
+       "neurons": 6397
+      },
+      {
+       "seed": 4064,
+       "groups": 706,
+       "neurons": 6345
+      }
+     ],
+     "elapsed_s": 832.5000858306885
+    },
+    {
+     "round": 8,
+     "seeds": [
+      4065,
+      4066,
+      4067,
+      4068,
+      4069,
+      4070,
+      4071,
+      4072
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.7064,
+      10.6474,
+      0.032,
+      10.6666,
+      0.0174,
+      10.6637,
+      10.6929,
+      10.6388
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4065,
+      4066,
+      4068,
+      4070,
+      4071,
+      4072
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.06115826260609086,
+      "mean_rate_biased_Hz": 8.008152543911406,
+      "groups_in_band": 573,
+      "groups_low": 6496,
+      "groups_high": 1576,
+      "neurons_low": 32087,
+      "neurons_high": 9284
+     },
+     "bias_before": {
+      "mean": 1.6980126275277505,
+      "min": 0.0,
+      "max": 2.0138975442860874
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.006876049562020606,
+      "mean_rate_biased_Hz": 0.024678890754776927,
+      "groups_in_band": 140,
+      "groups_low": 8501,
+      "groups_high": 4,
+      "neurons_low": 43756,
+      "neurons_high": 7
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4065,
+       "groups": 735,
+       "neurons": 6423
+      },
+      {
+       "seed": 4066,
+       "groups": 704,
+       "neurons": 6327
+      },
+      {
+       "seed": 4068,
+       "groups": 703,
+       "neurons": 6337
+      },
+      {
+       "seed": 4070,
+       "groups": 705,
+       "neurons": 6362
+      },
+      {
+       "seed": 4071,
+       "groups": 715,
+       "neurons": 6373
+      },
+      {
+       "seed": 4072,
+       "groups": 702,
+       "neurons": 6335
+      }
+     ],
+     "elapsed_s": 934.2958590984344
+    },
+    {
+     "round": 9,
+     "seeds": [
+      4073,
+      4074,
+      4075,
+      4076,
+      4077,
+      4078,
+      4079,
+      4080
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6535,
+      10.6158,
+      10.6605,
+      10.6611,
+      10.6825,
+      10.6457,
+      10.6585,
+      0.0287
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4073,
+      4074,
+      4075,
+      4076,
+      4077,
+      4078,
+      4079
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.06617346707211909,
+      "mean_rate_biased_Hz": 9.325781214541824,
+      "groups_in_band": 519,
+      "groups_low": 6489,
+      "groups_high": 1637,
+      "neurons_low": 31598,
+      "neurons_high": 9552
+     },
+     "bias_before": {
+      "mean": 1.8681476431363353,
+      "min": 0.0,
+      "max": 2.221841698454071
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4073,
+       "groups": 697,
+       "neurons": 6342
+      },
+      {
+       "seed": 4074,
+       "groups": 693,
+       "neurons": 6319
+      },
+      {
+       "seed": 4075,
+       "groups": 704,
+       "neurons": 6373
+      },
+      {
+       "seed": 4076,
+       "groups": 696,
+       "neurons": 6316
+      },
+      {
+       "seed": 4077,
+       "groups": 700,
+       "neurons": 6329
+      },
+      {
+       "seed": 4078,
+       "groups": 701,
+       "neurons": 6344
+      },
+      {
+       "seed": 4079,
+       "groups": 703,
+       "neurons": 6369
+      }
+     ],
+     "elapsed_s": 1034.1951081752777
+    },
+    {
+     "round": 10,
+     "seeds": [
+      4081,
+      4082,
+      4083,
+      4084,
+      4085,
+      4086,
+      4087,
+      4088
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      0.0182,
+      0.0174,
+      10.6397,
+      0.0127,
+      10.6506,
+      10.6593,
+      0.0209,
+      10.6456
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+     ],
+     "runaway_seeds": [
+      4083,
+      4085,
+      4086,
+      4088
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.06120364907184678,
+      "mean_rate_biased_Hz": 5.333071415603867,
+      "groups_in_band": 564,
+      "groups_low": 6666,
+      "groups_high": 1415,
+      "neurons_low": 32680,
+      "neurons_high": 8689
+     },
+     "bias_before": {
+      "mean": 1.8652919645899033,
+      "min": 0.0,
+      "max": 2.221841698454071
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.000658103753460718,
+      "mean_rate_biased_Hz": 0.017309263377660783,
+      "groups_in_band": 14,
+      "groups_low": 8631,
+      "groups_high": 0,
+      "neurons_low": 44037,
+      "neurons_high": 0
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4083,
+       "groups": 691,
+       "neurons": 6294
+      },
+      {
+       "seed": 4085,
+       "groups": 695,
+       "neurons": 6331
+      },
+      {
+       "seed": 4086,
+       "groups": 693,
+       "neurons": 6297
+      },
+      {
+       "seed": 4088,
+       "groups": 697,
+       "neurons": 6319
+      }
+     ],
+     "elapsed_s": 1137.0891716480255
+    },
+    {
+     "round": 11,
+     "seeds": [
+      4089,
+      4090,
+      4091,
+      4092,
+      4093,
+      4094,
+      4095,
+      4096
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6497,
+      10.6807,
+      0.034,
+      10.678,
+      0.0534,
+      10.6871,
+      10.6535,
+      0.046
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4089,
+      4090,
+      4092,
+      4094,
+      4095
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.06937321290791086,
+      "mean_rate_biased_Hz": 6.685312939681387,
+      "groups_in_band": 657,
+      "groups_low": 6497,
+      "groups_high": 1491,
+      "neurons_low": 32070,
+      "neurons_high": 8939
+     },
+     "bias_before": {
+      "mean": 2.037188355405725,
+      "min": 0.0,
+      "max": 2.4297858526220546
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.007965324740162483,
+      "mean_rate_biased_Hz": 0.044471172029834034,
+      "groups_in_band": 162,
+      "groups_low": 8477,
+      "groups_high": 6,
+      "neurons_low": 43704,
+      "neurons_high": 11
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4089,
+       "groups": 690,
+       "neurons": 6348
+      },
+      {
+       "seed": 4090,
+       "groups": 697,
+       "neurons": 6320
+      },
+      {
+       "seed": 4092,
+       "groups": 696,
+       "neurons": 6337
+      },
+      {
+       "seed": 4094,
+       "groups": 700,
+       "neurons": 6353
+      },
+      {
+       "seed": 4095,
+       "groups": 698,
+       "neurons": 6368
+      }
+     ],
+     "elapsed_s": 1232.5607073307037
+    },
+    {
+     "round": 12,
+     "seeds": [
+      4097,
+      4098,
+      4099,
+      4100,
+      4101,
+      4102,
+      4103,
+      4104
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.68,
+      10.6998,
+      10.728,
+      10.7209,
+      10.6996,
+      10.7135,
+      10.7078,
+      10.6909
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4097,
+      4098,
+      4099,
+      4100,
+      4101,
+      4102,
+      4103,
+      4104
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.07168792266146236,
+      "mean_rate_biased_Hz": 10.705053215631098,
+      "groups_in_band": 590,
+      "groups_low": 6308,
+      "groups_high": 1747,
+      "neurons_low": 30970,
+      "neurons_high": 9937
+     },
+     "bias_before": {
+      "mean": 2.202380394165975,
+      "min": 0.0,
+      "max": 2.637730006790038
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4097,
+       "groups": 686,
+       "neurons": 6277
+      },
+      {
+       "seed": 4098,
+       "groups": 688,
+       "neurons": 6295
+      },
+      {
+       "seed": 4099,
+       "groups": 696,
+       "neurons": 6302
+      },
+      {
+       "seed": 4100,
+       "groups": 689,
+       "neurons": 6310
+      },
+      {
+       "seed": 4101,
+       "groups": 682,
+       "neurons": 6312
+      },
+      {
+       "seed": 4102,
+       "groups": 689,
+       "neurons": 6297
+      },
+      {
+       "seed": 4103,
+       "groups": 686,
+       "neurons": 6297
+      },
+      {
+       "seed": 4104,
+       "groups": 693,
+       "neurons": 6321
+      }
+     ],
+     "elapsed_s": 1332.9979164600372
+    },
+    {
+     "round": 13,
+     "seeds": [
+      4105,
+      4106,
+      4107,
+      4108,
+      4109,
+      4110,
+      4111,
+      4112
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6697,
+      0.0469,
+      10.6859,
+      10.701,
+      10.7131,
+      10.703,
+      10.748,
+      10.6944
+     ],
+     "trial_runaway": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4105,
+      4107,
+      4108,
+      4109,
+      4110,
+      4111,
+      4112
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.07981210003177053,
+      "mean_rate_biased_Hz": 9.370262787636726,
+      "groups_in_band": 691,
+      "groups_low": 6319,
+      "groups_high": 1635,
+      "neurons_low": 31021,
+      "neurons_high": 9528
+     },
+     "bias_before": {
+      "mean": 2.1998274747229143,
+      "min": 0.0,
+      "max": 2.637730006790038
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4105,
+       "groups": 672,
+       "neurons": 6238
+      },
+      {
+       "seed": 4107,
+       "groups": 679,
+       "neurons": 6255
+      },
+      {
+       "seed": 4108,
+       "groups": 680,
+       "neurons": 6262
+      },
+      {
+       "seed": 4109,
+       "groups": 679,
+       "neurons": 6257
+      },
+      {
+       "seed": 4110,
+       "groups": 688,
+       "neurons": 6282
+      },
+      {
+       "seed": 4111,
+       "groups": 694,
+       "neurons": 6323
+      },
+      {
+       "seed": 4112,
+       "groups": 682,
+       "neurons": 6264
+      }
+     ],
+     "elapsed_s": 1429.8202946186066
+    },
+    {
+     "round": 14,
+     "seeds": [
+      4113,
+      4114,
+      4115,
+      4116,
+      4117,
+      4118,
+      4119,
+      4120
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.6887,
+      10.6628,
+      0.0612,
+      0.0498,
+      10.6921,
+      10.7083,
+      10.7504,
+      10.7203
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4113,
+      4114,
+      4117,
+      4118,
+      4119,
+      4120
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.08323877819634184,
+      "mean_rate_biased_Hz": 8.041701652067353,
+      "groups_in_band": 724,
+      "groups_low": 6374,
+      "groups_high": 1547,
+      "neurons_low": 31223,
+      "neurons_high": 9175
+     },
+     "bias_before": {
+      "mean": 2.1991356390797225,
+      "min": 0.0,
+      "max": 2.637730006790038
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.008373802931965688,
+      "mean_rate_biased_Hz": 0.05550764761947987,
+      "groups_in_band": 172,
+      "groups_low": 8472,
+      "groups_high": 1,
+      "neurons_low": 43696,
+      "neurons_high": 1
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4113,
+       "groups": 675,
+       "neurons": 6243
+      },
+      {
+       "seed": 4114,
+       "groups": 682,
+       "neurons": 6270
+      },
+      {
+       "seed": 4117,
+       "groups": 686,
+       "neurons": 6308
+      },
+      {
+       "seed": 4118,
+       "groups": 679,
+       "neurons": 6256
+      },
+      {
+       "seed": 4119,
+       "groups": 688,
+       "neurons": 6280
+      },
+      {
+       "seed": 4120,
+       "groups": 680,
+       "neurons": 6257
+      }
+     ],
+     "elapsed_s": 1526.6167058944702
+    },
+    {
+     "round": 15,
+     "seeds": [
+      4121,
+      4122,
+      4123,
+      4124,
+      4125,
+      4126,
+      4127,
+      4128
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.7452,
+      10.7789,
+      10.8264,
+      0.1143,
+      10.71,
+      10.7467,
+      10.7375,
+      10.7291
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4121,
+      4122,
+      4123,
+      4125,
+      4126,
+      4127,
+      4128
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.08559887441564926,
+      "mean_rate_biased_Hz": 9.42351529523896,
+      "groups_in_band": 755,
+      "groups_low": 6212,
+      "groups_high": 1678,
+      "neurons_low": 30621,
+      "neurons_high": 9673
+     },
+     "bias_before": {
+      "mean": 2.3622280781508582,
+      "min": 0.0,
+      "max": 2.845674160958022
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4121,
+       "groups": 681,
+       "neurons": 6309
+      },
+      {
+       "seed": 4122,
+       "groups": 683,
+       "neurons": 6279
+      },
+      {
+       "seed": 4123,
+       "groups": 703,
+       "neurons": 6371
+      },
+      {
+       "seed": 4125,
+       "groups": 675,
+       "neurons": 6255
+      },
+      {
+       "seed": 4126,
+       "groups": 687,
+       "neurons": 6327
+      },
+      {
+       "seed": 4127,
+       "groups": 687,
+       "neurons": 6296
+      },
+      {
+       "seed": 4128,
+       "groups": 672,
+       "neurons": 6267
+      }
+     ],
+     "elapsed_s": 1628.8827748298645
+    },
+    {
+     "round": 16,
+     "seeds": [
+      4129,
+      4130,
+      4131,
+      4132,
+      4133,
+      4134,
+      4135,
+      4136
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.7253,
+      10.6979,
+      10.7172,
+      10.7699,
+      0.1053,
+      10.6807,
+      10.7293,
+      10.6766
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4129,
+      4130,
+      4131,
+      4132,
+      4134,
+      4135,
+      4136
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.08189987745654245,
+      "mean_rate_biased_Hz": 9.387779126764398,
+      "groups_in_band": 720,
+      "groups_low": 6295,
+      "groups_high": 1630,
+      "neurons_low": 30929,
+      "neurons_high": 9528
+     },
+     "bias_before": {
+      "mean": 2.3596275063981187,
+      "min": 0.0,
+      "max": 2.845674160958022
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4129,
+       "groups": 683,
+       "neurons": 6279
+      },
+      {
+       "seed": 4130,
+       "groups": 676,
+       "neurons": 6255
+      },
+      {
+       "seed": 4131,
+       "groups": 674,
+       "neurons": 6260
+      },
+      {
+       "seed": 4132,
+       "groups": 683,
+       "neurons": 6280
+      },
+      {
+       "seed": 4134,
+       "groups": 668,
+       "neurons": 6242
+      },
+      {
+       "seed": 4135,
+       "groups": 674,
+       "neurons": 6269
+      },
+      {
+       "seed": 4136,
+       "groups": 665,
+       "neurons": 6225
+      }
+     ],
+     "elapsed_s": 1739.77818775177
+    },
+    {
+     "round": 17,
+     "seeds": [
+      4137,
+      4138,
+      4139,
+      4140,
+      4141,
+      4142,
+      4143,
+      4144
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.7057,
+      10.72,
+      10.7083,
+      10.7316,
+      10.6989,
+      10.7319,
+      0.0954,
+      0.1136
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "runaway_seeds": [
+      4137,
+      4138,
+      4139,
+      4140,
+      4141,
+      4142
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.08621159170335406,
+      "mean_rate_biased_Hz": 8.063183633640449,
+      "groups_in_band": 765,
+      "groups_low": 6329,
+      "groups_high": 1551,
+      "neurons_low": 31078,
+      "neurons_high": 9189
+     },
+     "bias_before": {
+      "mean": 2.3590568879477622,
+      "min": 0.0,
+      "max": 2.845674160958022
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.01824535923387646,
+      "mean_rate_biased_Hz": 0.10453637725230336,
+      "groups_in_band": 382,
+      "groups_low": 8231,
+      "groups_high": 32,
+      "neurons_low": 43196,
+      "neurons_high": 66
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4137,
+       "groups": 675,
+       "neurons": 6246
+      },
+      {
+       "seed": 4138,
+       "groups": 685,
+       "neurons": 6294
+      },
+      {
+       "seed": 4139,
+       "groups": 672,
+       "neurons": 6239
+      },
+      {
+       "seed": 4140,
+       "groups": 671,
+       "neurons": 6238
+      },
+      {
+       "seed": 4141,
+       "groups": 670,
+       "neurons": 6241
+      },
+      {
+       "seed": 4142,
+       "groups": 676,
+       "neurons": 6251
+      }
+     ],
+     "elapsed_s": 1847.154107093811
+    },
+    {
+     "round": 18,
+     "seeds": [
+      4145,
+      4146,
+      4147,
+      4148,
+      4149,
+      4150,
+      4151,
+      4152
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.7748,
+      10.7502,
+      0.2221,
+      10.7815,
+      10.8017,
+      10.8517,
+      10.7937,
+      0.1877
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4145,
+      4146,
+      4148,
+      4149,
+      4150,
+      4151
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.1004629419507103,
+      "mean_rate_biased_Hz": 8.14542674624427,
+      "groups_in_band": 918,
+      "groups_low": 6114,
+      "groups_high": 1613,
+      "neurons_low": 30257,
+      "neurons_high": 9382
+     },
+     "bias_before": {
+      "mean": 2.5145740297085877,
+      "min": 0.0,
+      "max": 3.0536183151260055
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.03846502972813507,
+      "mean_rate_biased_Hz": 0.2049312395043798,
+      "groups_in_band": 685,
+      "groups_low": 7871,
+      "groups_high": 89,
+      "neurons_low": 42180,
+      "neurons_high": 191
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4145,
+       "groups": 665,
+       "neurons": 6224
+      },
+      {
+       "seed": 4146,
+       "groups": 678,
+       "neurons": 6264
+      },
+      {
+       "seed": 4148,
+       "groups": 676,
+       "neurons": 6251
+      },
+      {
+       "seed": 4149,
+       "groups": 681,
+       "neurons": 6262
+      },
+      {
+       "seed": 4150,
+       "groups": 687,
+       "neurons": 6285
+      },
+      {
+       "seed": 4151,
+       "groups": 677,
+       "neurons": 6245
+      }
+     ],
+     "elapsed_s": 1957.7488696575165
+    },
+    {
+     "round": 19,
+     "seeds": [
+      4153,
+      4154,
+      4155,
+      4156,
+      4157,
+      4158,
+      4159,
+      4160
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.832,
+      0.2349,
+      0.2159,
+      10.8574,
+      10.8195,
+      10.803,
+      10.8467,
+      0.1874
+     ],
+     "trial_runaway": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "runaway_seeds": [
+      4153,
+      4156,
+      4157,
+      4158,
+      4159
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.10361730132074615,
+      "mean_rate_biased_Hz": 6.84957790586847,
+      "groups_in_band": 999,
+      "groups_low": 6130,
+      "groups_high": 1516,
+      "neurons_low": 30460,
+      "neurons_high": 9040
+     },
+     "bias_before": {
+      "mean": 2.6559291337906448,
+      "min": 0.0,
+      "max": 3.261562469293989
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.036445332001997004,
+      "mean_rate_biased_Hz": 0.21269610735412037,
+      "groups_in_band": 631,
+      "groups_low": 7939,
+      "groups_high": 75,
+      "neurons_low": 42307,
+      "neurons_high": 153
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4153,
+       "groups": 674,
+       "neurons": 6289
+      },
+      {
+       "seed": 4156,
+       "groups": 676,
+       "neurons": 6320
+      },
+      {
+       "seed": 4157,
+       "groups": 679,
+       "neurons": 6310
+      },
+      {
+       "seed": 4158,
+       "groups": 673,
+       "neurons": 6276
+      },
+      {
+       "seed": 4159,
+       "groups": 678,
+       "neurons": 6322
+      }
+     ],
+     "elapsed_s": 2057.374076128006
+    },
+    {
+     "round": 20,
+     "seeds": [
+      4161,
+      4162,
+      4163,
+      4164,
+      4165,
+      4166,
+      4167,
+      4168
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.8847,
+      10.8914,
+      0.3014,
+      10.8781,
+      0.2771,
+      10.8608,
+      10.8835,
+      10.9418
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4161,
+      4162,
+      4164,
+      4166,
+      4167,
+      4168
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.11258112830753869,
+      "mean_rate_biased_Hz": 8.239861798211773,
+      "groups_in_band": 1030,
+      "groups_low": 5958,
+      "groups_high": 1657,
+      "neurons_low": 29508,
+      "neurons_high": 9597
+     },
+     "bias_before": {
+      "mean": 2.786735609452303,
+      "min": 0.0,
+      "max": 3.4695066234619727
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.05469069123587346,
+      "mean_rate_biased_Hz": 0.28924794626242456,
+      "groups_in_band": 960,
+      "groups_low": 7572,
+      "groups_high": 113,
+      "neurons_low": 41420,
+      "neurons_high": 236
+     },
+     "runaway_backoff": [
+      {
+       "seed": 4161,
+       "groups": 673,
+       "neurons": 6240
+      },
+      {
+       "seed": 4162,
+       "groups": 669,
+       "neurons": 6226
+      },
+      {
+       "seed": 4164,
+       "groups": 674,
+       "neurons": 6266
+      },
+      {
+       "seed": 4166,
+       "groups": 666,
+       "neurons": 6268
+      },
+      {
+       "seed": 4167,
+       "groups": 677,
+       "neurons": 6269
+      },
+      {
+       "seed": 4168,
+       "groups": 686,
+       "neurons": 6305
+      }
+     ],
+     "elapsed_s": 2155.959401845932
+    },
+    {
+     "round": 21,
+     "seeds": [
+      4169,
+      4170,
+      4171,
+      4172,
+      4173,
+      4174,
+      4175,
+      4176
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.9082,
+      10.9688,
+      10.9529,
+      10.9673,
+      10.9101,
+      10.9614,
+      10.9126,
+      10.9487
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4169,
+      4170,
+      4171,
+      4172,
+      4173,
+      4174,
+      4175,
+      4176
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.09267916307357146,
+      "mean_rate_biased_Hz": 10.941250056733082,
+      "groups_in_band": 845,
+      "groups_low": 5894,
+      "groups_high": 1906,
+      "neurons_low": 29022,
+      "neurons_high": 10960
+     },
+     "bias_before": {
+      "mean": 2.9068522815204734,
+      "min": 0.0,
+      "max": 3.6774507776299563
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4169,
+       "groups": 662,
+       "neurons": 6269
+      },
+      {
+       "seed": 4170,
+       "groups": 673,
+       "neurons": 6317
+      },
+      {
+       "seed": 4171,
+       "groups": 665,
+       "neurons": 6273
+      },
+      {
+       "seed": 4172,
+       "groups": 670,
+       "neurons": 6297
+      },
+      {
+       "seed": 4173,
+       "groups": 665,
+       "neurons": 6283
+      },
+      {
+       "seed": 4174,
+       "groups": 675,
+       "neurons": 6366
+      },
+      {
+       "seed": 4175,
+       "groups": 662,
+       "neurons": 6254
+      },
+      {
+       "seed": 4176,
+       "groups": 667,
+       "neurons": 6279
+      }
+     ],
+     "elapsed_s": 2266.871742248535
+    },
+    {
+     "round": 22,
+     "seeds": [
+      4177,
+      4178,
+      4179,
+      4180,
+      4181,
+      4182,
+      4183,
+      4184
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.8865,
+      10.9719,
+      10.9211,
+      10.9288,
+      10.9059,
+      10.9081,
+      10.9345,
+      10.9265
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4177,
+      4178,
+      4179,
+      4180,
+      4181,
+      4182,
+      4183,
+      4184
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.10098488630690328,
+      "mean_rate_biased_Hz": 10.922896904643036,
+      "groups_in_band": 936,
+      "groups_low": 5873,
+      "groups_high": 1836,
+      "neurons_low": 28970,
+      "neurons_high": 10646
+     },
+     "bias_before": {
+      "mean": 2.8978714084356594,
+      "min": 0.0,
+      "max": 3.6774507776299563
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4177,
+       "groups": 658,
+       "neurons": 6203
+      },
+      {
+       "seed": 4178,
+       "groups": 671,
+       "neurons": 6270
+      },
+      {
+       "seed": 4179,
+       "groups": 663,
+       "neurons": 6240
+      },
+      {
+       "seed": 4180,
+       "groups": 660,
+       "neurons": 6213
+      },
+      {
+       "seed": 4181,
+       "groups": 657,
+       "neurons": 6215
+      },
+      {
+       "seed": 4182,
+       "groups": 655,
+       "neurons": 6216
+      },
+      {
+       "seed": 4183,
+       "groups": 666,
+       "neurons": 6267
+      },
+      {
+       "seed": 4184,
+       "groups": 650,
+       "neurons": 6191
+      }
+     ],
+     "elapsed_s": 2371.3329520225525
+    },
+    {
+     "round": 23,
+     "seeds": [
+      4185,
+      4186,
+      4187,
+      4188,
+      4189,
+      4190,
+      4191,
+      4192
+     ],
+     "gain": 0.1,
+     "trial_mean_biased_Hz": [
+      10.9351,
+      10.898,
+      10.8778,
+      10.8652,
+      0.3657,
+      10.8877,
+      10.9043,
+      10.9123
+     ],
+     "trial_runaway": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "runaway_seeds": [
+      4185,
+      4186,
+      4187,
+      4188,
+      4190,
+      4191,
+      4192
+     ],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.10529660055371488,
+      "mean_rate_biased_Hz": 9.580776562429083,
+      "groups_in_band": 1016,
+      "groups_low": 5903,
+      "groups_high": 1726,
+      "neurons_low": 29267,
+      "neurons_high": 10159
+     },
+     "bias_before": {
+      "mean": 2.895378008865831,
+      "min": 0.0,
+      "max": 3.6774507776299563
+     },
+     "meets_on_round_avg": false,
+     "runaway_backoff": [
+      {
+       "seed": 4185,
+       "groups": 661,
+       "neurons": 6221
+      },
+      {
+       "seed": 4186,
+       "groups": 659,
+       "neurons": 6198
+      },
+      {
+       "seed": 4187,
+       "groups": 648,
+       "neurons": 6197
+      },
+      {
+       "seed": 4188,
+       "groups": 642,
+       "neurons": 6175
+      },
+      {
+       "seed": 4190,
+       "groups": 651,
+       "neurons": 6196
+      },
+      {
+       "seed": 4191,
+       "groups": 651,
+       "neurons": 6186
+      },
+      {
+       "seed": 4192,
+       "groups": 656,
+       "neurons": 6211
+      }
+     ],
+     "elapsed_s": 2467.4894919395447
+    }
+   ],
+   "validation": {
+    "frac_neurons_in_band_groups": 0.11743748014342123,
+    "mean_rate_biased_Hz": 8.255530340852358,
+    "groups_in_band": 1101,
+    "groups_low": 5936,
+    "groups_high": 1608,
+    "neurons_low": 29509,
+    "neurons_high": 9382,
+    "n_runaway": 15,
+    "bias_in_limits": true,
+    "passed": false,
+    "seeds": [
+     4900,
+     4901,
+     4902,
+     4903,
+     4904,
+     4905,
+     4906,
+     4907,
+     4908,
+     4909,
+     4910,
+     4911,
+     4912,
+     4913,
+     4914,
+     4915,
+     4916,
+     4917,
+     4918,
+     4919
+    ],
+    "reason": "budget (about 40 min used)",
+    "rounds_before": 24,
+    "per_trial": [
+     {
+      "seed": 4900,
+      "mean_biased_Hz": 0.3502,
+      "runaway": false,
+      "biased_neurons_spiking": 10245,
+      "kc_mean_Hz": 0.0456,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        2,
+        4
+       ],
+       "Roundup": [
+        3,
+        2
+       ],
+       "MN9": [
+        3,
+        4
+       ]
+      }
+     },
+     {
+      "seed": 4901,
+      "mean_biased_Hz": 10.8912,
+      "runaway": true,
+      "biased_neurons_spiking": 15865,
+      "kc_mean_Hz": 31.8432,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "seed": 4902,
+      "mean_biased_Hz": 10.8823,
+      "runaway": true,
+      "biased_neurons_spiking": 15763,
+      "kc_mean_Hz": 31.8617,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4903,
+      "mean_biased_Hz": 10.8791,
+      "runaway": true,
+      "biased_neurons_spiking": 15621,
+      "kc_mean_Hz": 31.9494,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4904,
+      "mean_biased_Hz": 10.9246,
+      "runaway": true,
+      "biased_neurons_spiking": 15775,
+      "kc_mean_Hz": 31.9608,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4905,
+      "mean_biased_Hz": 10.916,
+      "runaway": true,
+      "biased_neurons_spiking": 15861,
+      "kc_mean_Hz": 32.0529,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        1
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        3
+       ]
+      }
+     },
+     {
+      "seed": 4906,
+      "mean_biased_Hz": 0.3512,
+      "runaway": false,
+      "biased_neurons_spiking": 10430,
+      "kc_mean_Hz": 0.0469,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        1,
+        2
+       ],
+       "Roundup": [
+        4,
+        5
+       ],
+       "MN9": [
+        6,
+        6
+       ]
+      }
+     },
+     {
+      "seed": 4907,
+      "mean_biased_Hz": 10.9,
+      "runaway": true,
+      "biased_neurons_spiking": 15869,
+      "kc_mean_Hz": 31.8368,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4908,
+      "mean_biased_Hz": 10.8952,
+      "runaway": true,
+      "biased_neurons_spiking": 15766,
+      "kc_mean_Hz": 31.9312,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        2,
+        1
+       ]
+      }
+     },
+     {
+      "seed": 4909,
+      "mean_biased_Hz": 10.8829,
+      "runaway": true,
+      "biased_neurons_spiking": 15803,
+      "kc_mean_Hz": 31.8103,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4910,
+      "mean_biased_Hz": 10.8706,
+      "runaway": true,
+      "biased_neurons_spiking": 15749,
+      "kc_mean_Hz": 31.7609,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "seed": 4911,
+      "mean_biased_Hz": 0.3231,
+      "runaway": false,
+      "biased_neurons_spiking": 10026,
+      "kc_mean_Hz": 0.0437,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        4
+       ],
+       "Roundup": [
+        5,
+        7
+       ],
+       "MN9": [
+        7,
+        7
+       ]
+      }
+     },
+     {
+      "seed": 4912,
+      "mean_biased_Hz": 10.9258,
+      "runaway": true,
+      "biased_neurons_spiking": 15831,
+      "kc_mean_Hz": 31.8717,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        96,
+        123
+       ]
+      }
+     },
+     {
+      "seed": 4913,
+      "mean_biased_Hz": 0.3458,
+      "runaway": false,
+      "biased_neurons_spiking": 10429,
+      "kc_mean_Hz": 0.0529,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        1
+       ],
+       "Roundup": [
+        1,
+        1
+       ],
+       "MN9": [
+        2,
+        2
+       ]
+      }
+     },
+     {
+      "seed": 4914,
+      "mean_biased_Hz": 10.8653,
+      "runaway": true,
+      "biased_neurons_spiking": 15760,
+      "kc_mean_Hz": 31.8151,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        1
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4915,
+      "mean_biased_Hz": 10.8788,
+      "runaway": true,
+      "biased_neurons_spiking": 15769,
+      "kc_mean_Hz": 31.8586,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "seed": 4916,
+      "mean_biased_Hz": 0.3468,
+      "runaway": false,
+      "biased_neurons_spiking": 10386,
+      "kc_mean_Hz": 0.045,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        3
+       ],
+       "Roundup": [
+        3,
+        2
+       ],
+       "MN9": [
+        3,
+        3
+       ]
+      }
+     },
+     {
+      "seed": 4917,
+      "mean_biased_Hz": 10.9143,
+      "runaway": true,
+      "biased_neurons_spiking": 16025,
+      "kc_mean_Hz": 31.8489,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        4
+       ]
+      }
+     },
+     {
+      "seed": 4918,
+      "mean_biased_Hz": 10.8911,
+      "runaway": true,
+      "biased_neurons_spiking": 15650,
+      "kc_mean_Hz": 31.9361,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        1
+       ]
+      }
+     },
+     {
+      "seed": 4919,
+      "mean_biased_Hz": 10.8764,
+      "runaway": true,
+      "biased_neurons_spiking": 15792,
+      "kc_mean_Hz": 31.8584,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        0,
+        0
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        1,
+        1
+       ]
+      }
+     }
+    ]
+   },
+   "elapsed_s": 2713.172280550003,
+   "next_tune_seed": 4193,
+   "gain": 0.1,
+   "status": "failed",
+   "val_seeds": [
+    4900,
+    4901,
+    4902,
+    4903,
+    4904,
+    4905,
+    4906,
+    4907,
+    4908,
+    4909,
+    4910,
+    4911,
+    4912,
+    4913,
+    4914,
+    4915,
+    4916,
+    4917,
+    4918,
+    4919
+   ],
+   "trial_log": [
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4001,
+     "mean_biased_Hz": 10.6197,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4002,
+     "mean_biased_Hz": 10.6178,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4003,
+     "mean_biased_Hz": 10.5991,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4004,
+     "mean_biased_Hz": 0.0,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4005,
+     "mean_biased_Hz": 0.0253,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4006,
+     "mean_biased_Hz": 10.5847,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4007,
+     "mean_biased_Hz": 10.5977,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 4008,
+     "mean_biased_Hz": 0.0,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4009,
+     "mean_biased_Hz": 10.6104,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4010,
+     "mean_biased_Hz": 10.624,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4011,
+     "mean_biased_Hz": 0.0001,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4012,
+     "mean_biased_Hz": 10.608,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4013,
+     "mean_biased_Hz": 10.6064,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4014,
+     "mean_biased_Hz": 10.5889,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4015,
+     "mean_biased_Hz": 10.6276,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 4016,
+     "mean_biased_Hz": 10.6132,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4017,
+     "mean_biased_Hz": 10.633,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4018,
+     "mean_biased_Hz": 0.0001,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4019,
+     "mean_biased_Hz": 0.0001,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4020,
+     "mean_biased_Hz": 10.6445,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4021,
+     "mean_biased_Hz": 10.6053,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4022,
+     "mean_biased_Hz": 10.5905,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4023,
+     "mean_biased_Hz": 10.6228,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 4024,
+     "mean_biased_Hz": 0.0001,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4025,
+     "mean_biased_Hz": 0.0466,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4026,
+     "mean_biased_Hz": 10.6187,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4027,
+     "mean_biased_Hz": 0.0008,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4028,
+     "mean_biased_Hz": 10.6374,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4029,
+     "mean_biased_Hz": 10.6037,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4030,
+     "mean_biased_Hz": 10.6228,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4031,
+     "mean_biased_Hz": 10.5959,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 4032,
+     "mean_biased_Hz": 10.6161,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4033,
+     "mean_biased_Hz": 10.604,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4034,
+     "mean_biased_Hz": 0.0014,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4035,
+     "mean_biased_Hz": 10.6243,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4036,
+     "mean_biased_Hz": 10.631,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4037,
+     "mean_biased_Hz": 10.5895,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4038,
+     "mean_biased_Hz": 10.6163,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4039,
+     "mean_biased_Hz": 0.0009,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 4040,
+     "mean_biased_Hz": 10.61,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4041,
+     "mean_biased_Hz": 10.6259,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4042,
+     "mean_biased_Hz": 10.6155,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4043,
+     "mean_biased_Hz": 0.0017,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4044,
+     "mean_biased_Hz": 10.6335,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4045,
+     "mean_biased_Hz": 10.6408,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4046,
+     "mean_biased_Hz": 10.6047,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4047,
+     "mean_biased_Hz": 10.6367,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 4048,
+     "mean_biased_Hz": 10.6474,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4049,
+     "mean_biased_Hz": 10.6269,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4050,
+     "mean_biased_Hz": 10.6096,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4051,
+     "mean_biased_Hz": 10.613,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4052,
+     "mean_biased_Hz": 0.0023,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4053,
+     "mean_biased_Hz": 10.6284,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4054,
+     "mean_biased_Hz": 10.5906,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4055,
+     "mean_biased_Hz": 10.6005,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 4056,
+     "mean_biased_Hz": 0.0024,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4057,
+     "mean_biased_Hz": 10.6697,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4058,
+     "mean_biased_Hz": 0.0156,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4059,
+     "mean_biased_Hz": 10.6754,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4060,
+     "mean_biased_Hz": 0.0049,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4061,
+     "mean_biased_Hz": 10.6426,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4062,
+     "mean_biased_Hz": 10.6757,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4063,
+     "mean_biased_Hz": 0.0108,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 4064,
+     "mean_biased_Hz": 10.6469,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4065,
+     "mean_biased_Hz": 10.7064,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4066,
+     "mean_biased_Hz": 10.6474,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4067,
+     "mean_biased_Hz": 0.032,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4068,
+     "mean_biased_Hz": 10.6666,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4069,
+     "mean_biased_Hz": 0.0174,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4070,
+     "mean_biased_Hz": 10.6637,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4071,
+     "mean_biased_Hz": 10.6929,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 4072,
+     "mean_biased_Hz": 10.6388,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4073,
+     "mean_biased_Hz": 10.6535,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4074,
+     "mean_biased_Hz": 10.6158,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4075,
+     "mean_biased_Hz": 10.6605,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4076,
+     "mean_biased_Hz": 10.6611,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4077,
+     "mean_biased_Hz": 10.6825,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4078,
+     "mean_biased_Hz": 10.6457,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4079,
+     "mean_biased_Hz": 10.6585,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 4080,
+     "mean_biased_Hz": 0.0287,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4081,
+     "mean_biased_Hz": 0.0182,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4082,
+     "mean_biased_Hz": 0.0174,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4083,
+     "mean_biased_Hz": 10.6397,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4084,
+     "mean_biased_Hz": 0.0127,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4085,
+     "mean_biased_Hz": 10.6506,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4086,
+     "mean_biased_Hz": 10.6593,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4087,
+     "mean_biased_Hz": 0.0209,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 4088,
+     "mean_biased_Hz": 10.6456,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4089,
+     "mean_biased_Hz": 10.6497,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4090,
+     "mean_biased_Hz": 10.6807,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4091,
+     "mean_biased_Hz": 0.034,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4092,
+     "mean_biased_Hz": 10.678,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4093,
+     "mean_biased_Hz": 0.0534,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4094,
+     "mean_biased_Hz": 10.6871,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4095,
+     "mean_biased_Hz": 10.6535,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 4096,
+     "mean_biased_Hz": 0.046,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4097,
+     "mean_biased_Hz": 10.68,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4098,
+     "mean_biased_Hz": 10.6998,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4099,
+     "mean_biased_Hz": 10.728,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4100,
+     "mean_biased_Hz": 10.7209,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4101,
+     "mean_biased_Hz": 10.6996,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4102,
+     "mean_biased_Hz": 10.7135,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4103,
+     "mean_biased_Hz": 10.7078,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 4104,
+     "mean_biased_Hz": 10.6909,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4105,
+     "mean_biased_Hz": 10.6697,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4106,
+     "mean_biased_Hz": 0.0469,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4107,
+     "mean_biased_Hz": 10.6859,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4108,
+     "mean_biased_Hz": 10.701,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4109,
+     "mean_biased_Hz": 10.7131,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4110,
+     "mean_biased_Hz": 10.703,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4111,
+     "mean_biased_Hz": 10.748,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 4112,
+     "mean_biased_Hz": 10.6944,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4113,
+     "mean_biased_Hz": 10.6887,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4114,
+     "mean_biased_Hz": 10.6628,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4115,
+     "mean_biased_Hz": 0.0612,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4116,
+     "mean_biased_Hz": 0.0498,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4117,
+     "mean_biased_Hz": 10.6921,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4118,
+     "mean_biased_Hz": 10.7083,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4119,
+     "mean_biased_Hz": 10.7504,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 4120,
+     "mean_biased_Hz": 10.7203,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4121,
+     "mean_biased_Hz": 10.7452,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4122,
+     "mean_biased_Hz": 10.7789,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4123,
+     "mean_biased_Hz": 10.8264,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4124,
+     "mean_biased_Hz": 0.1143,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4125,
+     "mean_biased_Hz": 10.71,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4126,
+     "mean_biased_Hz": 10.7467,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4127,
+     "mean_biased_Hz": 10.7375,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 4128,
+     "mean_biased_Hz": 10.7291,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4129,
+     "mean_biased_Hz": 10.7253,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4130,
+     "mean_biased_Hz": 10.6979,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4131,
+     "mean_biased_Hz": 10.7172,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4132,
+     "mean_biased_Hz": 10.7699,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4133,
+     "mean_biased_Hz": 0.1053,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4134,
+     "mean_biased_Hz": 10.6807,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4135,
+     "mean_biased_Hz": 10.7293,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 4136,
+     "mean_biased_Hz": 10.6766,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4137,
+     "mean_biased_Hz": 10.7057,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4138,
+     "mean_biased_Hz": 10.72,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4139,
+     "mean_biased_Hz": 10.7083,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4140,
+     "mean_biased_Hz": 10.7316,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4141,
+     "mean_biased_Hz": 10.6989,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4142,
+     "mean_biased_Hz": 10.7319,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4143,
+     "mean_biased_Hz": 0.0954,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 4144,
+     "mean_biased_Hz": 0.1136,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4145,
+     "mean_biased_Hz": 10.7748,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4146,
+     "mean_biased_Hz": 10.7502,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4147,
+     "mean_biased_Hz": 0.2221,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4148,
+     "mean_biased_Hz": 10.7815,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4149,
+     "mean_biased_Hz": 10.8017,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4150,
+     "mean_biased_Hz": 10.8517,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4151,
+     "mean_biased_Hz": 10.7937,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 4152,
+     "mean_biased_Hz": 0.1877,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4153,
+     "mean_biased_Hz": 10.832,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4154,
+     "mean_biased_Hz": 0.2349,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4155,
+     "mean_biased_Hz": 0.2159,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4156,
+     "mean_biased_Hz": 10.8574,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4157,
+     "mean_biased_Hz": 10.8195,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4158,
+     "mean_biased_Hz": 10.803,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4159,
+     "mean_biased_Hz": 10.8467,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 4160,
+     "mean_biased_Hz": 0.1874,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4161,
+     "mean_biased_Hz": 10.8847,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4162,
+     "mean_biased_Hz": 10.8914,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4163,
+     "mean_biased_Hz": 0.3014,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4164,
+     "mean_biased_Hz": 10.8781,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4165,
+     "mean_biased_Hz": 0.2771,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4166,
+     "mean_biased_Hz": 10.8608,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4167,
+     "mean_biased_Hz": 10.8835,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 4168,
+     "mean_biased_Hz": 10.9418,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4169,
+     "mean_biased_Hz": 10.9082,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4170,
+     "mean_biased_Hz": 10.9688,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4171,
+     "mean_biased_Hz": 10.9529,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4172,
+     "mean_biased_Hz": 10.9673,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4173,
+     "mean_biased_Hz": 10.9101,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4174,
+     "mean_biased_Hz": 10.9614,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4175,
+     "mean_biased_Hz": 10.9126,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 4176,
+     "mean_biased_Hz": 10.9487,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4177,
+     "mean_biased_Hz": 10.8865,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4178,
+     "mean_biased_Hz": 10.9719,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4179,
+     "mean_biased_Hz": 10.9211,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4180,
+     "mean_biased_Hz": 10.9288,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4181,
+     "mean_biased_Hz": 10.9059,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4182,
+     "mean_biased_Hz": 10.9081,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4183,
+     "mean_biased_Hz": 10.9345,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 4184,
+     "mean_biased_Hz": 10.9265,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4185,
+     "mean_biased_Hz": 10.9351,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4186,
+     "mean_biased_Hz": 10.898,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4187,
+     "mean_biased_Hz": 10.8778,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4188,
+     "mean_biased_Hz": 10.8652,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4189,
+     "mean_biased_Hz": 0.3657,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4190,
+     "mean_biased_Hz": 10.8877,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4191,
+     "mean_biased_Hz": 10.9043,
+     "runaway": true
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 4192,
+     "mean_biased_Hz": 10.9123,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4900,
+     "mean_biased_Hz": 0.3502,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 4901,
+     "mean_biased_Hz": 10.8912,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4902,
+     "mean_biased_Hz": 10.8823,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4903,
+     "mean_biased_Hz": 10.8791,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4904,
+     "mean_biased_Hz": 10.9246,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4905,
+     "mean_biased_Hz": 10.916,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4906,
+     "mean_biased_Hz": 0.3512,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 4907,
+     "mean_biased_Hz": 10.9,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4908,
+     "mean_biased_Hz": 10.8952,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4909,
+     "mean_biased_Hz": 10.8829,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4910,
+     "mean_biased_Hz": 10.8706,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4911,
+     "mean_biased_Hz": 0.3231,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 4912,
+     "mean_biased_Hz": 10.9258,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4913,
+     "mean_biased_Hz": 0.3458,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 4914,
+     "mean_biased_Hz": 10.8653,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4915,
+     "mean_biased_Hz": 10.8788,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4916,
+     "mean_biased_Hz": 0.3468,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 4917,
+     "mean_biased_Hz": 10.9143,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4918,
+     "mean_biased_Hz": 10.8911,
+     "runaway": true
+    },
+    {
+     "phase": "validate",
+     "seed": 4919,
+     "mean_biased_Hz": 10.8764,
+     "runaway": true
+    }
+   ],
+   "validation_reason": "budget (about 40 min used)",
+   "summary": {
+    "rounds": 24,
+    "compute_wall_min": 45.21953800916672,
+    "tuning_trials": 192,
+    "tuning_runaway_trials": 150,
+    "groups_at_0": 735,
+    "neurons_at_0": 6453,
+    "groups_at_15": 0,
+    "neurons_at_15": 0,
+    "bias_quantiles_by_group": {
+     "0": 0.0,
+     "0.1": 1.382,
+     "0.25": 3.242,
+     "0.5": 3.483,
+     "0.75": 3.541,
+     "0.9": 3.596,
+     "1": 3.677
+    },
+    "bias_mean_neuron_weighted": 2.8948258421927346,
+    "kc_mean_Hz_validation": 23.921505000000003
+   }
+  },
+  "5Hz": {
+   "target_Hz": 5.0,
+   "rounds": [
+    {
+     "round": 0,
+     "seeds": [
+      5001,
+      5002,
+      5003,
+      5004,
+      5005,
+      5006,
+      5007,
+      5008
+     ],
+     "gain": 0.3,
+     "trial_mean_biased_Hz": [
+      10.5836,
+      10.6057,
+      10.6079,
+      10.6151,
+      10.5904,
+      10.5946,
+      10.6017,
+      10.6397
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.03224708391957518,
+      "mean_rate_biased_Hz": 10.604822879317387,
+      "groups_in_band": 361,
+      "groups_low": 6947,
+      "groups_high": 1337,
+      "neurons_low": 34334,
+      "neurons_high": 8311
+     },
+     "bias_before": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.03224708391957518,
+      "mean_rate_biased_Hz": 10.604822879317387,
+      "groups_in_band": 361,
+      "groups_low": 6947,
+      "groups_high": 1337,
+      "neurons_low": 34334,
+      "neurons_high": 8311
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 97.63650465011597
+    },
+    {
+     "round": 1,
+     "seeds": [
+      5009,
+      5010,
+      5011,
+      5012,
+      5013,
+      5014,
+      5015,
+      5016
+     ],
+     "gain": 0.315,
+     "trial_mean_biased_Hz": [
+      10.6493,
+      10.633,
+      10.6159,
+      10.6136,
+      10.6406,
+      10.6179,
+      10.5913,
+      10.6358
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.03354059819361866,
+      "mean_rate_biased_Hz": 10.624673784777379,
+      "groups_in_band": 387,
+      "groups_low": 6911,
+      "groups_high": 1347,
+      "neurons_low": 34233,
+      "neurons_high": 8355
+     },
+     "bias_before": {
+      "mean": 0.4698613018660552,
+      "min": 0.0,
+      "max": 0.6238324625039507
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.03354059819361866,
+      "mean_rate_biased_Hz": 10.624673784777379,
+      "groups_in_band": 387,
+      "groups_low": 6911,
+      "groups_high": 1347,
+      "neurons_low": 34233,
+      "neurons_high": 8355
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 197.28119373321533
+    },
+    {
+     "round": 2,
+     "seeds": [
+      5017,
+      5018,
+      5019,
+      5020,
+      5021,
+      5022,
+      5023,
+      5024
+     ],
+     "gain": 0.33075000000000004,
+     "trial_mean_biased_Hz": [
+      10.7162,
+      10.6517,
+      10.6464,
+      0.0009,
+      10.6798,
+      10.6844,
+      10.7002,
+      0.0007
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.036853810193800206,
+      "mean_rate_biased_Hz": 8.010038918894386,
+      "groups_in_band": 445,
+      "groups_low": 6959,
+      "groups_high": 1241,
+      "neurons_low": 34442,
+      "neurons_high": 8000
+     },
+     "bias_before": {
+      "mean": 0.9575082794992141,
+      "min": 0.0,
+      "max": 1.2788565481330991
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.036853810193800206,
+      "mean_rate_biased_Hz": 8.010038918894386,
+      "groups_in_band": 445,
+      "groups_low": 6959,
+      "groups_high": 1241,
+      "neurons_low": 34442,
+      "neurons_high": 8000
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 297.62783765792847
+    },
+    {
+     "round": 3,
+     "seeds": [
+      5025,
+      5026,
+      5027,
+      5028,
+      5029,
+      5030,
+      5031,
+      5032
+     ],
+     "gain": 0.3472875000000001,
+     "trial_mean_biased_Hz": [
+      10.882,
+      10.8085,
+      10.7597,
+      0.0074,
+      10.9479,
+      10.7537,
+      10.9139,
+      10.8293
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.05362410929060954,
+      "mean_rate_biased_Hz": 9.487808060636318,
+      "groups_in_band": 627,
+      "groups_low": 6683,
+      "groups_high": 1335,
+      "neurons_low": 33397,
+      "neurons_high": 8306
+     },
+     "bias_before": {
+      "mean": 1.4665368387882396,
+      "min": 0.0,
+      "max": 1.966631838043705
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.05362410929060954,
+      "mean_rate_biased_Hz": 9.487808060636318,
+      "groups_in_band": 627,
+      "groups_low": 6683,
+      "groups_high": 1335,
+      "neurons_low": 33397,
+      "neurons_high": 8306
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 399.8858275413513
+    },
+    {
+     "round": 4,
+     "seeds": [
+      5033,
+      5034,
+      5035,
+      5036,
+      5037,
+      5038,
+      5039,
+      5040
+     ],
+     "gain": 0.3646518750000001,
+     "trial_mean_biased_Hz": [
+      0.1406,
+      0.1299,
+      5.3663,
+      0.1306,
+      10.923,
+      0.092,
+      10.8325,
+      10.9153
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.05033359052330595,
+      "mean_rate_biased_Hz": 4.81628125992829,
+      "groups_in_band": 685,
+      "groups_low": 6939,
+      "groups_high": 1021,
+      "neurons_low": 34591,
+      "neurons_high": 7257
+     },
+     "bias_before": {
+      "mean": 1.9721588937890104,
+      "min": 0.0,
+      "max": 2.688795892449841
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.05033359052330595,
+      "mean_rate_biased_Hz": 4.81628125992829,
+      "groups_in_band": 685,
+      "groups_low": 6939,
+      "groups_high": 1021,
+      "neurons_low": 34591,
+      "neurons_high": 7257
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 489.22739028930664
+    },
+    {
+     "round": 5,
+     "seeds": [
+      5041,
+      5042,
+      5043,
+      5044,
+      5045,
+      5046,
+      5047,
+      5048
+     ],
+     "gain": 0.38288446875000015,
+     "trial_mean_biased_Hz": [
+      0.3974,
+      11.1189,
+      11.2319,
+      0.3983,
+      11.1746,
+      11.0495,
+      11.1331,
+      11.0425
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.0806971361140108,
+      "mean_rate_biased_Hz": 8.443264081151002,
+      "groups_in_band": 1039,
+      "groups_low": 6348,
+      "groups_high": 1258,
+      "neurons_low": 32458,
+      "neurons_high": 8052
+     },
+     "bias_before": {
+      "mean": 2.4984140272294444,
+      "min": 0.0,
+      "max": 3.447068149576284
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.0806971361140108,
+      "mean_rate_biased_Hz": 8.443264081151002,
+      "groups_in_band": 1039,
+      "groups_low": 6348,
+      "groups_high": 1258,
+      "neurons_low": 32458,
+      "neurons_high": 8052
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 599.0981194972992
+    },
+    {
+     "round": 6,
+     "seeds": [
+      5049,
+      5050,
+      5051,
+      5052,
+      5053,
+      5054,
+      5055,
+      5056
+     ],
+     "gain": 0.4020286921875002,
+     "trial_mean_biased_Hz": [
+      11.5333,
+      11.5034,
+      0.9209,
+      11.5691,
+      0.9185,
+      11.4973,
+      11.4587,
+      9.1053
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.11065220351291245,
+      "mean_rate_biased_Hz": 8.563325466345935,
+      "groups_in_band": 1428,
+      "groups_low": 5949,
+      "groups_high": 1268,
+      "neurons_low": 31073,
+      "neurons_high": 8117
+     },
+     "bias_before": {
+      "mean": 2.9622082800259335,
+      "min": 0.0,
+      "max": 4.243254019559049
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.11065220351291245,
+      "mean_rate_biased_Hz": 8.563325466345935,
+      "groups_in_band": 1428,
+      "groups_low": 5949,
+      "groups_high": 1268,
+      "neurons_low": 31073,
+      "neurons_high": 8117
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 695.8921372890472
+    },
+    {
+     "round": 7,
+     "seeds": [
+      5057,
+      5058,
+      5059,
+      5060,
+      5061,
+      5062,
+      5063,
+      5064
+     ],
+     "gain": 0.4221301267968752,
+     "trial_mean_biased_Hz": [
+      12.0373,
+      1.6377,
+      12.0307,
+      12.0302,
+      12.0903,
+      12.0043,
+      11.9513,
+      9.8594
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.18152316979076838,
+      "mean_rate_biased_Hz": 10.455143988562611,
+      "groups_in_band": 2195,
+      "groups_low": 5063,
+      "groups_high": 1387,
+      "neurons_low": 27625,
+      "neurons_high": 8442
+     },
+     "bias_before": {
+      "mean": 3.333203147145555,
+      "min": 0.0,
+      "max": 5.079249183040952
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.18152316979076838,
+      "mean_rate_biased_Hz": 10.455143988562611,
+      "groups_in_band": 2195,
+      "groups_low": 5063,
+      "groups_high": 1387,
+      "neurons_low": 27625,
+      "neurons_high": 8442
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 790.8205411434174
+    },
+    {
+     "round": 8,
+     "seeds": [
+      5065,
+      5066,
+      5067,
+      5068,
+      5069,
+      5070,
+      5071,
+      5072
+     ],
+     "gain": 0.443236633136719,
+     "trial_mean_biased_Hz": [
+      12.5547,
+      12.552,
+      8.0093,
+      2.3714,
+      12.5678,
+      12.6157,
+      12.5521,
+      12.5317
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.38015703717151544,
+      "mean_rate_biased_Hz": 10.71935846230654,
+      "groups_in_band": 3807,
+      "groups_low": 3419,
+      "groups_high": 1419,
+      "neurons_low": 18743,
+      "neurons_high": 8571
+     },
+     "bias_before": {
+      "mean": 3.6136916533269066,
+      "min": 0.0,
+      "max": 5.957044104696951
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.38015703717151544,
+      "mean_rate_biased_Hz": 10.71935846230654,
+      "groups_in_band": 3807,
+      "groups_low": 3419,
+      "groups_high": 1419,
+      "neurons_low": 18743,
+      "neurons_high": 8571
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 889.099212884903
+    },
+    {
+     "round": 9,
+     "seeds": [
+      5073,
+      5074,
+      5075,
+      5076,
+      5077,
+      5078,
+      5079,
+      5080
+     ],
+     "gain": 0.465398464793555,
+     "trial_mean_biased_Hz": [
+      12.8979,
+      12.8369,
+      12.9256,
+      12.8768,
+      12.8104,
+      12.8662,
+      12.9258,
+      12.9138
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.5031316661371579,
+      "mean_rate_biased_Hz": 12.881688830390777,
+      "groups_in_band": 4433,
+      "groups_low": 2704,
+      "groups_high": 1508,
+      "neurons_low": 13087,
+      "neurons_high": 8808
+     },
+     "bias_before": {
+      "mean": 3.8133658686960272,
+      "min": 0.0,
+      "max": 6.87872877243575
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.5031316661371579,
+      "mean_rate_biased_Hz": 12.881688830390777,
+      "groups_in_band": 4433,
+      "groups_low": 2704,
+      "groups_high": 1508,
+      "neurons_low": 13087,
+      "neurons_high": 8808
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 987.7652139663696
+    },
+    {
+     "round": 10,
+     "seeds": [
+      5081,
+      5082,
+      5083,
+      5084,
+      5085,
+      5086,
+      5087,
+      5088
+     ],
+     "gain": 0.48866838803323276,
+     "trial_mean_biased_Hz": [
+      13.3653,
+      13.3136,
+      13.2662,
+      13.4069,
+      13.3136,
+      13.3431,
+      13.318,
+      13.3646
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.6078836291018018,
+      "mean_rate_biased_Hz": 13.336418667453366,
+      "groups_in_band": 5121,
+      "groups_low": 1985,
+      "groups_high": 1539,
+      "neurons_low": 8280,
+      "neurons_high": 8999
+     },
+     "bias_before": {
+      "mean": 3.994674090679234,
+      "min": 0.0,
+      "max": 7.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.6078836291018018,
+      "mean_rate_biased_Hz": 13.336418667453366,
+      "groups_in_band": 5121,
+      "groups_low": 1985,
+      "groups_high": 1539,
+      "neurons_low": 8280,
+      "neurons_high": 8999
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1090.3717694282532
+    },
+    {
+     "round": 11,
+     "seeds": [
+      5089,
+      5090,
+      5091,
+      5092,
+      5093,
+      5094,
+      5095,
+      5096
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      13.4268,
+      13.5061,
+      13.4594,
+      13.4888,
+      13.4634,
+      13.455,
+      13.5102,
+      13.5694
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.6608269414060727,
+      "mean_rate_biased_Hz": 13.484886306903281,
+      "groups_in_band": 5570,
+      "groups_low": 1531,
+      "groups_high": 1544,
+      "neurons_low": 5992,
+      "neurons_high": 8954
+     },
+     "bias_before": {
+      "mean": 4.123219016280034,
+      "min": 0.0,
+      "max": 8.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.6608269414060727,
+      "mean_rate_biased_Hz": 13.484886306903281,
+      "groups_in_band": 5570,
+      "groups_low": 1531,
+      "groups_high": 1544,
+      "neurons_low": 5992,
+      "neurons_high": 8954
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1190.1260225772858
+    },
+    {
+     "round": 12,
+     "seeds": [
+      5097,
+      5098,
+      5099,
+      5100,
+      5101,
+      5102,
+      5103,
+      5104
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      13.7818,
+      13.8335,
+      13.8461,
+      13.7703,
+      13.7729,
+      13.8721,
+      13.776,
+      13.7415
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.6999727681205464,
+      "mean_rate_biased_Hz": 13.799278355194481,
+      "groups_in_band": 5965,
+      "groups_low": 1132,
+      "groups_high": 1548,
+      "neurons_low": 4173,
+      "neurons_high": 9048
+     },
+     "bias_before": {
+      "mean": 4.226738120280643,
+      "min": 0.0,
+      "max": 9.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.6999727681205464,
+      "mean_rate_biased_Hz": 13.799278355194481,
+      "groups_in_band": 5965,
+      "groups_low": 1132,
+      "groups_high": 1548,
+      "neurons_low": 4173,
+      "neurons_high": 9048
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1300.2601778507233
+    },
+    {
+     "round": 13,
+     "seeds": [
+      5105,
+      5106,
+      5107,
+      5108,
+      5109,
+      5110,
+      5111,
+      5112
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      13.8104,
+      13.8549,
+      13.8284,
+      13.771,
+      13.8234,
+      13.8903,
+      13.8742,
+      13.8035
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7146552897925839,
+      "mean_rate_biased_Hz": 13.832021853583262,
+      "groups_in_band": 6157,
+      "groups_low": 941,
+      "groups_high": 1547,
+      "neurons_low": 3626,
+      "neurons_high": 8948
+     },
+     "bias_before": {
+      "mean": 4.292405812385131,
+      "min": 0.0,
+      "max": 10.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7146552897925839,
+      "mean_rate_biased_Hz": 13.832021853583262,
+      "groups_in_band": 6157,
+      "groups_low": 941,
+      "groups_high": 1547,
+      "neurons_low": 3626,
+      "neurons_high": 8948
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1409.960934638977
+    },
+    {
+     "round": 14,
+     "seeds": [
+      5113,
+      5114,
+      5115,
+      5116,
+      5117,
+      5118,
+      5119,
+      5120
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.0557,
+      13.9701,
+      13.9756,
+      13.9788,
+      13.8506,
+      13.9492,
+      13.9028,
+      14.0578
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7294512776290111,
+      "mean_rate_biased_Hz": 13.96758555348795,
+      "groups_in_band": 6362,
+      "groups_low": 752,
+      "groups_high": 1531,
+      "neurons_low": 2908,
+      "neurons_high": 9014
+     },
+     "bias_before": {
+      "mean": 4.350055638509911,
+      "min": 0.0,
+      "max": 11.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7294512776290111,
+      "mean_rate_biased_Hz": 13.96758555348795,
+      "groups_in_band": 6362,
+      "groups_low": 752,
+      "groups_high": 1531,
+      "neurons_low": 2908,
+      "neurons_high": 9014
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1514.1665523052216
+    },
+    {
+     "round": 15,
+     "seeds": [
+      5121,
+      5122,
+      5123,
+      5124,
+      5125,
+      5126,
+      5127,
+      5128
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      13.9553,
+      13.9795,
+      13.9863,
+      13.9487,
+      14.0621,
+      13.978,
+      14.0029,
+      14.0698
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7410021331638905,
+      "mean_rate_biased_Hz": 13.997818612989606,
+      "groups_in_band": 6495,
+      "groups_low": 611,
+      "groups_high": 1539,
+      "neurons_low": 2504,
+      "neurons_high": 8909
+     },
+     "bias_before": {
+      "mean": 4.391106774079104,
+      "min": 0.0,
+      "max": 12.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7410021331638905,
+      "mean_rate_biased_Hz": 13.997818612989606,
+      "groups_in_band": 6495,
+      "groups_low": 611,
+      "groups_high": 1539,
+      "neurons_low": 2504,
+      "neurons_high": 8909
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1620.0903928279877
+    },
+    {
+     "round": 16,
+     "seeds": [
+      5129,
+      5130,
+      5131,
+      5132,
+      5133,
+      5134,
+      5135,
+      5136
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.0928,
+      14.0637,
+      14.1365,
+      14.1572,
+      14.0425,
+      14.0878,
+      13.9926,
+      14.0928
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7560931330277312,
+      "mean_rate_biased_Hz": 14.08326430808333,
+      "groups_in_band": 6579,
+      "groups_low": 534,
+      "groups_high": 1532,
+      "neurons_low": 1808,
+      "neurons_high": 8940
+     },
+     "bias_before": {
+      "mean": 4.424331024707708,
+      "min": 0.0,
+      "max": 13.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7560931330277312,
+      "mean_rate_biased_Hz": 14.08326430808333,
+      "groups_in_band": 6579,
+      "groups_low": 534,
+      "groups_high": 1532,
+      "neurons_low": 1808,
+      "neurons_high": 8940
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1718.647296667099
+    },
+    {
+     "round": 17,
+     "seeds": [
+      5137,
+      5138,
+      5139,
+      5140,
+      5141,
+      5142,
+      5143,
+      5144
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.1988,
+      14.0776,
+      14.1022,
+      14.1422,
+      14.1438,
+      14.1025,
+      14.0939,
+      14.1564
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7630826487541416,
+      "mean_rate_biased_Hz": 14.127184223664504,
+      "groups_in_band": 6659,
+      "groups_low": 441,
+      "groups_high": 1545,
+      "neurons_low": 1488,
+      "neurons_high": 8952
+     },
+     "bias_before": {
+      "mean": 4.449691923203198,
+      "min": 0.0,
+      "max": 14.846497673561489
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7630826487541416,
+      "mean_rate_biased_Hz": 14.127184223664504,
+      "groups_in_band": 6659,
+      "groups_low": 441,
+      "groups_high": 1545,
+      "neurons_low": 1488,
+      "neurons_high": 8952
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1829.1428961753845
+    },
+    {
+     "round": 18,
+     "seeds": [
+      5145,
+      5146,
+      5147,
+      5148,
+      5149,
+      5150,
+      5151,
+      5152
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.148,
+      14.1319,
+      14.165,
+      14.1118,
+      14.2513,
+      14.2024,
+      14.1404,
+      14.1653
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7676893750283665,
+      "mean_rate_biased_Hz": 14.164506081786412,
+      "groups_in_band": 6737,
+      "groups_low": 373,
+      "groups_high": 1535,
+      "neurons_low": 1252,
+      "neurons_high": 8985
+     },
+     "bias_before": {
+      "mean": 4.468267166384055,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7676893750283665,
+      "mean_rate_biased_Hz": 14.164506081786412,
+      "groups_in_band": 6737,
+      "groups_low": 373,
+      "groups_high": 1535,
+      "neurons_low": 1252,
+      "neurons_high": 8985
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 1930.6029629707336
+    },
+    {
+     "round": 19,
+     "seeds": [
+      5153,
+      5154,
+      5155,
+      5156,
+      5157,
+      5158,
+      5159,
+      5160
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.0945,
+      14.1515,
+      14.1281,
+      14.1535,
+      14.2109,
+      14.1539,
+      14.1178,
+      14.1735
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.769527526891481,
+      "mean_rate_biased_Hz": 14.147959878364272,
+      "groups_in_band": 6773,
+      "groups_low": 326,
+      "groups_high": 1546,
+      "neurons_low": 1227,
+      "neurons_high": 8929
+     },
+     "bias_before": {
+      "mean": 4.477383346983995,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.769527526891481,
+      "mean_rate_biased_Hz": 14.147959878364272,
+      "groups_in_band": 6773,
+      "groups_low": 326,
+      "groups_high": 1546,
+      "neurons_low": 1227,
+      "neurons_high": 8929
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 2030.467612504959
+    },
+    {
+     "round": 20,
+     "seeds": [
+      5161,
+      5162,
+      5163,
+      5164,
+      5165,
+      5166,
+      5167,
+      5168
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.2318,
+      14.2652,
+      14.2624,
+      14.2655,
+      14.2291,
+      14.2697,
+      14.2143,
+      14.2965
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7710933599600599,
+      "mean_rate_biased_Hz": 14.254311714246812,
+      "groups_in_band": 6791,
+      "groups_low": 302,
+      "groups_high": 1552,
+      "neurons_low": 1019,
+      "neurons_high": 9068
+     },
+     "bias_before": {
+      "mean": 4.486870483648373,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7710933599600599,
+      "mean_rate_biased_Hz": 14.254311714246812,
+      "groups_in_band": 6791,
+      "groups_low": 302,
+      "groups_high": 1552,
+      "neurons_low": 1019,
+      "neurons_high": 9068
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 2128.8981099128723
+    },
+    {
+     "round": 21,
+     "seeds": [
+      5169,
+      5170,
+      5171,
+      5172,
+      5173,
+      5174,
+      5175,
+      5176
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.2334,
+      14.224,
+      14.134,
+      14.1323,
+      14.2154,
+      14.1957,
+      14.1879,
+      14.2247
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7791721508646122,
+      "mean_rate_biased_Hz": 14.193445627014025,
+      "groups_in_band": 6816,
+      "groups_low": 281,
+      "groups_high": 1548,
+      "neurons_low": 763,
+      "neurons_high": 8968
+     },
+     "bias_before": {
+      "mean": 4.486702144138042,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7791721508646122,
+      "mean_rate_biased_Hz": 14.193445627014025,
+      "groups_in_band": 6816,
+      "groups_low": 281,
+      "groups_high": 1548,
+      "neurons_low": 763,
+      "neurons_high": 8968
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 2225.3058104515076
+    },
+    {
+     "round": 22,
+     "seeds": [
+      5177,
+      5178,
+      5179,
+      5180,
+      5181,
+      5182,
+      5183,
+      5184
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.2753,
+      14.2574,
+      14.2842,
+      14.2396,
+      14.2755,
+      14.1324,
+      14.2178,
+      14.2176
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7780601824535923,
+      "mean_rate_biased_Hz": 14.23746766214315,
+      "groups_in_band": 6800,
+      "groups_low": 298,
+      "groups_high": 1547,
+      "neurons_low": 723,
+      "neurons_high": 9057
+     },
+     "bias_before": {
+      "mean": 4.491077009092858,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7780601824535923,
+      "mean_rate_biased_Hz": 14.23746766214315,
+      "groups_in_band": 6800,
+      "groups_low": 298,
+      "groups_high": 1547,
+      "neurons_low": 723,
+      "neurons_high": 9057
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 2331.8922922611237
+    },
+    {
+     "round": 23,
+     "seeds": [
+      5185,
+      5186,
+      5187,
+      5188,
+      5189,
+      5190,
+      5191,
+      5192
+     ],
+     "gain": 0.5,
+     "trial_mean_biased_Hz": [
+      14.1248,
+      14.2423,
+      14.1988,
+      14.1866,
+      14.2088,
+      14.1734,
+      14.1915,
+      14.1928
+     ],
+     "trial_runaway": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "runaway_seeds": [],
+     "all_trials": {
+      "frac_neurons_in_band_groups": 0.7800571869468524,
+      "mean_rate_biased_Hz": 14.189874279489857,
+      "groups_in_band": 6840,
+      "groups_low": 258,
+      "groups_high": 1547,
+      "neurons_low": 709,
+      "neurons_high": 8983
+     },
+     "bias_before": {
+      "mean": 4.491931015395479,
+      "min": 0.0,
+      "max": 15.0
+     },
+     "meets_on_round_avg": false,
+     "non_runaway": {
+      "frac_neurons_in_band_groups": 0.7800571869468524,
+      "mean_rate_biased_Hz": 14.189874279489857,
+      "groups_in_band": 6840,
+      "groups_low": 258,
+      "groups_high": 1547,
+      "neurons_low": 709,
+      "neurons_high": 8983
+     },
+     "runaway_backoff": [],
+     "elapsed_s": 2434.3685331344604
+    }
+   ],
+   "validation": {
+    "frac_neurons_in_band_groups": 0.7800118004810965,
+    "mean_rate_biased_Hz": 14.257470612263422,
+    "groups_in_band": 6839,
+    "groups_low": 245,
+    "groups_high": 1561,
+    "neurons_low": 590,
+    "neurons_high": 9104,
+    "n_runaway": 0,
+    "bias_in_limits": true,
+    "passed": false,
+    "seeds": [
+     5900,
+     5901,
+     5902,
+     5903,
+     5904,
+     5905,
+     5906,
+     5907,
+     5908,
+     5909,
+     5910,
+     5911,
+     5912,
+     5913,
+     5914,
+     5915,
+     5916,
+     5917,
+     5918,
+     5919
+    ],
+    "reason": "budget (about 40 min used)",
+    "rounds_before": 24,
+    "per_trial": [
+     {
+      "seed": 5900,
+      "mean_biased_Hz": 14.181,
+      "runaway": false,
+      "biased_neurons_spiking": 37755,
+      "kc_mean_Hz": 33.4746,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        7
+       ],
+       "Roundup": [
+        4,
+        3
+       ],
+       "MN9": [
+        29,
+        27
+       ]
+      }
+     },
+     {
+      "seed": 5901,
+      "mean_biased_Hz": 14.2625,
+      "runaway": false,
+      "biased_neurons_spiking": 37873,
+      "kc_mean_Hz": 33.5841,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        10
+       ],
+       "Roundup": [
+        1,
+        3
+       ],
+       "MN9": [
+        5,
+        3
+       ]
+      }
+     },
+     {
+      "seed": 5902,
+      "mean_biased_Hz": 14.2991,
+      "runaway": false,
+      "biased_neurons_spiking": 37839,
+      "kc_mean_Hz": 33.4889,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        5,
+        13
+       ],
+       "Roundup": [
+        0,
+        0
+       ],
+       "MN9": [
+        91,
+        99
+       ]
+      }
+     },
+     {
+      "seed": 5903,
+      "mean_biased_Hz": 14.3119,
+      "runaway": false,
+      "biased_neurons_spiking": 37913,
+      "kc_mean_Hz": 33.4891,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        9
+       ],
+       "Roundup": [
+        2,
+        1
+       ],
+       "MN9": [
+        47,
+        59
+       ]
+      }
+     },
+     {
+      "seed": 5904,
+      "mean_biased_Hz": 14.3259,
+      "runaway": false,
+      "biased_neurons_spiking": 38018,
+      "kc_mean_Hz": 33.4325,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        5,
+        12
+       ],
+       "Roundup": [
+        4,
+        2
+       ],
+       "MN9": [
+        59,
+        67
+       ]
+      }
+     },
+     {
+      "seed": 5905,
+      "mean_biased_Hz": 14.2388,
+      "runaway": false,
+      "biased_neurons_spiking": 37927,
+      "kc_mean_Hz": 33.4323,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        9
+       ],
+       "Roundup": [
+        3,
+        1
+       ],
+       "MN9": [
+        6,
+        2
+       ]
+      }
+     },
+     {
+      "seed": 5906,
+      "mean_biased_Hz": 14.2988,
+      "runaway": false,
+      "biased_neurons_spiking": 37786,
+      "kc_mean_Hz": 33.3827,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        7,
+        8
+       ],
+       "Roundup": [
+        4,
+        3
+       ],
+       "MN9": [
+        94,
+        109
+       ]
+      }
+     },
+     {
+      "seed": 5907,
+      "mean_biased_Hz": 14.2049,
+      "runaway": false,
+      "biased_neurons_spiking": 37773,
+      "kc_mean_Hz": 33.4414,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        5,
+        12
+       ],
+       "Roundup": [
+        0,
+        1
+       ],
+       "MN9": [
+        91,
+        103
+       ]
+      }
+     },
+     {
+      "seed": 5908,
+      "mean_biased_Hz": 14.249,
+      "runaway": false,
+      "biased_neurons_spiking": 37920,
+      "kc_mean_Hz": 33.5519,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        6,
+        10
+       ],
+       "Roundup": [
+        2,
+        1
+       ],
+       "MN9": [
+        35,
+        37
+       ]
+      }
+     },
+     {
+      "seed": 5909,
+      "mean_biased_Hz": 14.2051,
+      "runaway": false,
+      "biased_neurons_spiking": 37727,
+      "kc_mean_Hz": 33.3742,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        8
+       ],
+       "Roundup": [
+        3,
+        3
+       ],
+       "MN9": [
+        8,
+        5
+       ]
+      }
+     },
+     {
+      "seed": 5910,
+      "mean_biased_Hz": 14.2191,
+      "runaway": false,
+      "biased_neurons_spiking": 37873,
+      "kc_mean_Hz": 33.4562,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        7,
+        13
+       ],
+       "Roundup": [
+        16,
+        13
+       ],
+       "MN9": [
+        20,
+        28
+       ]
+      }
+     },
+     {
+      "seed": 5911,
+      "mean_biased_Hz": 14.3112,
+      "runaway": false,
+      "biased_neurons_spiking": 37845,
+      "kc_mean_Hz": 33.5181,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        8
+       ],
+       "Roundup": [
+        2,
+        3
+       ],
+       "MN9": [
+        65,
+        70
+       ]
+      }
+     },
+     {
+      "seed": 5912,
+      "mean_biased_Hz": 14.2468,
+      "runaway": false,
+      "biased_neurons_spiking": 37956,
+      "kc_mean_Hz": 33.3516,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        12
+       ],
+       "Roundup": [
+        6,
+        8
+       ],
+       "MN9": [
+        11,
+        11
+       ]
+      }
+     },
+     {
+      "seed": 5913,
+      "mean_biased_Hz": 14.2732,
+      "runaway": false,
+      "biased_neurons_spiking": 38032,
+      "kc_mean_Hz": 33.4964,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        5,
+        9
+       ],
+       "Roundup": [
+        2,
+        3
+       ],
+       "MN9": [
+        50,
+        58
+       ]
+      }
+     },
+     {
+      "seed": 5914,
+      "mean_biased_Hz": 14.2981,
+      "runaway": false,
+      "biased_neurons_spiking": 37983,
+      "kc_mean_Hz": 33.4408,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        9
+       ],
+       "Roundup": [
+        9,
+        6
+       ],
+       "MN9": [
+        40,
+        45
+       ]
+      }
+     },
+     {
+      "seed": 5915,
+      "mean_biased_Hz": 14.1712,
+      "runaway": false,
+      "biased_neurons_spiking": 37554,
+      "kc_mean_Hz": 33.3319,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        11
+       ],
+       "Roundup": [
+        3,
+        4
+       ],
+       "MN9": [
+        96,
+        110
+       ]
+      }
+     },
+     {
+      "seed": 5916,
+      "mean_biased_Hz": 14.3043,
+      "runaway": false,
+      "biased_neurons_spiking": 37908,
+      "kc_mean_Hz": 33.6475,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        12
+       ],
+       "Roundup": [
+        8,
+        4
+       ],
+       "MN9": [
+        12,
+        8
+       ]
+      }
+     },
+     {
+      "seed": 5917,
+      "mean_biased_Hz": 14.2571,
+      "runaway": false,
+      "biased_neurons_spiking": 37778,
+      "kc_mean_Hz": 33.497,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        3,
+        12
+       ],
+       "Roundup": [
+        4,
+        3
+       ],
+       "MN9": [
+        17,
+        20
+       ]
+      }
+     },
+     {
+      "seed": 5918,
+      "mean_biased_Hz": 14.2039,
+      "runaway": false,
+      "biased_neurons_spiking": 37765,
+      "kc_mean_Hz": 33.504,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        5,
+        9
+       ],
+       "Roundup": [
+        8,
+        5
+       ],
+       "MN9": [
+        19,
+        20
+       ]
+      }
+     },
+     {
+      "seed": 5919,
+      "mean_biased_Hz": 14.2875,
+      "runaway": false,
+      "biased_neurons_spiking": 37839,
+      "kc_mean_Hz": 33.3657,
+      "spikes_0.5_1.5s": {
+       "Scapula": [
+        4,
+        10
+       ],
+       "Roundup": [
+        1,
+        0
+       ],
+       "MN9": [
+        89,
+        103
+       ]
+      }
+     }
+    ]
+   },
+   "elapsed_s": 2685.8250918388367,
+   "next_tune_seed": 5193,
+   "gain": 0.5,
+   "status": "failed",
+   "val_seeds": [
+    5900,
+    5901,
+    5902,
+    5903,
+    5904,
+    5905,
+    5906,
+    5907,
+    5908,
+    5909,
+    5910,
+    5911,
+    5912,
+    5913,
+    5914,
+    5915,
+    5916,
+    5917,
+    5918,
+    5919
+   ],
+   "trial_log": [
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5001,
+     "mean_biased_Hz": 10.5836,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5002,
+     "mean_biased_Hz": 10.6057,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5003,
+     "mean_biased_Hz": 10.6079,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5004,
+     "mean_biased_Hz": 10.6151,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5005,
+     "mean_biased_Hz": 10.5904,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5006,
+     "mean_biased_Hz": 10.5946,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5007,
+     "mean_biased_Hz": 10.6017,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 0,
+     "seed": 5008,
+     "mean_biased_Hz": 10.6397,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5009,
+     "mean_biased_Hz": 10.6493,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5010,
+     "mean_biased_Hz": 10.633,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5011,
+     "mean_biased_Hz": 10.6159,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5012,
+     "mean_biased_Hz": 10.6136,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5013,
+     "mean_biased_Hz": 10.6406,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5014,
+     "mean_biased_Hz": 10.6179,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5015,
+     "mean_biased_Hz": 10.5913,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 1,
+     "seed": 5016,
+     "mean_biased_Hz": 10.6358,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5017,
+     "mean_biased_Hz": 10.7162,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5018,
+     "mean_biased_Hz": 10.6517,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5019,
+     "mean_biased_Hz": 10.6464,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5020,
+     "mean_biased_Hz": 0.0009,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5021,
+     "mean_biased_Hz": 10.6798,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5022,
+     "mean_biased_Hz": 10.6844,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5023,
+     "mean_biased_Hz": 10.7002,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 2,
+     "seed": 5024,
+     "mean_biased_Hz": 0.0007,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5025,
+     "mean_biased_Hz": 10.882,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5026,
+     "mean_biased_Hz": 10.8085,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5027,
+     "mean_biased_Hz": 10.7597,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5028,
+     "mean_biased_Hz": 0.0074,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5029,
+     "mean_biased_Hz": 10.9479,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5030,
+     "mean_biased_Hz": 10.7537,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5031,
+     "mean_biased_Hz": 10.9139,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 3,
+     "seed": 5032,
+     "mean_biased_Hz": 10.8293,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5033,
+     "mean_biased_Hz": 0.1406,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5034,
+     "mean_biased_Hz": 0.1299,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5035,
+     "mean_biased_Hz": 5.3663,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5036,
+     "mean_biased_Hz": 0.1306,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5037,
+     "mean_biased_Hz": 10.923,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5038,
+     "mean_biased_Hz": 0.092,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5039,
+     "mean_biased_Hz": 10.8325,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 4,
+     "seed": 5040,
+     "mean_biased_Hz": 10.9153,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5041,
+     "mean_biased_Hz": 0.3974,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5042,
+     "mean_biased_Hz": 11.1189,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5043,
+     "mean_biased_Hz": 11.2319,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5044,
+     "mean_biased_Hz": 0.3983,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5045,
+     "mean_biased_Hz": 11.1746,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5046,
+     "mean_biased_Hz": 11.0495,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5047,
+     "mean_biased_Hz": 11.1331,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 5,
+     "seed": 5048,
+     "mean_biased_Hz": 11.0425,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5049,
+     "mean_biased_Hz": 11.5333,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5050,
+     "mean_biased_Hz": 11.5034,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5051,
+     "mean_biased_Hz": 0.9209,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5052,
+     "mean_biased_Hz": 11.5691,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5053,
+     "mean_biased_Hz": 0.9185,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5054,
+     "mean_biased_Hz": 11.4973,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5055,
+     "mean_biased_Hz": 11.4587,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 6,
+     "seed": 5056,
+     "mean_biased_Hz": 9.1053,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5057,
+     "mean_biased_Hz": 12.0373,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5058,
+     "mean_biased_Hz": 1.6377,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5059,
+     "mean_biased_Hz": 12.0307,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5060,
+     "mean_biased_Hz": 12.0302,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5061,
+     "mean_biased_Hz": 12.0903,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5062,
+     "mean_biased_Hz": 12.0043,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5063,
+     "mean_biased_Hz": 11.9513,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 7,
+     "seed": 5064,
+     "mean_biased_Hz": 9.8594,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5065,
+     "mean_biased_Hz": 12.5547,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5066,
+     "mean_biased_Hz": 12.552,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5067,
+     "mean_biased_Hz": 8.0093,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5068,
+     "mean_biased_Hz": 2.3714,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5069,
+     "mean_biased_Hz": 12.5678,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5070,
+     "mean_biased_Hz": 12.6157,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5071,
+     "mean_biased_Hz": 12.5521,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 8,
+     "seed": 5072,
+     "mean_biased_Hz": 12.5317,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5073,
+     "mean_biased_Hz": 12.8979,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5074,
+     "mean_biased_Hz": 12.8369,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5075,
+     "mean_biased_Hz": 12.9256,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5076,
+     "mean_biased_Hz": 12.8768,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5077,
+     "mean_biased_Hz": 12.8104,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5078,
+     "mean_biased_Hz": 12.8662,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5079,
+     "mean_biased_Hz": 12.9258,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 9,
+     "seed": 5080,
+     "mean_biased_Hz": 12.9138,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5081,
+     "mean_biased_Hz": 13.3653,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5082,
+     "mean_biased_Hz": 13.3136,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5083,
+     "mean_biased_Hz": 13.2662,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5084,
+     "mean_biased_Hz": 13.4069,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5085,
+     "mean_biased_Hz": 13.3136,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5086,
+     "mean_biased_Hz": 13.3431,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5087,
+     "mean_biased_Hz": 13.318,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 10,
+     "seed": 5088,
+     "mean_biased_Hz": 13.3646,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5089,
+     "mean_biased_Hz": 13.4268,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5090,
+     "mean_biased_Hz": 13.5061,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5091,
+     "mean_biased_Hz": 13.4594,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5092,
+     "mean_biased_Hz": 13.4888,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5093,
+     "mean_biased_Hz": 13.4634,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5094,
+     "mean_biased_Hz": 13.455,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5095,
+     "mean_biased_Hz": 13.5102,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 11,
+     "seed": 5096,
+     "mean_biased_Hz": 13.5694,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5097,
+     "mean_biased_Hz": 13.7818,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5098,
+     "mean_biased_Hz": 13.8335,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5099,
+     "mean_biased_Hz": 13.8461,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5100,
+     "mean_biased_Hz": 13.7703,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5101,
+     "mean_biased_Hz": 13.7729,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5102,
+     "mean_biased_Hz": 13.8721,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5103,
+     "mean_biased_Hz": 13.776,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 12,
+     "seed": 5104,
+     "mean_biased_Hz": 13.7415,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5105,
+     "mean_biased_Hz": 13.8104,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5106,
+     "mean_biased_Hz": 13.8549,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5107,
+     "mean_biased_Hz": 13.8284,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5108,
+     "mean_biased_Hz": 13.771,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5109,
+     "mean_biased_Hz": 13.8234,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5110,
+     "mean_biased_Hz": 13.8903,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5111,
+     "mean_biased_Hz": 13.8742,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 13,
+     "seed": 5112,
+     "mean_biased_Hz": 13.8035,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5113,
+     "mean_biased_Hz": 14.0557,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5114,
+     "mean_biased_Hz": 13.9701,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5115,
+     "mean_biased_Hz": 13.9756,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5116,
+     "mean_biased_Hz": 13.9788,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5117,
+     "mean_biased_Hz": 13.8506,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5118,
+     "mean_biased_Hz": 13.9492,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5119,
+     "mean_biased_Hz": 13.9028,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 14,
+     "seed": 5120,
+     "mean_biased_Hz": 14.0578,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5121,
+     "mean_biased_Hz": 13.9553,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5122,
+     "mean_biased_Hz": 13.9795,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5123,
+     "mean_biased_Hz": 13.9863,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5124,
+     "mean_biased_Hz": 13.9487,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5125,
+     "mean_biased_Hz": 14.0621,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5126,
+     "mean_biased_Hz": 13.978,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5127,
+     "mean_biased_Hz": 14.0029,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 15,
+     "seed": 5128,
+     "mean_biased_Hz": 14.0698,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5129,
+     "mean_biased_Hz": 14.0928,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5130,
+     "mean_biased_Hz": 14.0637,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5131,
+     "mean_biased_Hz": 14.1365,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5132,
+     "mean_biased_Hz": 14.1572,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5133,
+     "mean_biased_Hz": 14.0425,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5134,
+     "mean_biased_Hz": 14.0878,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5135,
+     "mean_biased_Hz": 13.9926,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 16,
+     "seed": 5136,
+     "mean_biased_Hz": 14.0928,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5137,
+     "mean_biased_Hz": 14.1988,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5138,
+     "mean_biased_Hz": 14.0776,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5139,
+     "mean_biased_Hz": 14.1022,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5140,
+     "mean_biased_Hz": 14.1422,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5141,
+     "mean_biased_Hz": 14.1438,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5142,
+     "mean_biased_Hz": 14.1025,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5143,
+     "mean_biased_Hz": 14.0939,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 17,
+     "seed": 5144,
+     "mean_biased_Hz": 14.1564,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5145,
+     "mean_biased_Hz": 14.148,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5146,
+     "mean_biased_Hz": 14.1319,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5147,
+     "mean_biased_Hz": 14.165,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5148,
+     "mean_biased_Hz": 14.1118,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5149,
+     "mean_biased_Hz": 14.2513,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5150,
+     "mean_biased_Hz": 14.2024,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5151,
+     "mean_biased_Hz": 14.1404,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 18,
+     "seed": 5152,
+     "mean_biased_Hz": 14.1653,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5153,
+     "mean_biased_Hz": 14.0945,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5154,
+     "mean_biased_Hz": 14.1515,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5155,
+     "mean_biased_Hz": 14.1281,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5156,
+     "mean_biased_Hz": 14.1535,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5157,
+     "mean_biased_Hz": 14.2109,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5158,
+     "mean_biased_Hz": 14.1539,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5159,
+     "mean_biased_Hz": 14.1178,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 19,
+     "seed": 5160,
+     "mean_biased_Hz": 14.1735,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5161,
+     "mean_biased_Hz": 14.2318,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5162,
+     "mean_biased_Hz": 14.2652,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5163,
+     "mean_biased_Hz": 14.2624,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5164,
+     "mean_biased_Hz": 14.2655,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5165,
+     "mean_biased_Hz": 14.2291,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5166,
+     "mean_biased_Hz": 14.2697,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5167,
+     "mean_biased_Hz": 14.2143,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 20,
+     "seed": 5168,
+     "mean_biased_Hz": 14.2965,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5169,
+     "mean_biased_Hz": 14.2334,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5170,
+     "mean_biased_Hz": 14.224,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5171,
+     "mean_biased_Hz": 14.134,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5172,
+     "mean_biased_Hz": 14.1323,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5173,
+     "mean_biased_Hz": 14.2154,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5174,
+     "mean_biased_Hz": 14.1957,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5175,
+     "mean_biased_Hz": 14.1879,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 21,
+     "seed": 5176,
+     "mean_biased_Hz": 14.2247,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5177,
+     "mean_biased_Hz": 14.2753,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5178,
+     "mean_biased_Hz": 14.2574,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5179,
+     "mean_biased_Hz": 14.2842,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5180,
+     "mean_biased_Hz": 14.2396,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5181,
+     "mean_biased_Hz": 14.2755,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5182,
+     "mean_biased_Hz": 14.1324,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5183,
+     "mean_biased_Hz": 14.2178,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 22,
+     "seed": 5184,
+     "mean_biased_Hz": 14.2176,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5185,
+     "mean_biased_Hz": 14.1248,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5186,
+     "mean_biased_Hz": 14.2423,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5187,
+     "mean_biased_Hz": 14.1988,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5188,
+     "mean_biased_Hz": 14.1866,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5189,
+     "mean_biased_Hz": 14.2088,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5190,
+     "mean_biased_Hz": 14.1734,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5191,
+     "mean_biased_Hz": 14.1915,
+     "runaway": false
+    },
+    {
+     "phase": "tune",
+     "round": 23,
+     "seed": 5192,
+     "mean_biased_Hz": 14.1928,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5900,
+     "mean_biased_Hz": 14.181,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5901,
+     "mean_biased_Hz": 14.2625,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5902,
+     "mean_biased_Hz": 14.2991,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5903,
+     "mean_biased_Hz": 14.3119,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5904,
+     "mean_biased_Hz": 14.3259,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5905,
+     "mean_biased_Hz": 14.2388,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5906,
+     "mean_biased_Hz": 14.2988,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5907,
+     "mean_biased_Hz": 14.2049,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5908,
+     "mean_biased_Hz": 14.249,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5909,
+     "mean_biased_Hz": 14.2051,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5910,
+     "mean_biased_Hz": 14.2191,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5911,
+     "mean_biased_Hz": 14.3112,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5912,
+     "mean_biased_Hz": 14.2468,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5913,
+     "mean_biased_Hz": 14.2732,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5914,
+     "mean_biased_Hz": 14.2981,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5915,
+     "mean_biased_Hz": 14.1712,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5916,
+     "mean_biased_Hz": 14.3043,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5917,
+     "mean_biased_Hz": 14.2571,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5918,
+     "mean_biased_Hz": 14.2039,
+     "runaway": false
+    },
+    {
+     "phase": "validate",
+     "seed": 5919,
+     "mean_biased_Hz": 14.2875,
+     "runaway": false
+    }
+   ],
+   "validation_reason": "budget (about 40 min used)",
+   "summary": {
+    "rounds": 24,
+    "compute_wall_min": 44.763751530647276,
+    "tuning_trials": 192,
+    "tuning_runaway_trials": 0,
+    "groups_at_0": 1890,
+    "neurons_at_0": 10172,
+    "groups_at_15": 230,
+    "neurons_at_15": 552,
+    "bias_quantiles_by_group": {
+     "0": 0.0,
+     "0.1": 0.0,
+     "0.25": 1.185,
+     "0.5": 4.986,
+     "0.75": 6.202,
+     "0.9": 9.062,
+     "1": 15.0
+    },
+    "bias_mean_neuron_weighted": 4.496382948019909,
+    "kc_mean_Hz_validation": 33.463044999999994
+   }
+  }
+ },
+ "outcome": "No specified state passed calibration (STAGE1 section 3)."
+}
