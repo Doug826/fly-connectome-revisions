@@ -140,6 +140,11 @@ def main():
     ap.add_argument('--eps', type=float, default=0.25)      # Hz
     ap.add_argument('--max-step', type=float, default=0.75)  # mV
     ap.add_argument('--runaway-step', type=float, default=1.0)  # mV
+    ap.add_argument('--backoff-excitatory-only', action='store_true',
+                    help='runaway back-off only for groups whose neurons are mostly excitatory '
+                         '(sign of summed outgoing weights)')
+    ap.add_argument('--reset-gain', type=float, default=None,
+                    help='on resume, set the current gain to this value')
     ap.add_argument('--progress', default='phantom/results/calib_feasibility_progress.log')
     args = ap.parse_args()
 
@@ -166,12 +171,28 @@ def main():
         res = json.loads(out.read_text())
         bias = np.load(bias_path)
         log(f'resume at round {len(res["rounds"])}, elapsed {res["elapsed_s"]:.0f} s')
+        change = {k: v for k, v in vars(args).items() if res['settings'].get(k) != v}
+        if args.reset_gain is not None:
+            res['gain'] = args.reset_gain
+        if change:
+            res.setdefault('method_changes', []).append(
+                {'from_round': len(res['rounds']), 'changed': change})
+            res['settings'].update(vars(args))
+            log(f'method change: {change}')
     else:
         res = {'note': NOTE, 'settings': vars(args), 'group_order': 'numpy.unique of state.biased_neurons groups',
                'rounds': [], 'validations': [], 'elapsed_s': 0.0, 'next_tune_seed': SEED_TUNE_FIRST,
                'next_val_block_end': SEED_VAL_LAST, 'gain': args.gain, 'status': 'running'}
         bias = np.full(G, args.start_mv)
     gain = res['gain']
+
+    # Group sign: excitatory if the summed outgoing weight of its neurons is >= 0.
+    con = pd.read_parquet(args.con, columns=['Presynaptic_Index', 'Excitatory x Connectivity'])
+    wsum = np.bincount(con['Presynaptic_Index'].to_numpy(),
+                       weights=con['Excitatory x Connectivity'].to_numpy(), minlength=len(ids))
+    del con
+    exc_g = np.bincount(ginv, weights=(wsum[isb] >= 0).astype(float), minlength=G) / gsize >= 0.5
+    log(f'excitatory groups {int(exc_g.sum())} of {G}')
 
     def save():
         np.save(bias_path, bias)
@@ -267,6 +288,8 @@ def main():
             hot = np.zeros(G, bool)
             for t in bad:
                 hot |= t['rate_g'] > BAND[1]
+            if args.backoff_excitatory_only:
+                hot &= exc_g
             delta[hot] = np.minimum(delta[hot], -args.runaway_step)
             rnd['runaway_backoff_groups'] = int(hot.sum())
             rnd['runaway_backoff_neurons'] = int(gsize[hot].sum())
