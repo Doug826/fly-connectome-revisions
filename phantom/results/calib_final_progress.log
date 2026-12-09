@@ -1,0 +1,155 @@
+13:48:41 biased 38889 groups 8634
+13:48:42 excitatory groups 5087 of 8634
+13:48:51 network built, elapsed 12 s
+13:50:28 round 0 seeds 3001-3008 rates [9.2616, 1.5976, 1.5091, 1.5175, 10.2542, 10.5954, 7.2539, 9.9281] all: frac 0.662 mean 6.490 runaway 5 backoff [1103, 1201, 1210, 967, 1180] gain 0.160 bias mean 3.33 [-15.00, 7.02] t 109s
+13:52:02 round 1 seeds 3009-3016 rates [1.3978, 1.3769, 1.3554, 1.3712, 1.3835, 1.4007, 1.3698, 1.3619] all: frac 0.753 mean 1.377 runaway 0 backoff [] gain 0.168 bias mean 3.39 [-15.00, 7.02] t 203s
+13:53:29 round 2 seeds 3017-3024 rates [1.3787, 1.3906, 1.3935, 1.4331, 1.4283, 1.3988, 1.3792, 1.3981] all: frac 0.767 mean 1.400 runaway 0 backoff [] gain 0.176 bias mean 3.45 [-15.00, 7.02] t 290s
+13:55:01 round 3 seeds 3025-3032 rates [1.3685, 1.3538, 1.3833, 1.3805, 1.4115, 1.3636, 1.4314, 1.4174] all: frac 0.778 mean 1.389 runaway 0 backoff [] gain 0.185 bias mean 3.52 [-15.00, 7.03] t 382s
+13:56:37 round 4 seeds 3033-3040 rates [1.3943, 1.3933, 1.4506, 1.4249, 1.4197, 1.3885, 1.4458, 1.3765] all: frac 0.795 mean 1.412 runaway 0 backoff [] gain 0.194 bias mean 3.58 [-15.00, 7.03] t 478s
+13:58:04 round 5 seeds 3041-3048 rates [1.542, 1.4839, 1.4919, 1.4848, 1.4198, 1.4724, 1.507, 1.4381] all: frac 0.834 mean 1.480 runaway 0 backoff [] gain 0.204 bias mean 3.63 [-15.00, 7.01] t 565s
+13:59:31 round 6 seeds 3049-3056 rates [1.4842, 1.5345, 1.4802, 1.5322, 8.9383, 1.4681, 1.4828, 1.473] all: frac 0.873 mean 2.424 runaway 1 backoff [881] gain 0.163 bias mean 3.64 [-15.00, 7.01] t 652s
+14:00:57 round 7 seeds 3057-3064 rates [1.4882, 1.539, 1.4895, 1.5565, 1.4919, 1.5233, 1.4746, 1.4718] all: frac 0.854 mean 1.504 runaway 0 backoff [] gain 0.172 bias mean 3.68 [-15.00, 7.01] t 738s
+14:02:24 round 8 seeds 3065-3072 rates [1.522, 1.5277, 1.5154, 1.5258, 1.4926, 1.5726, 1.5814, 1.4996] all: frac 0.865 mean 1.530 runaway 0 backoff [] gain 0.180 bias mean 3.72 [-15.00, 7.00] t 825s
+14:03:57 round 9 seeds 3073-3080 rates [1.5753, 1.5627, 1.5389, 1.5738, 1.5514, 1.5676, 1.6123, 1.5378] all: frac 0.876 mean 1.565 runaway 0 backoff [] gain 0.189 bias mean 3.75 [-15.00, 7.00] t 918s
+14:05:28 round 10 seeds 3081-3088 rates [1.6938, 1.6256, 1.586, 1.6259, 1.6241, 1.5488, 1.5933, 1.6938] all: frac 0.885 mean 1.624 runaway 0 backoff [] gain 0.199 bias mean 3.78 [-15.00, 6.99] t 1008s
+14:07:04 round 11 seeds 3089-3096 rates [1.6374, 1.637, 1.6017, 1.6343, 10.769, 1.6197, 1.5711, 1.5965] all: frac 0.881 mean 2.758 runaway 1 backoff [1124] gain 0.159 bias mean 3.75 [-15.00, 6.98] t 1104s
+14:08:28 round 12 seeds 3097-3104 rates [1.493, 1.5566, 1.5414, 1.5161, 1.4893, 1.5488, 1.4777, 1.5722] all: frac 0.855 mean 1.524 runaway 0 backoff [] gain 0.167 bias mean 3.78 [-15.00, 6.99] t 1188s
+14:09:55 round 13 seeds 3105-3112 rates [7.4013, 5.7528, 1.5327, 1.6155, 1.5855, 7.3089, 1.5792, 1.5613] all: frac 0.851 mean 3.542 runaway 2 backoff [874, 854] gain 0.133 bias mean 3.68 [-15.00, 7.00] t 1276s
+14:11:20 round 14 seeds 3113-3120 rates [1.5425, 1.542, 1.5304, 1.5961, 1.5275, 1.5438, 1.5657, 1.5451] all: frac 0.861 mean 1.549 runaway 0 backoff [] gain 0.140 bias mean 3.71 [-15.00, 7.00] t 1361s
+14:12:49 round 15 seeds 3121-3128 rates [1.5288, 1.6359, 1.5789, 1.6021, 1.5896, 1.5699, 7.8401, 1.5751] all: frac 0.902 mean 2.365 runaway 1 backoff [839] gain 0.112 bias mean 3.70 [-15.00, 7.00] t 1449s
+14:14:13 round 16 seeds 3129-3136 rates [2.6611, 1.5582, 1.5762, 1.5644, 1.5867, 1.5627, 1.5716, 1.5856] all: frac 0.909 mean 1.708 runaway 0 backoff [] gain 0.118 bias mean 3.70 [-15.00, 7.00] t 1533s
+14:14:13 validation (converged at round 16) on seeds 3900-3919
+14:17:47 {
+ "status": "failed",
+ "rounds": 17,
+ "compute_wall_min": 29.131960173447926,
+ "tuning_trials": 136,
+ "tuning_runaway_trials": 10,
+ "validation": {
+  "frac_neurons_in_band_groups": 0.8933374476072925,
+  "mean_rate_biased_Hz": 1.5788140605312557,
+  "bias_in_limits": true,
+  "n_runaway": 0,
+  "success": false
+ },
+ "bias_distribution_mV": {
+  "groups_negative": 801,
+  "neurons_negative": 1924,
+  "groups_at_minus15": 42,
+  "groups_at_plus15": 0,
+  "quantiles_by_group": {
+   "0": -15.0,
+   "0.1": 0.323,
+   "0.25": 2.829,
+   "0.5": 4.209,
+   "0.75": 4.52,
+   "0.9": 4.624,
+   "1": 6.996
+  },
+  "mean_neuron_weighted": 3.6984502540907873
+ },
+ "largest_high_groups": {
+  "DNge024": [
+   6,
+   4.808,
+   3.93
+  ],
+  "cL21": [
+   4,
+   9.213,
+   -15.0
+  ],
+  "PVLP017": [
+   2,
+   4.125,
+   -15.0
+  ],
+  "PVLP106": [
+   2,
+   5.9,
+   -15.0
+  ],
+  "PVLP061": [
+   2,
+   4.1,
+   -15.0
+  ],
+  "PVLP011": [
+   2,
+   39.725,
+   -15.0
+  ],
+  "LHAD1g1": [
+   2,
+   9.375,
+   -15.0
+  ],
+  "PVLP018": [
+   2,
+   4.675,
+   -15.0
+  ],
+  "DNge137": [
+   2,
+   8.575,
+   3.28
+  ],
+  "DNge078": [
+   2,
+   5.35,
+   1.77
+  ]
+ },
+ "largest_low_groups": {
+  "PFNm": [
+   83,
+   0.495,
+   3.72
+  ],
+  "PAM08": [
+   45,
+   0.028,
+   2.47
+  ],
+  "PAM01": [
+   41,
+   0.045,
+   2.64
+  ],
+  "PAM04": [
+   32,
+   0.03,
+   2.48
+  ],
+  "lLN1_bc": [
+   30,
+   0.0,
+   -0.32
+  ],
+  "LHPV5c1": [
+   29,
+   0.05,
+   2.97
+  ],
+  "PAM12": [
+   23,
+   0.039,
+   2.69
+  ],
+  "vDeltaI_a": [
+   21,
+   0.274,
+   3.46
+  ],
+  "PAM05": [
+   21,
+   0.057,
+   2.93
+  ],
+  "LHPV5b3": [
+   20,
+   0.188,
+   3.51
+  ]
+ }
+}

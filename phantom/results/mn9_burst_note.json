@@ -1,0 +1,212 @@
+{
+ "note": "EXPLORATORY, information only: one extra no-stimulus trial (seed 2992, biases from calib_feasibility_nokc_bias.npy, rest start, Kenyon cells unbiased and noise-free) to see what drove the MN9 burst. Drive = presynaptic spikes in the window (shifted by the 1.8 ms delay) x summed signed weight onto the two MN9s.",
+ "seed": 2992,
+ "mn9_spikes_0.5_1.5s": [
+  99,
+  126
+ ],
+ "burst_window_s": [
+  0.6002,
+  1.4006
+ ],
+ "pre_burst_window_s": [
+  -0.2002,
+  0.6002
+ ],
+ "n_presynaptic_neurons": 387,
+ "total_drive_burst": 58099.0,
+ "total_drive_pre_burst": 20380.0,
+ "excitatory_drive_burst": 72872.0,
+ "inhibitory_drive_burst": -14773.0,
+ "top_inputs": [
+  {
+   "flywire_id": 720575940636552805,
+   "cell_type": "CB0216",
+   "super_class": "central",
+   "weight": 285.0,
+   "spikes_in_window": 127,
+   "drive": 36195.0,
+   "pre_window_spikes": 50
+  },
+  {
+   "flywire_id": 720575940633316307,
+   "cell_type": "CB0216",
+   "super_class": "central",
+   "weight": 269.0,
+   "spikes_in_window": 127,
+   "drive": 34163.0,
+   "pre_window_spikes": 50
+  },
+  {
+   "flywire_id": 720575940626073637,
+   "cell_type": "CB0912",
+   "super_class": "central",
+   "weight": -109.0,
+   "spikes_in_window": 61,
+   "drive": -6649.0,
+   "pre_window_spikes": 23
+  },
+  {
+   "flywire_id": 720575940622021637,
+   "cell_type": "CB0912",
+   "super_class": "central",
+   "weight": -71.0,
+   "spikes_in_window": 54,
+   "drive": -3834.0,
+   "pre_window_spikes": 21
+  },
+  {
+   "flywire_id": 720575940629412682,
+   "cell_type": "CB0909",
+   "super_class": "central",
+   "weight": -25.0,
+   "spikes_in_window": 49,
+   "drive": -1225.0,
+   "pre_window_spikes": 19
+  },
+  {
+   "flywire_id": 720575940620497062,
+   "cell_type": "CB0909",
+   "super_class": "central",
+   "weight": -31.0,
+   "spikes_in_window": 35,
+   "drive": -1085.0,
+   "pre_window_spikes": 15
+  },
+  {
+   "flywire_id": 720575940607272649,
+   "cell_type": "CB0553",
+   "super_class": "central",
+   "weight": 475.0,
+   "spikes_in_window": 1,
+   "drive": 475.0,
+   "pre_window_spikes": 1
+  },
+  {
+   "flywire_id": 720575940623211725,
+   "cell_type": "CB0553",
+   "super_class": "central",
+   "weight": 425.0,
+   "spikes_in_window": 1,
+   "drive": 425.0,
+   "pre_window_spikes": 1
+  },
+  {
+   "flywire_id": 720575940628659049,
+   "cell_type": "DNge137",
+   "super_class": "descending",
+   "weight": 9.0,
+   "spikes_in_window": 34,
+   "drive": 306.0,
+   "pre_window_spikes": 15
+  },
+  {
+   "flywire_id": 720575940627293540,
+   "cell_type": "CB0806",
+   "super_class": "central",
+   "weight": -199.0,
+   "spikes_in_window": 1,
+   "drive": -199.0,
+   "pre_window_spikes": 1
+  },
+  {
+   "flywire_id": 720575940626229849,
+   "cell_type": "CB0893",
+   "super_class": "central",
+   "weight": 199.0,
+   "spikes_in_window": 1,
+   "drive": 199.0,
+   "pre_window_spikes": 1
+  },
+  {
+   "flywire_id": 720575940622921827,
+   "cell_type": "CB0893",
+   "super_class": "central",
+   "weight": 196.0,
+   "spikes_in_window": 1,
+   "drive": 196.0,
+   "pre_window_spikes": 1
+  },
+  {
+   "flywire_id": 720575940622933765,
+   "cell_type": "DNge137",
+   "super_class": "descending",
+   "weight": 3.0,
+   "spikes_in_window": 58,
+   "drive": 174.0,
+   "pre_window_spikes": 22
+  },
+  {
+   "flywire_id": 720575940633529548,
+   "cell_type": "DNg74_a",
+   "super_class": "descending",
+   "weight": -29.0,
+   "spikes_in_window": 4,
+   "drive": -116.0,
+   "pre_window_spikes": 4
+  },
+  {
+   "flywire_id": 720575940633315921,
+   "cell_type": "CB0462",
+   "super_class": "central",
+   "weight": -2.0,
+   "spikes_in_window": 55,
+   "drive": -110.0,
+   "pre_window_spikes": 20
+  }
+ ],
+ "top_cell_types": {
+  "CB0216": {
+   "drive": 70358.0,
+   "spikes": 254,
+   "pre_burst_drive": 27700.0
+  },
+  "CB0912": {
+   "drive": -10483.0,
+   "spikes": 115,
+   "pre_burst_drive": -3998.0
+  },
+  "CB0909": {
+   "drive": -2310.0,
+   "spikes": 84,
+   "pre_burst_drive": -940.0
+  },
+  "CB0553": {
+   "drive": 900.0,
+   "spikes": 2,
+   "pre_burst_drive": 900.0
+  },
+  "DNge137": {
+   "drive": 480.0,
+   "spikes": 92,
+   "pre_burst_drive": 201.0
+  },
+  "CB0893": {
+   "drive": 395.0,
+   "spikes": 2,
+   "pre_burst_drive": 395.0
+  },
+  "CB0806": {
+   "drive": -199.0,
+   "spikes": 1,
+   "pre_burst_drive": -1293.0
+  },
+  "CB0047": {
+   "drive": -165.0,
+   "spikes": 2,
+   "pre_burst_drive": -365.0
+  },
+  "DNg74_a": {
+   "drive": -156.0,
+   "spikes": 6,
+   "pre_burst_drive": -176.0
+  },
+  "DNg90": {
+   "drive": -150.0,
+   "spikes": 2,
+   "pre_burst_drive": -150.0
+  }
+ },
+ "mean_biased_Hz_0.5_1.5s": 1.5419784514901387,
+ "wall_s": 16.5051748752594
+}
