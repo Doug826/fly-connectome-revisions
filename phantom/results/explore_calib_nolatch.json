@@ -1,0 +1,2613 @@
+{
+ "note": "EXPLORATORY: chosen after seeing earlier results; not part of the pre-registered analysis and not the calibrated state of STAGE1.md. Run exactly as phantom/exploratory/RETUNE_NOLATCH_RULE.md (committed before any run). Rest start, Kenyon cells and the 85 biased neurons of strongly reciprocal excitatory pairs (explore_cb0216, both weights >= 102) unbiased and noise-free, bias in [-15, 15] mV, no stimulus, seeds 6001+ (tuning) and 6900-6919 (validation).",
+ "rule": "phantom/exploratory/RETUNE_NOLATCH_RULE.md",
+ "settings": {
+  "per_round": 8,
+  "gain_start": 0.2,
+  "gain_min": 0.1,
+  "gain_max": 0.3,
+  "eps_Hz": 0.25,
+  "max_step_mV": 0.75,
+  "runaway_backoff_mV": 0.5,
+  "runaway_Hz": 6.0,
+  "validate_after_min": 80.0,
+  "budget_min": 90.0,
+  "tune_seed_first": 6001,
+  "val_seeds": [
+   6900,
+   6901,
+   6902,
+   6903,
+   6904,
+   6905,
+   6906,
+   6907,
+   6908,
+   6909,
+   6910,
+   6911,
+   6912,
+   6913,
+   6914,
+   6915,
+   6916,
+   6917,
+   6918,
+   6919
+  ],
+  "warm": "phantom/results/calib_final_bias.npy",
+  "latch_source": "phantom/results/explore_cb0216.json",
+  "comp": "/home/claude/ext/shiu_wt/Completeness_783.csv",
+  "con": "/home/claude/ext/shiu_wt/Connectivity_783.parquet",
+  "annot": "/home/claude/ext/annot/supplemental_files/Supplemental_file1_neuron_annotations.tsv"
+ },
+ "biased_set": {
+  "neurons": 38804,
+  "groups": 8615,
+  "latch_neurons_total": 87,
+  "latch_neurons_removed_from_biased": 85,
+  "groups_dropped": [
+   "AVLP370a",
+   "AVLP370b",
+   "CB0216",
+   "CB0756",
+   "CB0910",
+   "DP1l_adPN",
+   "DP1m_adPN",
+   "LT1a",
+   "LT1b",
+   "MBON26",
+   "PS061",
+   "VA6_adPN",
+   "VL2a_adPN",
+   "VP2_adPN",
+   "lLN2F_a",
+   "lLN2T_c",
+   "lLN2X04",
+   "lLN2X05",
+   "v2LN30"
+  ]
+ },
+ "group_order": "numpy.unique of group labels of the biased set without Kenyon cells and without the latch neurons",
+ "rounds": [
+  {
+   "round": 0,
+   "seeds": [
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008
+   ],
+   "trial_mean_biased_Hz": [
+    1.5369,
+    9.4191,
+    1.5759,
+    1.5377,
+    1.562,
+    1.5821,
+    1.6007,
+    1.5467
+   ],
+   "runaway_seeds": [
+    6002
+   ],
+   "gain": 0.2,
+   "all_trials": {
+    "frac_neurons_in_band_groups": 0.8924079991753427,
+    "mean_rate_biased_Hz": 2.545130656633337,
+    "groups_in_band": 7384,
+    "groups_low": 227,
+    "groups_high": 1004,
+    "neurons_low": 647,
+    "neurons_high": 3528
+   },
+   "mn9_summed_spikes": [
+    6,
+    6,
+    19,
+    7,
+    14,
+    11,
+    13,
+    6
+   ],
+   "bias_before": {
+    "mean": 3.707517075953441,
+    "min": -15.0,
+    "max": 6.996283053214507
+   },
+   "meets_on_round_avg": false,
+   "non_runaway": {
+    "frac_neurons_in_band_groups": 0.8889289763941862,
+    "mean_rate_biased_Hz": 1.5631341393376235,
+    "groups_in_band": 7370,
+    "groups_low": 1225,
+    "groups_high": 20,
+    "neurons_low": 4269,
+    "neurons_high": 41
+   },
+   "runaway_backoff": [
+    {
+     "seed": 6002,
+     "groups": 955,
+     "neurons": 3597,
+     "group_labels": [
+      "5-HTPMPD01",
+      "AL-AST1",
+      "AL-MBDL1",
+      "ALIN8",
+      "ALON1",
+      "ALON2",
+      "AN_GNG_40",
+      "AN_GNG_SAD_12",
+      "AN_multi_102",
+      "AN_multi_54",
+      "AOTU032,AOTU034",
+      "AOTU065",
+      "ATL006",
+      "ATL012",
+      "ATL015",
+      "ATL017,ATL018",
+      "ATL025",
+      "ATL028",
+      "ATL029",
+      "ATL031",
+      "ATL032",
+      "ATL042",
+      "ATL043",
+      "AVLP040",
+      "AVLP042",
+      "AVLP280",
+      "AVLP314",
+      "AVLP432",
+      "AVLP496a",
+      "AVLP532",
+      "AVLP538",
+      "AVLP593",
+      "AVLP594",
+      "AVLP596",
+      "CB0034",
+      "CB0065",
+      "CB0117",
+      "CB0124",
+      "CB0130",
+      "CB0131",
+      "CB0244",
+      "CB0279",
+      "CB0292",
+      "CB0316",
+      "CB0339",
+      "CB0349",
+      "CB0356",
+      "CB0359",
+      "CB0379",
+      "CB0429",
+      "CB0437",
+      "CB0448",
+      "CB0463",
+      "CB0468",
+      "CB0477",
+      "CB0595",
+      "CB0617",
+      "CB0635",
+      "CB0641",
+      "CB0683",
+      "CB0734",
+      "CB0746",
+      "CB0894",
+      "CB0934",
+      "CB0939",
+      "CB0942",
+      "CB0946",
+      "CB0947",
+      "CB0948",
+      "CB0952",
+      "CB0957",
+      "CB0966",
+      "CB0972",
+      "CB0994",
+      "CB0996",
+      "CB0997",
+      "CB1008",
+      "CB1031",
+      "CB1033",
+      "CB1085",
+      "CB1091",
+      "CB1102",
+      "CB1104",
+      "CB1106",
+      "CB1113",
+      "CB1114",
+      "CB1167",
+      "CB1183",
+      "CB1184",
+      "CB1200",
+      "CB1201",
+      "CB1213",
+      "CB1237",
+      "CB1238",
+      "CB1240",
+      "CB1241",
+      "CB1243",
+      "CB1244",
+      "CB1245",
+      "CB1259",
+      "CB1263",
+      "CB1266",
+      "CB1272",
+      "CB1276",
+      "CB1289",
+      "CB1300",
+      "CB1305",
+      "CB1308",
+      "CB1320",
+      "CB1321",
+      "CB1326",
+      "CB1328",
+      "CB1348",
+      "CB1354",
+      "CB1357",
+      "CB1378",
+      "CB1387",
+      "CB1413",
+      "CB1429",
+      "CB1437",
+      "CB1448",
+      "CB1461",
+      "CB1473",
+      "CB1485",
+      "CB1491",
+      "CB1494",
+      "CB1500",
+      "CB1512",
+      "CB1513",
+      "CB1524",
+      "CB1531",
+      "CB1551",
+      "CB1560",
+      "CB1570",
+      "CB1604",
+      "CB1629",
+      "CB1640",
+      "CB1644",
+      "CB1655",
+      "CB1656",
+      "CB1663",
+      "CB1665",
+      "CB1667",
+      "CB1676",
+      "CB1691",
+      "CB1700",
+      "CB1704",
+      "CB1721",
+      "CB1727",
+      "CB1734",
+      "CB1737",
+      "CB1752",
+      "CB1776",
+      "CB1784",
+      "CB1799",
+      "CB1800",
+      "CB1804",
+      "CB1811",
+      "CB1818",
+      "CB1843",
+      "CB1857",
+      "CB1859",
+      "CB1870",
+      "CB1875",
+      "CB1902",
+      "CB1909",
+      "CB1924",
+      "CB1933",
+      "CB1947",
+      "CB1950",
+      "CB1953",
+      "CB1961",
+      "CB1988",
+      "CB1989",
+      "CB1992",
+      "CB2005",
+      "CB2011",
+      "CB2014",
+      "CB2015",
+      "CB2025",
+      "CB2031",
+      "CB2035",
+      "CB2047",
+      "CB2048",
+      "CB2051",
+      "CB2057",
+      "CB2063",
+      "CB2079",
+      "CB2092",
+      "CB2097",
+      "CB2105",
+      "CB2115",
+      "CB2122",
+      "CB2129",
+      "CB2133",
+      "CB2159",
+      "CB2161",
+      "CB2164",
+      "CB2172",
+      "CB2174",
+      "CB2180",
+      "CB2183",
+      "CB2184",
+      "CB2206",
+      "CB2214",
+      "CB2215",
+      "CB2224",
+      "CB2226",
+      "CB2249",
+      "CB2265",
+      "CB2267_a",
+      "CB2267_b",
+      "CB2286",
+      "CB2296",
+      "CB2379",
+      "CB2398",
+      "CB2408",
+      "CB2414",
+      "CB2419",
+      "CB2424",
+      "CB2428",
+      "CB2436",
+      "CB2442",
+      "CB2444",
+      "CB2467",
+      "CB2470",
+      "CB2471",
+      "CB2476",
+      "CB2494",
+      "CB2524",
+      "CB2534",
+      "CB2544",
+      "CB2551",
+      "CB2552",
+      "CB2559",
+      "CB2596",
+      "CB2632",
+      "CB2659",
+      "CB2667",
+      "CB2669",
+      "CB2679",
+      "CB2680",
+      "CB2687",
+      "CB2693",
+      "CB2699",
+      "CB2701",
+      "CB2706",
+      "CB2713",
+      "CB2714",
+      "CB2743",
+      "CB2744",
+      "CB2747",
+      "CB2749",
+      "CB2759",
+      "CB2791",
+      "CB2793",
+      "CB2796",
+      "CB2802",
+      "CB2805",
+      "CB2810",
+      "CB2841",
+      "CB2842",
+      "CB2845",
+      "CB2846",
+      "CB2848",
+      "CB2877",
+      "CB2887",
+      "CB2892",
+      "CB2895",
+      "CB2907",
+      "CB2918",
+      "CB2919",
+      "CB2924",
+      "CB2925",
+      "CB2927",
+      "CB2934",
+      "CB2976",
+      "CB2977",
+      "CB2979",
+      "CB2987",
+      "CB3008",
+      "CB3009",
+      "CB3021",
+      "CB3023",
+      "CB3030",
+      "CB3040",
+      "CB3048",
+      "CB3054",
+      "CB3089",
+      "CB3107",
+      "CB3112",
+      "CB3114",
+      "CB3117",
+      "CB3121",
+      "CB3124",
+      "CB3132",
+      "CB3133",
+      "CB3138",
+      "CB3148",
+      "CB3154",
+      "CB3160",
+      "CB3198",
+      "CB3205",
+      "CB3206",
+      "CB3208",
+      "CB3212",
+      "CB3240",
+      "CB3241",
+      "CB3248",
+      "CB3260",
+      "CB3269",
+      "CB3280",
+      "CB3284",
+      "CB3291",
+      "CB3299",
+      "CB3304",
+      "CB3317",
+      "CB3328",
+      "CB3339",
+      "CB3340",
+      "CB3345",
+      "CB3347",
+      "CB3356",
+      "CB3357",
+      "CB3359",
+      "CB3369",
+      "CB3374",
+      "CB3383",
+      "CB3390",
+      "CB3424",
+      "CB3441",
+      "CB3448",
+      "CB3452",
+      "CB3458",
+      "CB3467",
+      "CB3468",
+      "CB3476",
+      "CB3501",
+      "CB3504",
+      "CB3507",
+      "CB3510",
+      "CB3523",
+      "CB3554",
+      "CB3557",
+      "CB3584",
+      "CB3592",
+      "CB3604",
+      "CB3623",
+      "CB3633",
+      "CB3653",
+      "CB3654",
+      "CB3658",
+      "CB3665",
+      "CB3672",
+      "CB3674",
+      "CB3678",
+      "CB3679",
+      "CB3697",
+      "CB3735",
+      "CB3774",
+      "CB3776",
+      "CB3778",
+      "CB3780",
+      "CB3781",
+      "CB3869",
+      "CB3873",
+      "CB3937",
+      "CB4193",
+      "CB4202",
+      "CB4218",
+      "CB4219",
+      "CB4220",
+      "CB4242",
+      "CL021",
+      "CL023",
+      "CL053",
+      "CL057,CL106",
+      "CL075a",
+      "CL080",
+      "CL092",
+      "CL099a",
+      "CL099b",
+      "CL099c",
+      "CL100",
+      "CL110",
+      "CL112",
+      "CL129",
+      "CL200",
+      "CL267",
+      "CL268",
+      "CL271",
+      "CL272_a",
+      "CL272_b",
+      "CL322",
+      "CL323a",
+      "CL323b",
+      "CL339",
+      "CRE001",
+      "CRE005",
+      "CRE009",
+      "CRE011",
+      "CRE015",
+      "CRE016",
+      "CRE017",
+      "CRE019",
+      "CRE020",
+      "CRE065",
+      "CRE069",
+      "CRE076",
+      "CRE077",
+      "CRE078",
+      "CRE080a",
+      "CRE082",
+      "CRE088",
+      "CRE096",
+      "CRE103b",
+      "CSD",
+      "DA1_lPN",
+      "DA2_lPN",
+      "DA3_adPN",
+      "DA4l_adPN",
+      "DA4m_adPN",
+      "DC1_adPN",
+      "DC2_adPN",
+      "DC3_adPN",
+      "DC4_adPN",
+      "DL1_adPN",
+      "DL2d_adPN",
+      "DL2v_adPN",
+      "DL3_lPN",
+      "DL4_adPN",
+      "DL5_adPN",
+      "DM1_lPN",
+      "DM2_lPN",
+      "DM3_adPN",
+      "DM4_adPN",
+      "DM5_lPN",
+      "DM6_adPN",
+      "DNa02",
+      "DNa08",
+      "DNae006",
+      "DNb05",
+      "DNbe001",
+      "DNbe007",
+      "DNc01",
+      "DNc02",
+      "DNd02",
+      "DNd05",
+      "DNde005",
+      "DNg104",
+      "DNg13",
+      "DNg15",
+      "DNg19",
+      "DNg30",
+      "DNg35",
+      "DNg39",
+      "DNg57",
+      "DNg63",
+      "DNg78",
+      "DNg86",
+      "DNge008",
+      "DNge037",
+      "DNge041",
+      "DNge047",
+      "DNge053",
+      "DNge056",
+      "DNge068",
+      "DNge075",
+      "DNge081",
+      "DNge124",
+      "DNge132",
+      "DNge133",
+      "DNge138",
+      "DNge150",
+      "DNge151",
+      "DNp02",
+      "DNp05",
+      "DNp10",
+      "DNp102",
+      "DNp12",
+      "DNp29",
+      "DNp31",
+      "DNp32",
+      "DNp42",
+      "DNp43",
+      "DNp46",
+      "DNp56",
+      "DNp62",
+      "DNp71",
+      "DNpe002",
+      "DNpe003",
+      "DNpe005",
+      "DNpe021",
+      "DNpe037",
+      "DNpe038",
+      "DNpe043",
+      "DNpe046",
+      "DNpe053",
+      "DPM",
+      "DSKMP3",
+      "D_adPN",
+      "FB1C",
+      "FB1G",
+      "FB1H",
+      "FB2B",
+      "FB4Y",
+      "FB5AB",
+      "FB5H",
+      "FLA101f_a",
+      "IB020",
+      "LAL011",
+      "LAL022",
+      "LAL023",
+      "LAL030a",
+      "LAL030b",
+      "LAL030c",
+      "LAL030d",
+      "LAL031",
+      "LAL035",
+      "LAL037",
+      "LAL114",
+      "LAL128",
+      "LAL144a",
+      "LAL144b",
+      "LAL182",
+      "LAL199",
+      "LHAD1a1",
+      "LHAD1a2",
+      "LHAD1a3,LHAD1f5",
+      "LHAD1a4a",
+      "LHAD1b2_a,LHAD1b2_c",
+      "LHAD1b3",
+      "LHAD1b4",
+      "LHAD1c2a",
+      "LHAD1c2b",
+      "LHAD1c2c",
+      "LHAD1c3",
+      "LHAD1d1",
+      "LHAD1d2",
+      "LHAD2b1",
+      "LHAD2c3b",
+      "LHAD2c3c",
+      "LHAD2e1",
+      "LHAD2e3",
+      "LHAD3a10",
+      "LHAD3a8",
+      "LHAD3d4",
+      "LHAV1a1",
+      "LHAV1a3",
+      "LHAV1a4",
+      "LHAV1b1",
+      "LHAV1b3",
+      "LHAV1d1",
+      "LHAV1d2",
+      "LHAV2a3a",
+      "LHAV2a3b",
+      "LHAV2a3c",
+      "LHAV2b1",
+      "LHAV2b10",
+      "LHAV2b11",
+      "LHAV2b2a",
+      "LHAV2b2b",
+      "LHAV2b6",
+      "LHAV2b7_a",
+      "LHAV2b7_b",
+      "LHAV2b9",
+      "LHAV2d1",
+      "LHAV2g1a",
+      "LHAV2g1b",
+      "LHAV2g2_a",
+      "LHAV2g2_b",
+      "LHAV2g3",
+      "LHAV2g5",
+      "LHAV2k10",
+      "LHAV2k13",
+      "LHAV2k6",
+      "LHAV2k8",
+      "LHAV2o1",
+      "LHAV3a1",
+      "LHAV3a1_c",
+      "LHAV3b12",
+      "LHAV3c1",
+      "LHAV3e2",
+      "LHAV3e3a",
+      "LHAV3e3b",
+      "LHAV3g2",
+      "LHAV3h1",
+      "LHAV3i1",
+      "LHAV3j1",
+      "LHAV3k1",
+      "LHAV3k2",
+      "LHAV3k3",
+      "LHAV3k4",
+      "LHAV3k6",
+      "LHAV3q1",
+      "LHAV5a1",
+      "LHAV5a10_b",
+      "LHAV5a2_a1",
+      "LHAV5a2_a2",
+      "LHAV5a2_a3",
+      "LHAV5a2_a4",
+      "LHAV5a2_b",
+      "LHAV5d1",
+      "LHAV6a1",
+      "LHAV6a3",
+      "LHAV6b1",
+      "LHAV6b4",
+      "LHAV6e1",
+      "LHAV7b1",
+      "LHAV9a1_b",
+      "LHCENT11",
+      "LHPD4c1",
+      "LHPD5d1",
+      "LHPV10a1a",
+      "LHPV10a1b",
+      "LHPV10b1",
+      "LHPV11a1",
+      "LHPV1c1",
+      "LHPV1c2",
+      "LHPV2g1",
+      "LHPV2h1",
+      "LHPV2i1a",
+      "LHPV2i1b",
+      "LHPV2i2a",
+      "LHPV2i2b",
+      "LHPV3a1",
+      "LHPV3b1_b",
+      "LHPV3c1",
+      "LHPV4m1",
+      "LHPV5a1",
+      "LHPV5b1",
+      "LHPV5b2",
+      "LHPV5b3",
+      "LHPV5b4",
+      "LHPV5c1",
+      "LHPV5c2",
+      "LHPV5d1",
+      "LHPV5e1",
+      "LHPV5e2",
+      "LHPV5e3",
+      "LHPV5i1",
+      "LHPV6a1",
+      "LHPV6a10",
+      "LHPV6a3",
+      "LHPV6c1",
+      "LHPV6c2",
+      "LHPV6d1",
+      "LHPV6f1",
+      "LHPV6h1",
+      "LHPV6h3,SLP276",
+      "LHPV6r1",
+      "LHPV7a1a",
+      "LHPV7a1b",
+      "LHPV7a2",
+      "LHPV7b1",
+      "LHPV7c1",
+      "LHPV8a1",
+      "LT53,PLP098",
+      "LT86",
+      "LTe20",
+      "LTe51",
+      "MBON05",
+      "MBON12",
+      "MBON13",
+      "MBON14",
+      "MBON15",
+      "MBON15-like",
+      "MBON18",
+      "MBON19",
+      "MBON21",
+      "MBON22",
+      "MBON23",
+      "MBON24",
+      "MBON33",
+      "MBON35",
+      "MTe28",
+      "M_adPNm3",
+      "M_adPNm6",
+      "M_adPNm7",
+      "M_adPNm8",
+      "M_ilPNm90,M_ilPN8t91",
+      "M_imPNl92",
+      "M_l2PN10t19b",
+      "M_l2PN3t18",
+      "M_l2PNl20",
+      "M_l2PNl21",
+      "M_l2PNl23",
+      "M_l2PNm14",
+      "M_l2PNm16",
+      "M_l2PNm17",
+      "M_lPNm11A",
+      "M_lPNm11B",
+      "M_lPNm11C",
+      "M_lPNm11D",
+      "M_lvPNm24",
+      "M_lvPNm25",
+      "M_lvPNm26",
+      "M_lvPNm27",
+      "M_lvPNm28",
+      "M_lvPNm29",
+      "M_lvPNm31",
+      "M_lvPNm35",
+      "M_lvPNm40",
+      "M_lvPNm41",
+      "M_lvPNm42",
+      "M_lvPNm43",
+      "M_spPN4t9",
+      "M_spPN5t10",
+      "NPFL1-I",
+      "OA-AL2b1",
+      "OA-AL2i4",
+      "OA-VPM4",
+      "OA-VUMa1",
+      "OA-VUMa2",
+      "OA-VUMa5",
+      "OA-VUMa6",
+      "OA-VUMa8",
+      "PAM01",
+      "PAM04",
+      "PAM05",
+      "PAM07",
+      "PAM08",
+      "PAM09",
+      "PAM10",
+      "PAM11",
+      "PAM12",
+      "PAM13",
+      "PLP058",
+      "PLP059b",
+      "PLP064_a",
+      "PLP064_b",
+      "PLP065a",
+      "PLP065b",
+      "PLP067a",
+      "PLP067b",
+      "PLP068",
+      "PLP073",
+      "PLP095",
+      "PLP096",
+      "PLP097",
+      "PLP123",
+      "PLP130",
+      "PLP150a",
+      "PLP150b",
+      "PLP150c",
+      "PLP155",
+      "PLP156",
+      "PLP187",
+      "PLP190",
+      "PLP198,SLP361",
+      "PLP209",
+      "PLP211",
+      "PLP223",
+      "PLP229",
+      "PLP231",
+      "PLP239",
+      "PLP243",
+      "PLP251",
+      "PPL101",
+      "PPL102",
+      "PPL103",
+      "PPL104",
+      "PPL105",
+      "PPL106",
+      "PPL202",
+      "PPL203",
+      "PPL204",
+      "PS013",
+      "PS022",
+      "PS037",
+      "PS038b",
+      "PS058",
+      "PS184,PS272",
+      "PVLP076",
+      "PVLP141",
+      "PVLP144",
+      "PVLP150",
+      "PVLP151",
+      "SAD040",
+      "SAD084",
+      "SIP022",
+      "SIP029",
+      "SIP032,SIP059",
+      "SIP048",
+      "SIP053b",
+      "SIP064",
+      "SIP069",
+      "SIP087",
+      "SIP088",
+      "SLP048",
+      "SLP080",
+      "SLP118",
+      "SLP119",
+      "SLP120",
+      "SLP129_c",
+      "SLP130",
+      "SLP151",
+      "SLP155",
+      "SLP157",
+      "SLP211",
+      "SLP212a",
+      "SLP212b",
+      "SLP221",
+      "SLP223",
+      "SLP224",
+      "SLP230",
+      "SLP236",
+      "SLP242",
+      "SLP247",
+      "SLP261,SLP262",
+      "SLP274",
+      "SLP278",
+      "SLP304a",
+      "SLP359",
+      "SLP388",
+      "SLP391",
+      "SLP400a",
+      "SLP400b",
+      "SLP438",
+      "SLP444",
+      "SLP451a",
+      "SLP456",
+      "SLP457",
+      "SLP463",
+      "SLPpm3_P03",
+      "SMP030",
+      "SMP031",
+      "SMP108",
+      "SMP111",
+      "SMP142,SMP145",
+      "SMP157",
+      "SMP173",
+      "SMP177",
+      "SMP182",
+      "SMP186",
+      "SMP190",
+      "SMP194",
+      "SMP206",
+      "SMP258",
+      "SMP348a",
+      "SMP353",
+      "SMP384",
+      "SMP385",
+      "SMP389a",
+      "SMP406",
+      "SMP410",
+      "SMP427",
+      "SMP511",
+      "SMP527",
+      "SMP529",
+      "SMP549",
+      "SMP568",
+      "SMP586",
+      "SMP589",
+      "SMP603",
+      "VA1d_adPN",
+      "VA1v_adPN",
+      "VA2_adPN",
+      "VA3_adPN",
+      "VA4_lPN",
+      "VA5_lPN",
+      "VA7l_adPN",
+      "VA7m_lPN",
+      "VC1_lPN",
+      "VC2_lPN",
+      "VC3_adPN",
+      "VC4_adPN",
+      "VC5_lvPN",
+      "VES005",
+      "VES011",
+      "VES040",
+      "VES059",
+      "VES071",
+      "VES075",
+      "VES079",
+      "VL1_ilPN",
+      "VL2p_adPN",
+      "VM1_lPN",
+      "VM2_adPN",
+      "VM3_adPN",
+      "VM4_adPN",
+      "VM4_lvPN",
+      "VM5d_adPN",
+      "VM5v_adPN",
+      "VM6_adPN",
+      "VM7d_adPN",
+      "VM7v_adPN",
+      "VP1d+VP4_l2PN1",
+      "VP1d+VP4_l2PN2",
+      "VP1d_il2PN",
+      "VP1l+VP3_ilPN",
+      "VP1l+_lvPN",
+      "VP1m+VP2_lvPN1",
+      "VP1m+VP5_ilPN",
+      "VP1m_l2PN",
+      "VP2+VC5_l2PN",
+      "VP2_l2PN",
+      "VP3+VP1l_ivPN",
+      "VP3+_l2PN",
+      "VP4+VL1_l2PN",
+      "VP5+VP3_l2PN",
+      "VP5+_l2PN,VP5+VP2_l2PN",
+      "V_ilPN",
+      "V_l2PN",
+      "WED016",
+      "WED044",
+      "WED046",
+      "WED089",
+      "WED091",
+      "WED125",
+      "WED127",
+      "WED144",
+      "WED164b",
+      "WED182",
+      "WEDPN7B",
+      "WEDPN8D",
+      "WEDPN9",
+      "aMe17a1",
+      "aMe20",
+      "aSP-f3",
+      "cL16",
+      "cL19",
+      "cLLPM02",
+      "cM11",
+      "il3LN6",
+      "lLN1_a",
+      "lLN1_bc",
+      "lLN2P_b",
+      "lLN2T_b",
+      "lLN2T_e",
+      "lLN2X03",
+      "lLN2X06",
+      "lLN2X07",
+      "lLN2X09",
+      "lLN2X10",
+      "lLN2X11",
+      "lLN2X12",
+      "lLN9",
+      "lLN9,lLN17a",
+      "untyped_720575940604994336",
+      "untyped_720575940608176452",
+      "untyped_720575940610798946",
+      "untyped_720575940615520927",
+      "untyped_720575940616923195",
+      "untyped_720575940620123015",
+      "untyped_720575940621398292",
+      "untyped_720575940630523151",
+      "untyped_720575940632375891",
+      "untyped_720575940653723809",
+      "v2LN36",
+      "v2LN3A1_a",
+      "v2LN3A1_b",
+      "vDeltaE",
+      "vDeltaF",
+      "vDeltaG,vDeltaH"
+     ]
+    }
+   ],
+   "elapsed_s": 82.18302917480469
+  },
+  {
+   "round": 1,
+   "seeds": [
+    6009,
+    6010,
+    6011,
+    6012,
+    6013,
+    6014,
+    6015,
+    6016
+   ],
+   "trial_mean_biased_Hz": [
+    1.5424,
+    1.5907,
+    1.5476,
+    1.5763,
+    1.6002,
+    1.53,
+    1.5996,
+    1.5551
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16000000000000003,
+   "all_trials": {
+    "frac_neurons_in_band_groups": 0.8805793217194103,
+    "mean_rate_biased_Hz": 1.5677410833934646,
+    "groups_in_band": 7324,
+    "groups_low": 1267,
+    "groups_high": 24,
+    "neurons_low": 4580,
+    "neurons_high": 54
+   },
+   "mn9_summed_spikes": [
+    11,
+    2,
+    22,
+    12,
+    22,
+    5,
+    4,
+    10
+   ],
+   "bias_before": {
+    "mean": 3.701609879773424,
+    "min": -15.0,
+    "max": 7.004147900850617
+   },
+   "meets_on_round_avg": false,
+   "non_runaway": {
+    "frac_neurons_in_band_groups": 0.8805793217194103,
+    "mean_rate_biased_Hz": 1.5677410833934646,
+    "groups_in_band": 7324,
+    "groups_low": 1267,
+    "groups_high": 24,
+    "neurons_low": 4580,
+    "neurons_high": 54
+   },
+   "runaway_backoff": [],
+   "elapsed_s": 158.61580538749695
+  },
+  {
+   "round": 2,
+   "seeds": [
+    6017,
+    6018,
+    6019,
+    6020,
+    6021,
+    6022,
+    6023,
+    6024
+   ],
+   "trial_mean_biased_Hz": [
+    1.5685,
+    1.6333,
+    1.5592,
+    1.6037,
+    1.5882,
+    1.5694,
+    1.5782,
+    1.5907
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16800000000000004,
+   "all_trials": {
+    "frac_neurons_in_band_groups": 0.8902948149675292,
+    "mean_rate_biased_Hz": 1.5863925110813317,
+    "groups_in_band": 7380,
+    "groups_low": 1215,
+    "groups_high": 20,
+    "neurons_low": 4215,
+    "neurons_high": 42
+   },
+   "mn9_summed_spikes": [
+    7,
+    14,
+    6,
+    8,
+    3,
+    8,
+    3,
+    7
+   ],
+   "bias_before": {
+    "mean": 3.7341101882921524,
+    "min": -15.0,
+    "max": 7.000884311293222
+   },
+   "meets_on_round_avg": false,
+   "non_runaway": {
+    "frac_neurons_in_band_groups": 0.8902948149675292,
+    "mean_rate_biased_Hz": 1.5863925110813317,
+    "groups_in_band": 7380,
+    "groups_low": 1215,
+    "groups_high": 20,
+    "neurons_low": 4215,
+    "neurons_high": 42
+   },
+   "runaway_backoff": [],
+   "elapsed_s": 236.2213180065155
+  },
+  {
+   "round": 3,
+   "seeds": [
+    6025,
+    6026,
+    6027,
+    6028,
+    6029,
+    6030,
+    6031,
+    6032
+   ],
+   "trial_mean_biased_Hz": [
+    1.6234,
+    1.5649,
+    1.5192,
+    1.5767,
+    1.5559,
+    1.6516,
+    1.5805,
+    1.5934
+   ],
+   "runaway_seeds": [],
+   "gain": 0.17640000000000006,
+   "all_trials": {
+    "frac_neurons_in_band_groups": 0.8918410473147098,
+    "mean_rate_biased_Hz": 1.5831905215957118,
+    "groups_in_band": 7428,
+    "groups_low": 1169,
+    "groups_high": 18,
+    "neurons_low": 4159,
+    "neurons_high": 38
+   },
+   "mn9_summed_spikes": [
+    8,
+    6,
+    7,
+    6,
+    4,
+    9,
+    5,
+    14
+   ],
+   "bias_before": {
+    "mean": 3.7648943500312813,
+    "min": -15.0,
+    "max": 6.996713684500746
+   },
+   "meets_on_round_avg": false,
+   "non_runaway": {
+    "frac_neurons_in_band_groups": 0.8918410473147098,
+    "mean_rate_biased_Hz": 1.5831905215957118,
+    "groups_in_band": 7428,
+    "groups_low": 1169,
+    "groups_high": 18,
+    "neurons_low": 4159,
+    "neurons_high": 38
+   },
+   "runaway_backoff": [],
+   "elapsed_s": 313.7689893245697
+  },
+  {
+   "round": 4,
+   "seeds": [
+    6033,
+    6034,
+    6035,
+    6036,
+    6037,
+    6038,
+    6039,
+    6040
+   ],
+   "trial_mean_biased_Hz": [
+    1.646,
+    1.6518,
+    1.5858,
+    1.6209,
+    1.6018,
+    1.5609,
+    1.6299,
+    1.6265
+   ],
+   "runaway_seeds": [],
+   "gain": 0.18522000000000008,
+   "all_trials": {
+    "frac_neurons_in_band_groups": 0.9011184413977941,
+    "mean_rate_biased_Hz": 1.615471343160499,
+    "groups_in_band": 7509,
+    "groups_low": 1077,
+    "groups_high": 29,
+    "neurons_low": 3779,
+    "neurons_high": 58
+   },
+   "mn9_summed_spikes": [
+    0,
+    8,
+    5,
+    8,
+    8,
+    9,
+    8,
+    8
+   ],
+   "bias_before": {
+    "mean": 3.795601239819638,
+    "min": -15.0,
+    "max": 7.0005907636459375
+   },
+   "meets_on_round_avg": true,
+   "non_runaway": {
+    "frac_neurons_in_band_groups": 0.9011184413977941,
+    "mean_rate_biased_Hz": 1.615471343160499,
+    "groups_in_band": 7509,
+    "groups_low": 1077,
+    "groups_high": 29,
+    "neurons_low": 3779,
+    "neurons_high": 58
+   },
+   "runaway_backoff": [],
+   "elapsed_s": 391.8399839401245
+  }
+ ],
+ "validation": {
+  "frac_neurons_in_band_groups": 0.9053448098134212,
+  "mean_rate_biased_Hz": 1.6264238222863623,
+  "groups_in_band": 7592,
+  "groups_low": 997,
+  "groups_high": 26,
+  "neurons_low": 3619,
+  "neurons_high": 54,
+  "n_runaway": 0,
+  "bias_in_limits": true,
+  "success": true,
+  "seeds": [
+   6900,
+   6901,
+   6902,
+   6903,
+   6904,
+   6905,
+   6906,
+   6907,
+   6908,
+   6909,
+   6910,
+   6911,
+   6912,
+   6913,
+   6914,
+   6915,
+   6916,
+   6917,
+   6918,
+   6919
+  ],
+  "reason": "converged at round 4",
+  "round": 5,
+  "per_trial": [
+   {
+    "seed": 6900,
+    "mean_biased_Hz": 1.5788,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.9195,
+    "MN9_summed_spikes": 15,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      4
+     ],
+     "Roundup": [
+      5,
+      4
+     ],
+     "CB0493": [
+      3,
+      3
+     ],
+     "DNge080": [
+      3,
+      1
+     ],
+     "MN9": [
+      5,
+      10
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -11.747,
+      -11.708
+     ],
+     "Roundup": [
+      -14.278,
+      -14.835
+     ],
+     "CB0493": [
+      -11.258,
+      -11.311
+     ],
+     "DNge080": [
+      -9.622,
+      -9.805
+     ]
+    }
+   },
+   {
+    "seed": 6901,
+    "mean_biased_Hz": 1.6275,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7126,
+    "MN9_summed_spikes": 9,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      3
+     ],
+     "Roundup": [
+      2,
+      3
+     ],
+     "CB0493": [
+      1,
+      2
+     ],
+     "DNge080": [
+      1,
+      1
+     ],
+     "MN9": [
+      5,
+      4
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.808,
+      -12.392
+     ],
+     "Roundup": [
+      -14.203,
+      -13.54
+     ],
+     "CB0493": [
+      -10.994,
+      -11.118
+     ],
+     "DNge080": [
+      -9.601,
+      -10.035
+     ]
+    }
+   },
+   {
+    "seed": 6902,
+    "mean_biased_Hz": 1.6619,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.5747,
+    "MN9_summed_spikes": 6,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      3
+     ],
+     "Roundup": [
+      0,
+      1
+     ],
+     "CB0493": [
+      1,
+      2
+     ],
+     "DNge080": [
+      1,
+      1
+     ],
+     "MN9": [
+      4,
+      2
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.539,
+      -12.245
+     ],
+     "Roundup": [
+      -16.0,
+      -16.481
+     ],
+     "CB0493": [
+      -11.203,
+      -11.647
+     ],
+     "DNge080": [
+      -10.159,
+      -11.096
+     ]
+    }
+   },
+   {
+    "seed": 6903,
+    "mean_biased_Hz": 1.6173,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.4138,
+    "MN9_summed_spikes": 14,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      2
+     ],
+     "Roundup": [
+      1,
+      2
+     ],
+     "CB0493": [
+      1,
+      1
+     ],
+     "DNge080": [
+      0,
+      2
+     ],
+     "MN9": [
+      9,
+      5
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.282,
+      -12.605
+     ],
+     "Roundup": [
+      -17.043,
+      -16.079
+     ],
+     "CB0493": [
+      -13.222,
+      -13.877
+     ],
+     "DNge080": [
+      -9.344,
+      -10.515
+     ]
+    }
+   },
+   {
+    "seed": 6904,
+    "mean_biased_Hz": 1.6101,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7931,
+    "MN9_summed_spikes": 19,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      3
+     ],
+     "Roundup": [
+      6,
+      5
+     ],
+     "CB0493": [
+      2,
+      2
+     ],
+     "DNge080": [
+      5,
+      3
+     ],
+     "MN9": [
+      10,
+      9
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.28,
+      -11.364
+     ],
+     "Roundup": [
+      -13.331,
+      -15.229
+     ],
+     "CB0493": [
+      -10.597,
+      -11.679
+     ],
+     "DNge080": [
+      -8.889,
+      -10.408
+     ]
+    }
+   },
+   {
+    "seed": 6905,
+    "mean_biased_Hz": 1.6135,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.2874,
+    "MN9_summed_spikes": 7,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      2
+     ],
+     "Roundup": [
+      0,
+      2
+     ],
+     "CB0493": [
+      1,
+      3
+     ],
+     "DNge080": [
+      1,
+      1
+     ],
+     "MN9": [
+      5,
+      2
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.968,
+      -12.746
+     ],
+     "Roundup": [
+      -14.314,
+      -15.976
+     ],
+     "CB0493": [
+      -12.432,
+      -13.053
+     ],
+     "DNge080": [
+      -9.645,
+      -10.699
+     ]
+    }
+   },
+   {
+    "seed": 6906,
+    "mean_biased_Hz": 1.6149,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.5977,
+    "MN9_summed_spikes": 3,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      2
+     ],
+     "Roundup": [
+      0,
+      1
+     ],
+     "CB0493": [
+      1,
+      1
+     ],
+     "DNge080": [
+      0,
+      1
+     ],
+     "MN9": [
+      2,
+      1
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.694,
+      -13.104
+     ],
+     "Roundup": [
+      -12.84,
+      -15.421
+     ],
+     "CB0493": [
+      -10.98,
+      -11.912
+     ],
+     "DNge080": [
+      -8.702,
+      -10.631
+     ]
+    }
+   },
+   {
+    "seed": 6907,
+    "mean_biased_Hz": 1.6658,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7816,
+    "MN9_summed_spikes": 14,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      1
+     ],
+     "Roundup": [
+      3,
+      2
+     ],
+     "CB0493": [
+      1,
+      4
+     ],
+     "DNge080": [
+      4,
+      3
+     ],
+     "MN9": [
+      7,
+      7
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -13.325,
+      -12.339
+     ],
+     "Roundup": [
+      -13.302,
+      -13.692
+     ],
+     "CB0493": [
+      -12.276,
+      -12.971
+     ],
+     "DNge080": [
+      -8.714,
+      -9.277
+     ]
+    }
+   },
+   {
+    "seed": 6908,
+    "mean_biased_Hz": 1.65,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.6897,
+    "MN9_summed_spikes": 13,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      1,
+      1
+     ],
+     "Roundup": [
+      2,
+      2
+     ],
+     "CB0493": [
+      1,
+      1
+     ],
+     "DNge080": [
+      2,
+      2
+     ],
+     "MN9": [
+      6,
+      7
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -13.471,
+      -12.652
+     ],
+     "Roundup": [
+      -14.243,
+      -15.524
+     ],
+     "CB0493": [
+      -11.95,
+      -12.686
+     ],
+     "DNge080": [
+      -9.15,
+      -9.76
+     ]
+    }
+   },
+   {
+    "seed": 6909,
+    "mean_biased_Hz": 1.5948,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7586,
+    "MN9_summed_spikes": 14,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      1
+     ],
+     "Roundup": [
+      6,
+      5
+     ],
+     "CB0493": [
+      3,
+      3
+     ],
+     "DNge080": [
+      6,
+      3
+     ],
+     "MN9": [
+      8,
+      6
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -10.904,
+      -11.498
+     ],
+     "Roundup": [
+      -13.736,
+      -16.705
+     ],
+     "CB0493": [
+      -12.461,
+      -14.146
+     ],
+     "DNge080": [
+      -8.966,
+      -9.439
+     ]
+    }
+   },
+   {
+    "seed": 6910,
+    "mean_biased_Hz": 1.5883,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7011,
+    "MN9_summed_spikes": 14,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      3,
+      1
+     ],
+     "Roundup": [
+      3,
+      2
+     ],
+     "CB0493": [
+      1,
+      0
+     ],
+     "DNge080": [
+      4,
+      3
+     ],
+     "MN9": [
+      6,
+      8
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.573,
+      -11.787
+     ],
+     "Roundup": [
+      -15.473,
+      -16.422
+     ],
+     "CB0493": [
+      -13.397,
+      -15.489
+     ],
+     "DNge080": [
+      -9.397,
+      -9.553
+     ]
+    }
+   },
+   {
+    "seed": 6911,
+    "mean_biased_Hz": 1.5945,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.4828,
+    "MN9_summed_spikes": 8,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      1,
+      2
+     ],
+     "Roundup": [
+      2,
+      2
+     ],
+     "CB0493": [
+      0,
+      2
+     ],
+     "DNge080": [
+      1,
+      1
+     ],
+     "MN9": [
+      6,
+      2
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -11.867,
+      -11.846
+     ],
+     "Roundup": [
+      -14.549,
+      -15.651
+     ],
+     "CB0493": [
+      -13.313,
+      -14.602
+     ],
+     "DNge080": [
+      -8.596,
+      -10.423
+     ]
+    }
+   },
+   {
+    "seed": 6912,
+    "mean_biased_Hz": 1.6124,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7241,
+    "MN9_summed_spikes": 15,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      2
+     ],
+     "Roundup": [
+      3,
+      4
+     ],
+     "CB0493": [
+      1,
+      3
+     ],
+     "DNge080": [
+      3,
+      3
+     ],
+     "MN9": [
+      7,
+      8
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.323,
+      -11.251
+     ],
+     "Roundup": [
+      -12.627,
+      -14.681
+     ],
+     "CB0493": [
+      -10.727,
+      -11.808
+     ],
+     "DNge080": [
+      -8.433,
+      -9.286
+     ]
+    }
+   },
+   {
+    "seed": 6913,
+    "mean_biased_Hz": 1.6603,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.8621,
+    "MN9_summed_spikes": 12,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      1
+     ],
+     "Roundup": [
+      3,
+      4
+     ],
+     "CB0493": [
+      2,
+      0
+     ],
+     "DNge080": [
+      3,
+      4
+     ],
+     "MN9": [
+      5,
+      7
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -11.863,
+      -12.047
+     ],
+     "Roundup": [
+      -13.789,
+      -14.827
+     ],
+     "CB0493": [
+      -11.241,
+      -12.391
+     ],
+     "DNge080": [
+      -10.302,
+      -9.908
+     ]
+    }
+   },
+   {
+    "seed": 6914,
+    "mean_biased_Hz": 1.6643,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7471,
+    "MN9_summed_spikes": 4,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      1,
+      0
+     ],
+     "Roundup": [
+      1,
+      2
+     ],
+     "CB0493": [
+      0,
+      1
+     ],
+     "DNge080": [
+      1,
+      2
+     ],
+     "MN9": [
+      3,
+      1
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.745,
+      -12.758
+     ],
+     "Roundup": [
+      -13.295,
+      -14.188
+     ],
+     "CB0493": [
+      -11.701,
+      -12.609
+     ],
+     "DNge080": [
+      -9.306,
+      -9.023
+     ]
+    }
+   },
+   {
+    "seed": 6915,
+    "mean_biased_Hz": 1.6201,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.7126,
+    "MN9_summed_spikes": 10,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      1
+     ],
+     "Roundup": [
+      2,
+      2
+     ],
+     "CB0493": [
+      4,
+      0
+     ],
+     "DNge080": [
+      2,
+      2
+     ],
+     "MN9": [
+      5,
+      5
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -13.368,
+      -12.596
+     ],
+     "Roundup": [
+      -15.441,
+      -17.825
+     ],
+     "CB0493": [
+      -11.449,
+      -12.143
+     ],
+     "DNge080": [
+      -9.75,
+      -10.628
+     ]
+    }
+   },
+   {
+    "seed": 6916,
+    "mean_biased_Hz": 1.6081,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.3563,
+    "MN9_summed_spikes": 9,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      0
+     ],
+     "Roundup": [
+      0,
+      1
+     ],
+     "CB0493": [
+      3,
+      2
+     ],
+     "DNge080": [
+      1,
+      4
+     ],
+     "MN9": [
+      5,
+      4
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.14,
+      -12.724
+     ],
+     "Roundup": [
+      -13.513,
+      -13.965
+     ],
+     "CB0493": [
+      -10.557,
+      -11.272
+     ],
+     "DNge080": [
+      -8.61,
+      -9.04
+     ]
+    }
+   },
+   {
+    "seed": 6917,
+    "mean_biased_Hz": 1.5791,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.2989,
+    "MN9_summed_spikes": 3,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      2,
+      1
+     ],
+     "Roundup": [
+      0,
+      0
+     ],
+     "CB0493": [
+      1,
+      2
+     ],
+     "DNge080": [
+      0,
+      0
+     ],
+     "MN9": [
+      2,
+      1
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -13.206,
+      -12.763
+     ],
+     "Roundup": [
+      -14.187,
+      -14.345
+     ],
+     "CB0493": [
+      -11.489,
+      -11.613
+     ],
+     "DNge080": [
+      -9.979,
+      -10.552
+     ]
+    }
+   },
+   {
+    "seed": 6918,
+    "mean_biased_Hz": 1.6996,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.908,
+    "MN9_summed_spikes": 5,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      0,
+      2
+     ],
+     "Roundup": [
+      1,
+      2
+     ],
+     "CB0493": [
+      2,
+      0
+     ],
+     "DNge080": [
+      1,
+      1
+     ],
+     "MN9": [
+      3,
+      2
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -12.158,
+      -12.181
+     ],
+     "Roundup": [
+      -14.112,
+      -16.336
+     ],
+     "CB0493": [
+      -9.988,
+      -14.178
+     ],
+     "DNge080": [
+      -9.496,
+      -10.775
+     ]
+    }
+   },
+   {
+    "seed": 6919,
+    "mean_biased_Hz": 1.6674,
+    "runaway": false,
+    "kc_mean_Hz": 0.0,
+    "latch_mean_Hz": 0.931,
+    "MN9_summed_spikes": 11,
+    "spikes_0.5_1.5s": {
+     "Scapula": [
+      1,
+      1
+     ],
+     "Roundup": [
+      3,
+      3
+     ],
+     "CB0493": [
+      1,
+      3
+     ],
+     "DNge080": [
+      1,
+      0
+     ],
+     "MN9": [
+      7,
+      4
+     ]
+    },
+    "v_minus_threshold_mV": {
+     "Scapula": [
+      -11.386,
+      -10.666
+     ],
+     "Roundup": [
+      -12.791,
+      -14.746
+     ],
+     "CB0493": [
+      -11.225,
+      -13.255
+     ],
+     "DNge080": [
+      -9.674,
+      -10.088
+     ]
+    }
+   }
+  ],
+  "information": {
+   "note": "information only, NOT part of the pass mark (RETUNE_NOLATCH_RULE.md section 6)",
+   "MN9_summed_spikes_per_trial": [
+    15,
+    9,
+    6,
+    14,
+    19,
+    7,
+    3,
+    14,
+    13,
+    14,
+    14,
+    8,
+    15,
+    12,
+    4,
+    10,
+    9,
+    3,
+    5,
+    11
+   ],
+   "MN9_mean_summed_spikes": 10.25,
+   "MN9_trials_above_4": 17,
+   "neurons": {
+    "Scapula_720575940626826288": {
+     "mean_rate_Hz": 1.05,
+     "mean_v_minus_threshold_mV": -12.432317560355836,
+     "biased": true
+    },
+    "Scapula_720575940624600840": {
+     "mean_rate_Hz": 1.65,
+     "mean_v_minus_threshold_mV": -12.163630791600522,
+     "biased": true
+    },
+    "Roundup_720575940607272649": {
+     "mean_rate_Hz": 2.15,
+     "mean_v_minus_threshold_mV": -14.153312017317779,
+     "biased": true
+    },
+    "Roundup_720575940623211725": {
+     "mean_rate_Hz": 2.45,
+     "mean_v_minus_threshold_mV": -15.323395639140802,
+     "biased": true
+    },
+    "CB0493_720575940621261296": {
+     "mean_rate_Hz": 1.5,
+     "mean_v_minus_threshold_mV": -11.622928886406104,
+     "biased": true
+    },
+    "CB0493_720575940632252743": {
+     "mean_rate_Hz": 1.75,
+     "mean_v_minus_threshold_mV": -12.68804094934055,
+     "biased": true
+    },
+    "DNge080_720575940609407939": {
+     "mean_rate_Hz": 2.0,
+     "mean_v_minus_threshold_mV": -9.316661431090559,
+     "biased": true
+    },
+    "DNge080_720575940627847752": {
+     "mean_rate_Hz": 1.9,
+     "mean_v_minus_threshold_mV": -10.047004267306752,
+     "biased": true
+    }
+   },
+   "kc_mean_Hz": 0.0,
+   "latch_mean_Hz": 0.6626436781609196
+  }
+ },
+ "elapsed_s": 585.4788846969604,
+ "next_tune_seed": 6041,
+ "gain": 0.1944810000000001,
+ "status": "success",
+ "warm_start": {
+  "file": "phantom/results/calib_final_bias.npy",
+  "groups_old": 8634,
+  "groups_kept": 8615
+ },
+ "validation_reason": "converged at round 4",
+ "summary": {
+  "status": "success",
+  "rounds": 5,
+  "compute_wall_min": 9.757981411616008,
+  "tuning_trials": 40,
+  "tuning_runaway_trials": 1,
+  "validation": {
+   "frac_neurons_in_band_groups": 0.9053448098134212,
+   "mean_rate_biased_Hz": 1.6264238222863623,
+   "bias_in_limits": true,
+   "n_runaway": 0,
+   "success": true
+  },
+  "missing_band": {
+   "groups_low": 997,
+   "neurons_low": 3619,
+   "groups_high": 26,
+   "neurons_high": 54,
+   "low_groups_at_plus15": 0,
+   "high_groups_at_minus15": 20
+  },
+  "bias_distribution_mV": {
+   "groups_negative": 733,
+   "neurons_negative": 1712,
+   "groups_at_minus15": 34,
+   "groups_at_plus15": 0,
+   "quantiles_by_group": {
+    "0": -15.0,
+    "0.1": 0.708,
+    "0.25": 3.189,
+    "0.5": 4.232,
+    "0.75": 4.534,
+    "0.9": 4.647,
+    "1": 7.001
+   },
+   "mean_neuron_weighted": 3.795601239819638
+  },
+  "largest_high_groups": {
+   "cL21": [
+    4,
+    9.438,
+    -15.0
+   ],
+   "CB1202": [
+    4,
+    4.075,
+    3.83
+   ],
+   "PVLP011": [
+    2,
+    39.325,
+    -15.0
+   ],
+   "PVLP061": [
+    2,
+    4.45,
+    -15.0
+   ],
+   "DNpe056": [
+    2,
+    4.225,
+    -4.17
+   ],
+   "ExR6": [
+    2,
+    5.575,
+    -15.0
+   ],
+   "CL001": [
+    2,
+    6.85,
+    -15.0
+   ],
+   "LHAD1g1": [
+    2,
+    11.8,
+    -15.0
+   ],
+   "AVLP532": [
+    2,
+    13.225,
+    -15.0
+   ],
+   "CB4055": [
+    2,
+    4.475,
+    -2.34
+   ]
+  },
+  "largest_low_groups": {
+   "PAM08": [
+    45,
+    0.188,
+    3.32
+   ],
+   "PAM01": [
+    41,
+    0.234,
+    3.43
+   ],
+   "PAM04": [
+    32,
+    0.203,
+    3.34
+   ],
+   "LHPV5c1": [
+    29,
+    0.283,
+    3.74
+   ],
+   "PAM12": [
+    23,
+    0.274,
+    3.47
+   ],
+   "vDeltaI_a": [
+    21,
+    0.964,
+    4.1
+   ],
+   "PAM05": [
+    21,
+    0.317,
+    3.65
+   ],
+   "LHPV5b1": [
+    20,
+    0.832,
+    4.17
+   ],
+   "LHPV5b3": [
+    20,
+    0.478,
+    4.0
+   ],
+   "SMP568": [
+    20,
+    0.133,
+    3.19
+   ]
+  },
+  "information": {
+   "MN9_mean_summed_spikes": 10.25,
+   "MN9_trials_above_4": 17,
+   "neurons": {
+    "Scapula_720575940626826288": {
+     "mean_rate_Hz": 1.05,
+     "mean_v_minus_threshold_mV": -12.432317560355836,
+     "biased": true
+    },
+    "Scapula_720575940624600840": {
+     "mean_rate_Hz": 1.65,
+     "mean_v_minus_threshold_mV": -12.163630791600522,
+     "biased": true
+    },
+    "Roundup_720575940607272649": {
+     "mean_rate_Hz": 2.15,
+     "mean_v_minus_threshold_mV": -14.153312017317779,
+     "biased": true
+    },
+    "Roundup_720575940623211725": {
+     "mean_rate_Hz": 2.45,
+     "mean_v_minus_threshold_mV": -15.323395639140802,
+     "biased": true
+    },
+    "CB0493_720575940621261296": {
+     "mean_rate_Hz": 1.5,
+     "mean_v_minus_threshold_mV": -11.622928886406104,
+     "biased": true
+    },
+    "CB0493_720575940632252743": {
+     "mean_rate_Hz": 1.75,
+     "mean_v_minus_threshold_mV": -12.68804094934055,
+     "biased": true
+    },
+    "DNge080_720575940609407939": {
+     "mean_rate_Hz": 2.0,
+     "mean_v_minus_threshold_mV": -9.316661431090559,
+     "biased": true
+    },
+    "DNge080_720575940627847752": {
+     "mean_rate_Hz": 1.9,
+     "mean_v_minus_threshold_mV": -10.047004267306752,
+     "biased": true
+    }
+   },
+   "kc_mean_Hz": 0.0,
+   "latch_mean_Hz": 0.6626436781609196
+  }
+ }
+}
