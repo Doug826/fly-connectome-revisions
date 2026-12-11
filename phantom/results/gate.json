@@ -1,0 +1,149 @@
+{
+ "n_seeds": 100,
+ "seeds": [
+  9001,
+  9100
+ ],
+ "checks": {
+  "1_stable": {
+   "rule": "at most 5 of 100 no-stimulus trials with mean biased rate above 6 Hz",
+   "n_above_6Hz": 6,
+   "threshold_max": 5,
+   "margin": -1,
+   "pass": false,
+   "mean_biased_Hz_mean": 2.098959385630347,
+   "mean_biased_Hz_max": 10.162045149984538,
+   "seeds_above_6Hz": [
+    9042,
+    9050,
+    9055,
+    9064,
+    9082,
+    9090
+   ]
+  },
+  "2_scapula_fires": {
+   "rule": "both Scapula neurons at least 1 Hz on average (no-stimulus trials)",
+   "mean_rate_Hz": {
+    "720575940626826288": 1.06,
+    "720575940624600840": 1.71
+   },
+   "threshold_min": 1.0,
+   "margin": {
+    "720575940626826288": 0.06000000000000005,
+    "720575940624600840": 0.71
+   },
+   "pass": true
+  },
+  "3_premotor_excitable": {
+   "rule": "each neuron at least 1 Hz on average OR mean voltage within 5 mV of threshold (-45 mV)",
+   "neurons": {
+    "Roundup_720575940607272649": {
+     "mean_rate_Hz": 1.94,
+     "rate_margin_vs_1Hz": 0.94,
+     "mean_v_mV": -59.53082685035654,
+     "v_minus_threshold_mV": -14.53082685035654,
+     "voltage_margin_vs_minus5mV": -9.53082685035654,
+     "pass": true
+    },
+    "Roundup_720575940623211725": {
+     "mean_rate_Hz": 2.01,
+     "rate_margin_vs_1Hz": 1.0099999999999998,
+     "mean_v_mV": -60.4775538758414,
+     "v_minus_threshold_mV": -15.477553875841402,
+     "voltage_margin_vs_minus5mV": -10.477553875841402,
+     "pass": true
+    },
+    "CB0493_720575940621261296": {
+     "mean_rate_Hz": 2.09,
+     "rate_margin_vs_1Hz": 1.0899999999999999,
+     "mean_v_mV": -56.576426320963726,
+     "v_minus_threshold_mV": -11.576426320963726,
+     "voltage_margin_vs_minus5mV": -6.576426320963726,
+     "pass": true
+    },
+    "CB0493_720575940632252743": {
+     "mean_rate_Hz": 2.04,
+     "rate_margin_vs_1Hz": 1.04,
+     "mean_v_mV": -57.312510482229335,
+     "v_minus_threshold_mV": -12.312510482229335,
+     "voltage_margin_vs_minus5mV": -7.312510482229335,
+     "pass": true
+    },
+    "DNge080_720575940609407939": {
+     "mean_rate_Hz": 2.06,
+     "rate_margin_vs_1Hz": 1.06,
+     "mean_v_mV": -55.03707250990303,
+     "v_minus_threshold_mV": -10.037072509903027,
+     "voltage_margin_vs_minus5mV": -5.037072509903027,
+     "pass": true
+    },
+    "DNge080_720575940627847752": {
+     "mean_rate_Hz": 1.69,
+     "rate_margin_vs_1Hz": 0.69,
+     "mean_v_mV": -55.51550478525369,
+     "v_minus_threshold_mV": -10.51550478525369,
+     "voltage_margin_vs_minus5mV": -5.51550478525369,
+     "pass": true
+    }
+   },
+   "pass": true
+  },
+  "4_mn9_room": {
+   "rule": "summed MN9 spikes per no-stimulus trial: mean at most 20, and at most 5 of 100 above 50",
+   "mean": 9.15,
+   "mean_margin_vs_20": 10.85,
+   "median": 9.0,
+   "min_max": [
+    1,
+    22
+   ],
+   "n_above_50": 0,
+   "n_above_50_margin_vs_5": 5,
+   "pass": true
+  },
+  "5_silencing_raises_mn9": {
+   "rule": "one-sided sign-flip p < 0.05 AND mean increase >= 1 summed MN9 spike",
+   "mean_nostim": 9.15,
+   "mean_silenced": 9.85,
+   "mean_difference": 0.7,
+   "sd_difference": 5.558685986722932,
+   "ci95_two_sided_BCa_bootstrap_10000": [
+    -0.37,
+    1.77
+   ],
+   "n_pairs_positive_negative_zero": [
+    51,
+    35,
+    14
+   ],
+   "sign_flip": {
+    "n_flips": 10000,
+    "rng": "numpy default_rng(0)",
+    "n_ge_observed": 1064,
+    "p_one_sided": 0.10648935106489352,
+    "p_formula": "(1 + count) / (N + 1)"
+   },
+   "p_margin_vs_0.05": -0.056489351064893514,
+   "mean_margin_vs_1_spike": -0.30000000000000004,
+   "pass": false
+  }
+ },
+ "gate_pass": false,
+ "pass_by_check": {
+  "1_stable": false,
+  "2_scapula_fires": true,
+  "3_premotor_excitable": true,
+  "4_mn9_room": true,
+  "5_silencing_raises_mn9": false
+ },
+ "state": {
+  "bias_file": "phantom/results/explore_calib_nolatch_bias.npy",
+  "sha256": "a9b6cdc99c524ca01f631676a9a4f4e513652d95f513ddb907a0033a8a0a453b",
+  "biased_neurons": 38804,
+  "groups": 8615,
+  "latch_neurons_removed_from_biased": 85,
+  "latch_ids_listed": 87,
+  "silence_mechanism": "Trial.silence_ids (runner.py): all output synapses of both Scapula neurons set to zero"
+ }
+}
