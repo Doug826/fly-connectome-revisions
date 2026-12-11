@@ -12,7 +12,10 @@ model.py at commit 91bdd1e, and adds what the Phantom study needs:
   for all outputs of a neuron, as the authors' silence() does);
 - membrane voltage recording for chosen neurons;
 - optional starting voltages and an optional constant bias per neuron (off by
-  default; used later for the circuit state).
+  default; used later for the circuit state);
+- optional background noise: +1 mV and -1 mV voltage kicks delivered from
+  saved event lists (off by default; STAGE1.md section 3). The events are
+  made in numpy by phantom/state.py, not by Brian's random number generator.
 
 The network is built once and restored before every trial, which is much
 faster than rebuilding it for each trial as the authors' run_exp does.
@@ -70,7 +73,14 @@ class Trial:
         the authors' stimulation helper sets for its targets.
     cut_pairs: (pre, post) FlyWire ID pairs whose synapses are set to 0.
     silence_ids: neurons whose outgoing synapses are all set to 0.
-    v_start: optional dict {FlyWire ID: starting voltage in volts}.
+    v_start: optional dict {FlyWire ID: starting voltage in volts}, or (added
+        for the circuit state) a numpy array of starting voltages in volts for
+        every neuron, in the order of the completeness file (Runner.ids).
+    noise_channels / noise_steps: background noise events (added for the
+        circuit state; only allowed when the runner was built with noise_ids).
+        Channel c < n gives a +1 mV kick to noise_ids[c]; channel n + c gives a
+        -1 mV kick to noise_ids[c] (n = len(noise_ids)). noise_steps are
+        integer time steps; the kick lands at time step * dt.
     """
     input_ids: list = field(default_factory=list)
     input_times: list = field(default_factory=list)
@@ -78,13 +88,15 @@ class Trial:
     cut_pairs: list = field(default_factory=list)
     silence_ids: list = field(default_factory=list)
     v_start: dict = field(default_factory=dict)
+    noise_channels: list = field(default_factory=list)
+    noise_steps: list = field(default_factory=list)
 
 
 class Runner:
     """Build once, then run many trials with run(trial, duration)."""
 
     def __init__(self, path_comp, path_con, input_pool_ids, record_v_ids=(),
-                 bias=False, dt=0.1 * ms):
+                 bias=False, dt=0.1 * ms, noise_ids=None):
         defaultclock.dt = dt
         self.dt = float(dt)
 
@@ -126,6 +138,27 @@ class Runner:
 
         self.spk = SpikeMonitor(self.neu, name='spikes')
         objs = [self.neu, self.syn, self.gen, self.inp, self.spk]
+
+        # Background noise (circuit state, STAGE1.md section 3). Off unless
+        # noise_ids is given; with it off nothing below is created, so the
+        # network is exactly the one checked against the authors' code.
+        # Two generator channels per noisy neuron (one per sign), so a +1 mV
+        # and a -1 mV kick can land on the same neuron in the same step. A kick
+        # adds directly to v, like the input path above.
+        self.noise_ids = None
+        if noise_ids is not None:
+            self.noise_ids = np.asarray(noise_ids, dtype=np.int64)
+            n = len(self.noise_ids)
+            tgt = np.array([self.idx[int(f)] for f in self.noise_ids])
+            self.noise_gen = SpikeGeneratorGroup(2 * n, np.array([], dtype=int),
+                                                 np.array([]) * second,
+                                                 name='noise_events')
+            self.noise_syn = Synapses(self.noise_gen, self.neu, 'w_n : volt',
+                                      on_pre='v += w_n', name='noise_synapses')
+            self.noise_syn.connect(i=np.arange(2 * n), j=np.concatenate([tgt, tgt]))
+            assert np.array_equal(np.asarray(self.noise_syn.i[:]), np.arange(2 * n))
+            self.noise_syn.w_n = np.concatenate([np.full(n, 1e-3), np.full(n, -1e-3)]) * volt
+            objs += [self.noise_gen, self.noise_syn]
         self.record_v_ids = [int(f) for f in record_v_ids]
         self.vmon = None
         if self.record_v_ids:
@@ -152,8 +185,13 @@ class Runner:
 
         for f in trial.zero_rfc_ids:
             self.neu.rfc[self.idx[int(f)]] = 0 * ms
-        for f, v in trial.v_start.items():
-            self.neu.v[self.idx[int(f)]] = v * volt
+        if isinstance(trial.v_start, np.ndarray):
+            # Circuit state: one voltage per neuron, in Runner.ids order.
+            assert trial.v_start.shape == self.ids.shape
+            self.neu.v[:] = trial.v_start * volt
+        else:
+            for f, v in trial.v_start.items():
+                self.neu.v[self.idx[int(f)]] = v * volt
         if trial.silence_ids:
             rows = np.isin(self.pre, [self.idx[int(f)] for f in trial.silence_ids])
             self.syn.w[np.flatnonzero(rows)] = 0 * volt
@@ -168,6 +206,15 @@ class Runner:
             self.gen.set_spikes(ch[order], t[order] * second)
         else:
             self.gen.set_spikes(np.array([], dtype=int), np.array([]) * second)
+
+        # Background noise events (circuit state only).
+        if self.noise_ids is not None:
+            ch = np.asarray(trial.noise_channels, dtype=np.int64)
+            st = np.asarray(trial.noise_steps, dtype=np.int64)
+            order = np.lexsort((ch, st))
+            self.noise_gen.set_spikes(ch[order], st[order] * self.dt * second)
+        elif len(trial.noise_channels):
+            raise ValueError('trial has noise events but the runner was built without noise_ids')
 
         self.net.run(duration)
 

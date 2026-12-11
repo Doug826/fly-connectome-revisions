@@ -1,0 +1,3023 @@
+{
+ "note": "EXPLORATORY feasibility test, rerun of calib_feasibility.py with Kenyon cells (every neuron whose annotation cell_type starts with KC) removed from the biased set: no bias, no noise. All neurons start at -52 mV, per-group bias in [-15, 15] mV, seeds 2001-2999, no stimulus. Non-KC groups warm-started from calib_feasibility_bias.npy. Not part of the pre-registered analysis; nothing here is the calibrated state of STAGE1.md.",
+ "settings": {
+  "comp": "/home/claude/ext/shiu_wt/Completeness_783.csv",
+  "con": "/home/claude/ext/shiu_wt/Connectivity_783.parquet",
+  "annot": "/home/claude/ext/annot/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+  "out": "phantom/results/calib_feasibility_nokc.json",
+  "minutes": 60.0,
+  "per_round": 4,
+  "workers": 1,
+  "start_mv": 1.0,
+  "warm": "phantom/results/calib_feasibility_bias.npy",
+  "gain": 0.3,
+  "eps": 0.25,
+  "max_step": 0.75,
+  "runaway_step": 1.0,
+  "backoff_excitatory_only": false,
+  "reset_gain": null,
+  "progress": "phantom/results/calib_feasibility_nokc_progress.log"
+ },
+ "group_order": "numpy.unique of state.biased_neurons groups",
+ "rounds": [
+  {
+   "round": 0,
+   "seeds": [
+    2001,
+    2002,
+    2003,
+    2004
+   ],
+   "trial_mean_biased_Hz": [
+    1.5625,
+    1.5143,
+    1.5251,
+    1.5715
+   ],
+   "runaway_seeds": [],
+   "gain": 0.3,
+   "bias_before": {
+    "mean": 3.6783636912047815,
+    "min": -15.0,
+    "max": 7.9884670393734405
+   },
+   "frac_neurons_in_band_groups": 0.844557586978323,
+   "mean_rate_biased_Hz": 1.5433477332921905,
+   "groups_in_band": 6977,
+   "groups_low": 1602,
+   "groups_high": 55,
+   "neurons_low": 5917,
+   "neurons_high": 128,
+   "meets_on_round_avg": false,
+   "elapsed_s": 55.003963470458984
+  },
+  {
+   "round": 1,
+   "seeds": [
+    2005,
+    2006,
+    2007,
+    2008
+   ],
+   "trial_mean_biased_Hz": [
+    9.0293,
+    1.5854,
+    1.7874,
+    9.9244
+   ],
+   "runaway_seeds": [
+    2005,
+    2008
+   ],
+   "gain": 0.3,
+   "bias_before": {
+    "mean": 3.7521248567368257,
+    "min": -15.0,
+    "max": 7.602110752881449
+   },
+   "frac_neurons_in_band_groups": 0.8708889403173133,
+   "mean_rate_biased_Hz": 1.686376610352542,
+   "groups_in_band": 7159,
+   "groups_low": 1412,
+   "groups_high": 63,
+   "neurons_low": 4851,
+   "neurons_high": 170,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2409,
+   "runaway_backoff_neurons": 8697,
+   "elapsed_s": 109.18302035331726
+  },
+  {
+   "round": 2,
+   "seeds": [
+    2009,
+    2010,
+    2011,
+    2012
+   ],
+   "trial_mean_biased_Hz": [
+    1.5828,
+    9.2712,
+    1.6128,
+    1.6161
+   ],
+   "runaway_seeds": [
+    2010
+   ],
+   "gain": 0.24,
+   "bias_before": {
+    "mean": 3.53722351729488,
+    "min": -15.0,
+    "max": 7.342611521635468
+   },
+   "frac_neurons_in_band_groups": 0.7576435495898584,
+   "mean_rate_biased_Hz": 1.6038897031722763,
+   "groups_in_band": 5924,
+   "groups_low": 2571,
+   "groups_high": 139,
+   "neurons_low": 9085,
+   "neurons_high": 340,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 1992,
+   "runaway_backoff_neurons": 6906,
+   "elapsed_s": 157.895667552948
+  },
+  {
+   "round": 3,
+   "seeds": [
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "trial_mean_biased_Hz": [
+    1.5171,
+    1.5661,
+    7.1297,
+    1.5214
+   ],
+   "runaway_seeds": [
+    2015
+   ],
+   "gain": 0.192,
+   "bias_before": {
+    "mean": 3.3751764360613503,
+    "min": -15.0,
+    "max": 7.23984284599774
+   },
+   "frac_neurons_in_band_groups": 0.755894983157191,
+   "mean_rate_biased_Hz": 1.5348984717186525,
+   "groups_in_band": 5925,
+   "groups_low": 2504,
+   "groups_high": 205,
+   "neurons_low": 9044,
+   "neurons_high": 449,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 1727,
+   "runaway_backoff_neurons": 6046,
+   "elapsed_s": 206.0552339553833
+  },
+  {
+   "round": 4,
+   "seeds": [
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "trial_mean_biased_Hz": [
+    1.4797,
+    1.4812,
+    1.5058,
+    1.4994
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15360000000000001,
+   "bias_before": {
+    "mean": 3.2382748278397857,
+    "min": -15.0,
+    "max": 7.2480142919661485
+   },
+   "frac_neurons_in_band_groups": 0.7553549847000437,
+   "mean_rate_biased_Hz": 1.491527167065237,
+   "groups_in_band": 5927,
+   "groups_low": 2577,
+   "groups_high": 130,
+   "neurons_low": 9237,
+   "neurons_high": 277,
+   "meets_on_round_avg": false,
+   "elapsed_s": 255.3825807571411
+  },
+  {
+   "round": 5,
+   "seeds": [
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "trial_mean_biased_Hz": [
+    1.5191,
+    1.5456,
+    1.4642,
+    1.5375
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16128000000000003,
+   "bias_before": {
+    "mean": 3.294385610509856,
+    "min": -15.0,
+    "max": 7.199099798866341
+   },
+   "frac_neurons_in_band_groups": 0.7689320887654607,
+   "mean_rate_biased_Hz": 1.5165856668980946,
+   "groups_in_band": 6139,
+   "groups_low": 2398,
+   "groups_high": 97,
+   "neurons_low": 8775,
+   "neurons_high": 211,
+   "meets_on_round_avg": false,
+   "elapsed_s": 301.1109428405762
+  },
+  {
+   "round": 6,
+   "seeds": [
+    2025,
+    2026,
+    2027,
+    2028
+   ],
+   "trial_mean_biased_Hz": [
+    1.6085,
+    1.5374,
+    1.5394,
+    1.5087
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16934400000000005,
+   "bias_before": {
+    "mean": 3.348911861866056,
+    "min": -15.0,
+    "max": 7.17138378942921
+   },
+   "frac_neurons_in_band_groups": 0.7860063256962123,
+   "mean_rate_biased_Hz": 1.5485034328473348,
+   "groups_in_band": 6295,
+   "groups_low": 2241,
+   "groups_high": 98,
+   "neurons_low": 8087,
+   "neurons_high": 235,
+   "meets_on_round_avg": false,
+   "elapsed_s": 344.38612389564514
+  },
+  {
+   "round": 7,
+   "seeds": [
+    2029,
+    2030,
+    2031,
+    2032
+   ],
+   "trial_mean_biased_Hz": [
+    1.5021,
+    1.5014,
+    1.5114,
+    1.5162
+   ],
+   "runaway_seeds": [],
+   "gain": 0.17781120000000006,
+   "bias_before": {
+    "mean": 3.401419934640226,
+    "min": -15.0,
+    "max": 7.117455560786673
+   },
+   "frac_neurons_in_band_groups": 0.7912263107819691,
+   "mean_rate_biased_Hz": 1.5077785492041451,
+   "groups_in_band": 6358,
+   "groups_low": 2214,
+   "groups_high": 62,
+   "neurons_low": 7983,
+   "neurons_high": 136,
+   "meets_on_round_avg": false,
+   "elapsed_s": 390.77264165878296
+  },
+  {
+   "round": 8,
+   "seeds": [
+    2033,
+    2034,
+    2035,
+    2036
+   ],
+   "trial_mean_biased_Hz": [
+    1.5508,
+    1.5323,
+    3.0198,
+    1.5244
+   ],
+   "runaway_seeds": [],
+   "gain": 0.18670176000000008,
+   "bias_before": {
+    "mean": 3.4575002689060566,
+    "min": -15.0,
+    "max": 7.066516347856672
+   },
+   "frac_neurons_in_band_groups": 0.8873717503664276,
+   "mean_rate_biased_Hz": 1.9067988377176066,
+   "groups_in_band": 7364,
+   "groups_low": 862,
+   "groups_high": 408,
+   "neurons_low": 3107,
+   "neurons_high": 1273,
+   "meets_on_round_avg": false,
+   "elapsed_s": 440.4374430179596
+  },
+  {
+   "round": 9,
+   "seeds": [
+    2037,
+    2038,
+    2039,
+    2040
+   ],
+   "trial_mean_biased_Hz": [
+    9.516,
+    1.5086,
+    1.5045,
+    1.5175
+   ],
+   "runaway_seeds": [
+    2037
+   ],
+   "gain": 0.1960368480000001,
+   "bias_before": {
+    "mean": 3.4602276161026997,
+    "min": -15.0,
+    "max": 7.068215192699092
+   },
+   "frac_neurons_in_band_groups": 0.8026691352310422,
+   "mean_rate_biased_Hz": 1.5102213993674303,
+   "groups_in_band": 6408,
+   "groups_low": 2158,
+   "groups_high": 68,
+   "neurons_low": 7541,
+   "neurons_high": 133,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2385,
+   "runaway_backoff_neurons": 9351,
+   "elapsed_s": 492.6191906929016
+  },
+  {
+   "round": 10,
+   "seeds": [
+    2041,
+    2042,
+    2043,
+    2044
+   ],
+   "trial_mean_biased_Hz": [
+    1.4105,
+    1.4593,
+    1.4969,
+    1.4183
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15682947840000008,
+   "bias_before": {
+    "mean": 3.2215056631374863,
+    "min": -15.0,
+    "max": 7.077549158009886
+   },
+   "frac_neurons_in_band_groups": 0.7532978477204351,
+   "mean_rate_biased_Hz": 1.446244439301602,
+   "groups_in_band": 6089,
+   "groups_low": 2470,
+   "groups_high": 75,
+   "neurons_low": 9434,
+   "neurons_high": 160,
+   "meets_on_round_avg": false,
+   "elapsed_s": 543.6336359977722
+  },
+  {
+   "round": 11,
+   "seeds": [
+    2045,
+    2046,
+    2047,
+    2048
+   ],
+   "trial_mean_biased_Hz": [
+    1.4405,
+    1.4008,
+    1.3778,
+    7.1082
+   ],
+   "runaway_seeds": [
+    2048
+   ],
+   "gain": 0.1646709523200001,
+   "bias_before": {
+    "mean": 3.284467620216549,
+    "min": -15.0,
+    "max": 7.0776912780725345
+   },
+   "frac_neurons_in_band_groups": 0.7423435933040191,
+   "mean_rate_biased_Hz": 1.4063616961094396,
+   "groups_in_band": 5951,
+   "groups_low": 2614,
+   "groups_high": 69,
+   "neurons_low": 9879,
+   "neurons_high": 141,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 1854,
+   "runaway_backoff_neurons": 6569,
+   "elapsed_s": 590.948401927948
+  },
+  {
+   "round": 12,
+   "seeds": [
+    2049,
+    2050,
+    2051,
+    2052
+   ],
+   "trial_mean_biased_Hz": [
+    1.4164,
+    1.4229,
+    1.4453,
+    1.4398
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13173676185600008,
+   "bias_before": {
+    "mean": 3.134699120526618,
+    "min": -15.0,
+    "max": 7.075812693847634
+   },
+   "frac_neurons_in_band_groups": 0.7503921417367378,
+   "mean_rate_biased_Hz": 1.4311244825014786,
+   "groups_in_band": 5999,
+   "groups_low": 2588,
+   "groups_high": 47,
+   "neurons_low": 9606,
+   "neurons_high": 101,
+   "meets_on_round_avg": false,
+   "elapsed_s": 639.7481687068939
+  },
+  {
+   "round": 13,
+   "seeds": [
+    2053,
+    2054,
+    2055,
+    2056
+   ],
+   "trial_mean_biased_Hz": [
+    1.3854,
+    1.3956,
+    1.4562,
+    1.4749
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13832359994880009,
+   "bias_before": {
+    "mean": 3.187307908175875,
+    "min": -15.0,
+    "max": 7.07545519902348
+   },
+   "frac_neurons_in_band_groups": 0.754454987271465,
+   "mean_rate_biased_Hz": 1.4280130628198204,
+   "groups_in_band": 6074,
+   "groups_low": 2530,
+   "groups_high": 30,
+   "neurons_low": 9487,
+   "neurons_high": 62,
+   "meets_on_round_avg": false,
+   "elapsed_s": 686.1031773090363
+  },
+  {
+   "round": 14,
+   "seeds": [
+    2057,
+    2058,
+    2059,
+    2060
+   ],
+   "trial_mean_biased_Hz": [
+    1.4373,
+    1.4446,
+    1.4432,
+    1.4483
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1452397799462401,
+   "bias_before": {
+    "mean": 3.240900936751352,
+    "min": -15.0,
+    "max": 7.075017366779275
+   },
+   "frac_neurons_in_band_groups": 0.7640721026511352,
+   "mean_rate_biased_Hz": 1.443345161870966,
+   "groups_in_band": 6209,
+   "groups_low": 2400,
+   "groups_high": 25,
+   "neurons_low": 9123,
+   "neurons_high": 52,
+   "meets_on_round_avg": false,
+   "elapsed_s": 735.4740159511566
+  },
+  {
+   "round": 15,
+   "seeds": [
+    2061,
+    2062,
+    2063,
+    2064
+   ],
+   "trial_mean_biased_Hz": [
+    1.4187,
+    1.4467,
+    1.4492,
+    1.4219
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1525017689435521,
+   "bias_before": {
+    "mean": 3.294439107227811,
+    "min": -15.0,
+    "max": 7.070102283656997
+   },
+   "frac_neurons_in_band_groups": 0.7711949394430302,
+   "mean_rate_biased_Hz": 1.4341201882280337,
+   "groups_in_band": 6221,
+   "groups_low": 2376,
+   "groups_high": 37,
+   "neurons_low": 8818,
+   "neurons_high": 80,
+   "meets_on_round_avg": false,
+   "elapsed_s": 789.2866294384003
+  },
+  {
+   "round": 16,
+   "seeds": [
+    2065,
+    2066,
+    2067,
+    2068
+   ],
+   "trial_mean_biased_Hz": [
+    1.4877,
+    1.454,
+    1.4703,
+    8.4746
+   ],
+   "runaway_seeds": [
+    2068
+   ],
+   "gain": 0.1601268573907297,
+   "bias_before": {
+    "mean": 3.3506675760782727,
+    "min": -15.0,
+    "max": 7.0721885237017
+   },
+   "frac_neurons_in_band_groups": 0.790943454447273,
+   "mean_rate_biased_Hz": 1.4706986551466996,
+   "groups_in_band": 6241,
+   "groups_low": 2348,
+   "groups_high": 45,
+   "neurons_low": 8029,
+   "neurons_high": 101,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2291,
+   "runaway_backoff_neurons": 8441,
+   "elapsed_s": 838.6760296821594
+  },
+  {
+   "round": 17,
+   "seeds": [
+    2069,
+    2070,
+    2071,
+    2072
+   ],
+   "trial_mean_biased_Hz": [
+    1.4255,
+    1.364,
+    1.3935,
+    1.3697
+   ],
+   "runaway_seeds": [],
+   "gain": 0.12810148591258377,
+   "bias_before": {
+    "mean": 3.138088300711658,
+    "min": -15.0,
+    "max": 7.079610002862047
+   },
+   "frac_neurons_in_band_groups": 0.7611921108796832,
+   "mean_rate_biased_Hz": 1.388194605158271,
+   "groups_in_band": 6024,
+   "groups_low": 2588,
+   "groups_high": 22,
+   "neurons_low": 9241,
+   "neurons_high": 46,
+   "meets_on_round_avg": false,
+   "elapsed_s": 891.847987651825
+  },
+  {
+   "round": 18,
+   "seeds": [
+    2073,
+    2074,
+    2075,
+    2076
+   ],
+   "trial_mean_biased_Hz": [
+    1.376,
+    1.4325,
+    1.3849,
+    1.4102
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13450656020821297,
+   "bias_before": {
+    "mean": 3.1926871246854738,
+    "min": -15.0,
+    "max": 7.08236624095204
+   },
+   "frac_neurons_in_band_groups": 0.7620406798837718,
+   "mean_rate_biased_Hz": 1.4008974260073543,
+   "groups_in_band": 6103,
+   "groups_low": 2508,
+   "groups_high": 23,
+   "neurons_low": 9208,
+   "neurons_high": 46,
+   "meets_on_round_avg": false,
+   "elapsed_s": 945.5689942836761
+  },
+  {
+   "round": 19,
+   "seeds": [
+    2077,
+    2078,
+    2079,
+    2080
+   ],
+   "trial_mean_biased_Hz": [
+    1.4208,
+    1.4297,
+    1.4498,
+    1.3898
+   ],
+   "runaway_seeds": [],
+   "gain": 0.14123188821862362,
+   "bias_before": {
+    "mean": 3.2485561249450665,
+    "min": -15.0,
+    "max": 7.083344474792617
+   },
+   "frac_neurons_in_band_groups": 0.7681092339736172,
+   "mean_rate_biased_Hz": 1.4225102213993674,
+   "groups_in_band": 6143,
+   "groups_low": 2458,
+   "groups_high": 33,
+   "neurons_low": 8951,
+   "neurons_high": 67,
+   "meets_on_round_avg": false,
+   "elapsed_s": 994.2061204910278
+  },
+  {
+   "round": 20,
+   "seeds": [
+    2081,
+    2082,
+    2083,
+    2084
+   ],
+   "trial_mean_biased_Hz": [
+    1.4107,
+    1.4373,
+    1.4565,
+    1.4982
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1482934826295548,
+   "bias_before": {
+    "mean": 3.303807422637068,
+    "min": -15.0,
+    "max": 7.079807176411312
+   },
+   "frac_neurons_in_band_groups": 0.7722749363573247,
+   "mean_rate_biased_Hz": 1.4506608552546993,
+   "groups_in_band": 6165,
+   "groups_low": 2402,
+   "groups_high": 67,
+   "neurons_low": 8690,
+   "neurons_high": 166,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1046.970897436142
+  },
+  {
+   "round": 21,
+   "seeds": [
+    2085,
+    2086,
+    2087,
+    2088
+   ],
+   "trial_mean_biased_Hz": [
+    1.4822,
+    1.385,
+    1.4116,
+    1.393
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15570815676103256,
+   "bias_before": {
+    "mean": 3.358339733840288,
+    "min": -15.0,
+    "max": 7.0757005290283805
+   },
+   "frac_neurons_in_band_groups": 0.7686492324307644,
+   "mean_rate_biased_Hz": 1.417952377278922,
+   "groups_in_band": 6159,
+   "groups_low": 2428,
+   "groups_high": 47,
+   "neurons_low": 8875,
+   "neurons_high": 122,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1094.3778591156006
+  },
+  {
+   "round": 22,
+   "seeds": [
+    2089,
+    2090,
+    2091,
+    2092
+   ],
+   "trial_mean_biased_Hz": [
+    1.4433,
+    1.4211,
+    1.4439,
+    1.4434
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16349356459908418,
+   "bias_before": {
+    "mean": 3.41674463848877,
+    "min": -15.0,
+    "max": 7.075207669879682
+   },
+   "frac_neurons_in_band_groups": 0.785697755149271,
+   "mean_rate_biased_Hz": 1.4379066059811259,
+   "groups_in_band": 6340,
+   "groups_low": 2270,
+   "groups_high": 24,
+   "neurons_low": 8282,
+   "neurons_high": 52,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1142.5766518115997
+  },
+  {
+   "round": 23,
+   "seeds": [
+    2093,
+    2094,
+    2095,
+    2096
+   ],
+   "trial_mean_biased_Hz": [
+    1.4945,
+    1.4763,
+    1.5476,
+    1.488
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1716682428290384,
+   "bias_before": {
+    "mean": 3.4725289275473585,
+    "min": -15.0,
+    "max": 7.06824944681039
+   },
+   "frac_neurons_in_band_groups": 0.800714855100414,
+   "mean_rate_biased_Hz": 1.5015942811591967,
+   "groups_in_band": 6471,
+   "groups_low": 2129,
+   "groups_high": 34,
+   "neurons_low": 7680,
+   "neurons_high": 70,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1191.343002319336
+  },
+  {
+   "round": 24,
+   "seeds": [
+    2097,
+    2098,
+    2099,
+    2100
+   ],
+   "trial_mean_biased_Hz": [
+    1.5079,
+    1.4435,
+    5.7591,
+    1.466
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1802516549704903,
+   "bias_before": {
+    "mean": 3.5209656038470327,
+    "min": -15.0,
+    "max": 7.071784264412995
+   },
+   "frac_neurons_in_band_groups": 0.8941345881868908,
+   "mean_rate_biased_Hz": 2.5441320167656665,
+   "groups_in_band": 7341,
+   "groups_low": 388,
+   "groups_high": 905,
+   "neurons_low": 903,
+   "neurons_high": 3214,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1242.3119447231293
+  },
+  {
+   "round": 25,
+   "seeds": [
+    2101,
+    2102,
+    2103,
+    2104
+   ],
+   "trial_mean_biased_Hz": [
+    1.514,
+    7.8798,
+    1.5109,
+    1.4421
+   ],
+   "runaway_seeds": [
+    2102
+   ],
+   "gain": 0.18926423771901482,
+   "bias_before": {
+    "mean": 3.500669117824193,
+    "min": -15.0,
+    "max": 7.081511830169839
+   },
+   "frac_neurons_in_band_groups": 0.7985034328473347,
+   "mean_rate_biased_Hz": 1.4889986028611348,
+   "groups_in_band": 6320,
+   "groups_low": 2250,
+   "groups_high": 64,
+   "neurons_low": 7662,
+   "neurons_high": 174,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2452,
+   "runaway_backoff_neurons": 9359,
+   "elapsed_s": 1291.7905979156494
+  },
+  {
+   "round": 26,
+   "seeds": [
+    2105,
+    2106,
+    2107,
+    2108
+   ],
+   "trial_mean_biased_Hz": [
+    1.3876,
+    1.4074,
+    1.4106,
+    1.4369
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15141139017521188,
+   "bias_before": {
+    "mean": 3.265498696627176,
+    "min": -15.0,
+    "max": 7.082888303420371
+   },
+   "frac_neurons_in_band_groups": 0.7505978554346988,
+   "mean_rate_biased_Hz": 1.410636683895189,
+   "groups_in_band": 6052,
+   "groups_low": 2551,
+   "groups_high": 31,
+   "neurons_low": 9636,
+   "neurons_high": 63,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1336.3800466060638
+  },
+  {
+   "round": 27,
+   "seeds": [
+    2109,
+    2110,
+    2111,
+    2112
+   ],
+   "trial_mean_biased_Hz": [
+    1.3677,
+    1.3798,
+    1.4021,
+    1.4235
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15898195968397247,
+   "bias_before": {
+    "mean": 3.3283399845535184,
+    "min": -15.0,
+    "max": 7.076378590544015
+   },
+   "frac_neurons_in_band_groups": 0.7457378693203733,
+   "mean_rate_biased_Hz": 1.3932731620766798,
+   "groups_in_band": 5988,
+   "groups_low": 2624,
+   "groups_high": 22,
+   "neurons_low": 9840,
+   "neurons_high": 48,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1379.4271023273468
+  },
+  {
+   "round": 28,
+   "seeds": [
+    2113,
+    2114,
+    2115,
+    2116
+   ],
+   "trial_mean_biased_Hz": [
+    1.413,
+    1.3908,
+    1.4019,
+    1.3894
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1669310576681711,
+   "bias_before": {
+    "mean": 3.3939914701863096,
+    "min": -15.0,
+    "max": 7.08374700656049
+   },
+   "frac_neurons_in_band_groups": 0.7543007019979943,
+   "mean_rate_biased_Hz": 1.3988081462624393,
+   "groups_in_band": 6102,
+   "groups_low": 2513,
+   "groups_high": 19,
+   "neurons_low": 9515,
+   "neurons_high": 40,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1431.3203701972961
+  },
+  {
+   "round": 29,
+   "seeds": [
+    2117,
+    2118,
+    2119,
+    2120
+   ],
+   "trial_mean_biased_Hz": [
+    1.4235,
+    1.4664,
+    1.4523,
+    1.5309
+   ],
+   "runaway_seeds": [],
+   "gain": 0.17527761055157967,
+   "bias_before": {
+    "mean": 3.458659802530765,
+    "min": -15.0,
+    "max": 7.088734975326425
+   },
+   "frac_neurons_in_band_groups": 0.7663349533287048,
+   "mean_rate_biased_Hz": 1.4682558049834142,
+   "groups_in_band": 6164,
+   "groups_low": 2406,
+   "groups_high": 64,
+   "neurons_low": 8917,
+   "neurons_high": 170,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1478.8493242263794
+  },
+  {
+   "round": 30,
+   "seeds": [
+    2121,
+    2122,
+    2123,
+    2124
+   ],
+   "trial_mean_biased_Hz": [
+    1.4821,
+    1.418,
+    1.5055,
+    1.4763
+   ],
+   "runaway_seeds": [],
+   "gain": 0.18404149107915865,
+   "bias_before": {
+    "mean": 3.516407019940358,
+    "min": -15.0,
+    "max": 7.088655610321423
+   },
+   "frac_neurons_in_band_groups": 0.7832549049859857,
+   "mean_rate_biased_Hz": 1.4704607986834324,
+   "groups_in_band": 6386,
+   "groups_low": 2226,
+   "groups_high": 22,
+   "neurons_low": 8384,
+   "neurons_high": 45,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1524.2366743087769
+  },
+  {
+   "round": 31,
+   "seeds": [
+    2125,
+    2126,
+    2127,
+    2128
+   ],
+   "trial_mean_biased_Hz": [
+    10.1794,
+    1.5741,
+    1.4585,
+    1.4665
+   ],
+   "runaway_seeds": [
+    2125
+   ],
+   "gain": 0.1932435656331166,
+   "bias_before": {
+    "mean": 3.570670105980096,
+    "min": -15.0,
+    "max": 7.0816234051380516
+   },
+   "frac_neurons_in_band_groups": 0.7968320090514027,
+   "mean_rate_biased_Hz": 1.4996700009428543,
+   "groups_in_band": 6386,
+   "groups_low": 2190,
+   "groups_high": 58,
+   "neurons_low": 7741,
+   "neurons_high": 160,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2657,
+   "runaway_backoff_neurons": 10495,
+   "elapsed_s": 1576.7527418136597
+  },
+  {
+   "round": 32,
+   "seeds": [
+    2129,
+    2130,
+    2131,
+    2132
+   ],
+   "trial_mean_biased_Hz": [
+    1.3125,
+    1.3378,
+    1.3671,
+    1.335
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1545948525064933,
+   "bias_before": {
+    "mean": 3.304786080562893,
+    "min": -15.0,
+    "max": 7.073287235074605
+   },
+   "frac_neurons_in_band_groups": 0.7171950937283036,
+   "mean_rate_biased_Hz": 1.3380904625986783,
+   "groups_in_band": 5769,
+   "groups_low": 2843,
+   "groups_high": 22,
+   "neurons_low": 10951,
+   "neurons_high": 47,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1620.6497931480408
+  },
+  {
+   "round": 33,
+   "seeds": [
+    2133,
+    2134,
+    2135,
+    2136
+   ],
+   "trial_mean_biased_Hz": [
+    1.3695,
+    1.3867,
+    1.375,
+    1.3879
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16232459513181796,
+   "bias_before": {
+    "mean": 3.3786877572355163,
+    "min": -15.0,
+    "max": 7.070649270576476
+   },
+   "frac_neurons_in_band_groups": 0.7204865128956774,
+   "mean_rate_biased_Hz": 1.3797732006479981,
+   "groups_in_band": 5830,
+   "groups_low": 2753,
+   "groups_high": 51,
+   "neurons_low": 10767,
+   "neurons_high": 103,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1665.0872766971588
+  },
+  {
+   "round": 34,
+   "seeds": [
+    2137,
+    2138,
+    2139,
+    2140
+   ],
+   "trial_mean_biased_Hz": [
+    1.3927,
+    1.3705,
+    1.3948,
+    1.3901
+   ],
+   "runaway_seeds": [],
+   "gain": 0.17044082488840887,
+   "bias_before": {
+    "mean": 3.4483164882951747,
+    "min": -15.0,
+    "max": 7.07028210327419
+   },
+   "frac_neurons_in_band_groups": 0.7263750674998072,
+   "mean_rate_biased_Hz": 1.3870246085011186,
+   "groups_in_band": 5933,
+   "groups_low": 2679,
+   "groups_high": 22,
+   "neurons_low": 10595,
+   "neurons_high": 46,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1707.8344383239746
+  },
+  {
+   "round": 35,
+   "seeds": [
+    2141,
+    2142,
+    2143,
+    2144
+   ],
+   "trial_mean_biased_Hz": [
+    1.3843,
+    9.8258,
+    7.7611,
+    1.4451
+   ],
+   "runaway_seeds": [
+    2142,
+    2143
+   ],
+   "gain": 0.17896286613282933,
+   "bias_before": {
+    "mean": 3.514545693823123,
+    "min": -15.0,
+    "max": 7.060021859884822
+   },
+   "frac_neurons_in_band_groups": 0.7302064851243282,
+   "mean_rate_biased_Hz": 1.4147188150890997,
+   "groups_in_band": 5931,
+   "groups_low": 2673,
+   "groups_high": 30,
+   "neurons_low": 10432,
+   "neurons_high": 60,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2473,
+   "runaway_backoff_neurons": 8646,
+   "elapsed_s": 1756.9625375270844
+  },
+  {
+   "round": 36,
+   "seeds": [
+    2145,
+    2146,
+    2147,
+    2148
+   ],
+   "trial_mean_biased_Hz": [
+    1.3806,
+    1.415,
+    1.3483,
+    1.3412
+   ],
+   "runaway_seeds": [],
+   "gain": 0.14317029290626346,
+   "bias_before": {
+    "mean": 3.3063815050798286,
+    "min": -15.0,
+    "max": 7.060346361997544
+   },
+   "frac_neurons_in_band_groups": 0.7259122116793952,
+   "mean_rate_biased_Hz": 1.3712875106071125,
+   "groups_in_band": 5819,
+   "groups_low": 2793,
+   "groups_high": 22,
+   "neurons_low": 10614,
+   "neurons_high": 45,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1804.5917465686798
+  },
+  {
+   "round": 37,
+   "seeds": [
+    2149,
+    2150,
+    2151,
+    2152
+   ],
+   "trial_mean_biased_Hz": [
+    1.3386,
+    1.3939,
+    1.361,
+    1.4286
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15032880755157663,
+   "bias_before": {
+    "mean": 3.3692495714165034,
+    "min": -15.0,
+    "max": 7.065629998223568
+   },
+   "frac_neurons_in_band_groups": 0.7364293244876443,
+   "mean_rate_biased_Hz": 1.3804996271439225,
+   "groups_in_band": 5781,
+   "groups_low": 2800,
+   "groups_high": 53,
+   "neurons_low": 10100,
+   "neurons_high": 150,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1850.8908922672272
+  },
+  {
+   "round": 38,
+   "seeds": [
+    2153,
+    2154,
+    2155,
+    2156
+   ],
+   "trial_mean_biased_Hz": [
+    1.4125,
+    1.4213,
+    1.4001,
+    1.4688
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15784524792915547,
+   "bias_before": {
+    "mean": 3.4330385230131735,
+    "min": -15.0,
+    "max": 7.06008267354719
+   },
+   "frac_neurons_in_band_groups": 0.7643806731980766,
+   "mean_rate_biased_Hz": 1.4256730695055158,
+   "groups_in_band": 5965,
+   "groups_low": 2642,
+   "groups_high": 27,
+   "neurons_low": 9105,
+   "neurons_high": 58,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1897.8368911743164
+  },
+  {
+   "round": 39,
+   "seeds": [
+    2157,
+    2158,
+    2159,
+    2160
+   ],
+   "trial_mean_biased_Hz": [
+    1.4664,
+    1.4112,
+    1.4623,
+    6.793
+   ],
+   "runaway_seeds": [
+    2160
+   ],
+   "gain": 0.16573751032561326,
+   "bias_before": {
+    "mean": 3.49097063620031,
+    "min": -15.0,
+    "max": 7.062459580510845
+   },
+   "frac_neurons_in_band_groups": 0.7535549898428862,
+   "mean_rate_biased_Hz": 1.446621581081197,
+   "groups_in_band": 5813,
+   "groups_low": 2747,
+   "groups_high": 74,
+   "neurons_low": 9389,
+   "neurons_high": 195,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2132,
+   "runaway_backoff_neurons": 7543,
+   "elapsed_s": 1941.7542879581451
+  },
+  {
+   "round": 40,
+   "seeds": [
+    2161,
+    2162,
+    2163,
+    2164
+   ],
+   "trial_mean_biased_Hz": [
+    1.4194,
+    1.3807,
+    1.42,
+    1.4306
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1325900082604906,
+   "bias_before": {
+    "mean": 3.3125399688968997,
+    "min": -15.0,
+    "max": 7.055501796651014
+   },
+   "frac_neurons_in_band_groups": 0.7555092699735143,
+   "mean_rate_biased_Hz": 1.4126873923217362,
+   "groups_in_band": 5913,
+   "groups_low": 2696,
+   "groups_high": 25,
+   "neurons_low": 9457,
+   "neurons_high": 51,
+   "meets_on_round_avg": false,
+   "elapsed_s": 1988.5549669265747
+  },
+  {
+   "round": 41,
+   "seeds": [
+    2165,
+    2166,
+    2167,
+    2168
+   ],
+   "trial_mean_biased_Hz": [
+    1.446,
+    1.4138,
+    1.3666,
+    1.4301
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13921950867351515,
+   "bias_before": {
+    "mean": 3.3657348905688718,
+    "min": -15.0,
+    "max": 7.049284584821389
+   },
+   "frac_neurons_in_band_groups": 0.7619635372470365,
+   "mean_rate_biased_Hz": 1.4141338167605235,
+   "groups_in_band": 5981,
+   "groups_low": 2630,
+   "groups_high": 23,
+   "neurons_low": 9210,
+   "neurons_high": 47,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2035.671309709549
+  },
+  {
+   "round": 42,
+   "seeds": [
+    2169,
+    2170,
+    2171,
+    2172
+   ],
+   "trial_mean_biased_Hz": [
+    1.4244,
+    1.4205,
+    7.8003,
+    1.4326
+   ],
+   "runaway_seeds": [
+    2171
+   ],
+   "gain": 0.14618048410719092,
+   "bias_before": {
+    "mean": 3.4195382527943847,
+    "min": -15.0,
+    "max": 7.046970980343701
+   },
+   "frac_neurons_in_band_groups": 0.7658720975082929,
+   "mean_rate_biased_Hz": 1.4258187833749045,
+   "groups_in_band": 6044,
+   "groups_low": 2562,
+   "groups_high": 28,
+   "neurons_low": 9048,
+   "neurons_high": 57,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2332,
+   "runaway_backoff_neurons": 8400,
+   "elapsed_s": 2081.6222467422485
+  },
+  {
+   "round": 43,
+   "seeds": [
+    2173,
+    2174,
+    2175,
+    2176
+   ],
+   "trial_mean_biased_Hz": [
+    1.4119,
+    1.3487,
+    1.3549,
+    1.3714
+   ],
+   "runaway_seeds": [],
+   "gain": 0.11694438728575274,
+   "bias_before": {
+    "mean": 3.2123427451398894,
+    "min": -15.0,
+    "max": 7.03470102755366
+   },
+   "frac_neurons_in_band_groups": 0.7436293039162746,
+   "mean_rate_biased_Hz": 1.371718223662218,
+   "groups_in_band": 5789,
+   "groups_low": 2805,
+   "groups_high": 40,
+   "neurons_low": 9885,
+   "neurons_high": 85,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2127.0549495220184
+  },
+  {
+   "round": 44,
+   "seeds": [
+    2177,
+    2178,
+    2179,
+    2180
+   ],
+   "trial_mean_biased_Hz": [
+    1.4386,
+    1.4042,
+    1.3423,
+    1.4002
+   ],
+   "runaway_seeds": [],
+   "gain": 0.12279160665004038,
+   "bias_before": {
+    "mean": 3.264355710150055,
+    "min": -15.0,
+    "max": 7.035338328244152
+   },
+   "frac_neurons_in_band_groups": 0.7518835660469542,
+   "mean_rate_biased_Hz": 1.3963138676746638,
+   "groups_in_band": 5911,
+   "groups_low": 2683,
+   "groups_high": 40,
+   "neurons_low": 9551,
+   "neurons_high": 98,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2173.92037153244
+  },
+  {
+   "round": 45,
+   "seeds": [
+    2181,
+    2182,
+    2183,
+    2184
+   ],
+   "trial_mean_biased_Hz": [
+    1.3829,
+    1.3521,
+    1.394,
+    8.2423
+   ],
+   "runaway_seeds": [
+    2184
+   ],
+   "gain": 0.1289311869825424,
+   "bias_before": {
+    "mean": 3.316141289449273,
+    "min": -15.0,
+    "max": 7.034949659031313
+   },
+   "frac_neurons_in_band_groups": 0.7431150196713724,
+   "mean_rate_biased_Hz": 1.3763360676112355,
+   "groups_in_band": 5817,
+   "groups_low": 2772,
+   "groups_high": 45,
+   "neurons_low": 9878,
+   "neurons_high": 112,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2157,
+   "runaway_backoff_neurons": 7779,
+   "elapsed_s": 2219.191838979721
+  },
+  {
+   "round": 46,
+   "seeds": [
+    2185,
+    2186,
+    2187,
+    2188
+   ],
+   "trial_mean_biased_Hz": [
+    1.3461,
+    1.312,
+    1.3337,
+    1.3713
+   ],
+   "runaway_seeds": [],
+   "gain": 0.10314494958603393,
+   "bias_before": {
+    "mean": 3.130195410694587,
+    "min": -15.0,
+    "max": 7.031341346258654
+   },
+   "frac_neurons_in_band_groups": 0.7307979120059657,
+   "mean_rate_biased_Hz": 1.3407840263313533,
+   "groups_in_band": 5664,
+   "groups_low": 2951,
+   "groups_high": 19,
+   "neurons_low": 10429,
+   "neurons_high": 40,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2264.510864496231
+  },
+  {
+   "round": 47,
+   "seeds": [
+    2189,
+    2190,
+    2191,
+    2192
+   ],
+   "trial_mean_biased_Hz": [
+    1.3934,
+    1.3328,
+    1.4675,
+    1.3949
+   ],
+   "runaway_seeds": [],
+   "gain": 0.10830219706533563,
+   "bias_before": {
+    "mean": 3.17879139626253,
+    "min": -15.0,
+    "max": 7.036809164828023
+   },
+   "frac_neurons_in_band_groups": 0.7408521689938029,
+   "mean_rate_biased_Hz": 1.3971688652318137,
+   "groups_in_band": 5784,
+   "groups_low": 2819,
+   "groups_high": 31,
+   "neurons_low": 10013,
+   "neurons_high": 65,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2316.8257219791412
+  },
+  {
+   "round": 48,
+   "seeds": [
+    2193,
+    2194,
+    2195,
+    2196
+   ],
+   "trial_mean_biased_Hz": [
+    1.3631,
+    1.3693,
+    1.3776,
+    1.418
+   ],
+   "runaway_seeds": [],
+   "gain": 0.11371730691860242,
+   "bias_before": {
+    "mean": 3.2214218764554547,
+    "min": -15.0,
+    "max": 7.028049847887244
+   },
+   "frac_neurons_in_band_groups": 0.7435778754917843,
+   "mean_rate_biased_Hz": 1.3819910514541387,
+   "groups_in_band": 5839,
+   "groups_low": 2763,
+   "groups_high": 32,
+   "neurons_low": 9907,
+   "neurons_high": 65,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2359.1891791820526
+  },
+  {
+   "round": 49,
+   "seeds": [
+    2197,
+    2198,
+    2199,
+    2200
+   ],
+   "trial_mean_biased_Hz": [
+    1.3561,
+    1.37,
+    1.3738,
+    1.4287
+   ],
+   "runaway_seeds": [],
+   "gain": 0.11940317226453255,
+   "bias_before": {
+    "mean": 3.269979429523376,
+    "min": -15.0,
+    "max": 7.023506608240317
+   },
+   "frac_neurons_in_band_groups": 0.7466635809611972,
+   "mean_rate_biased_Hz": 1.382158193833732,
+   "groups_in_band": 5862,
+   "groups_low": 2741,
+   "groups_high": 31,
+   "neurons_low": 9788,
+   "neurons_high": 64,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2405.6621339321136
+  },
+  {
+   "round": 50,
+   "seeds": [
+    2201,
+    2202,
+    2203,
+    2204
+   ],
+   "trial_mean_biased_Hz": [
+    1.4096,
+    1.4378,
+    1.4187,
+    1.3668
+   ],
+   "runaway_seeds": [],
+   "gain": 0.12537333087775918,
+   "bias_before": {
+    "mean": 3.320073867240586,
+    "min": -15.0,
+    "max": 7.024266103945831
+   },
+   "frac_neurons_in_band_groups": 0.7596235439327316,
+   "mean_rate_biased_Hz": 1.40822597649721,
+   "groups_in_band": 6017,
+   "groups_low": 2592,
+   "groups_high": 25,
+   "neurons_low": 9296,
+   "neurons_high": 52,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2450.95023560524
+  },
+  {
+   "round": 51,
+   "seeds": [
+    2205,
+    2206,
+    2207,
+    2208
+   ],
+   "trial_mean_biased_Hz": [
+    1.4301,
+    1.4818,
+    1.4668,
+    1.4128
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13164199742164714,
+   "bias_before": {
+    "mean": 3.36946790957711,
+    "min": -15.0,
+    "max": 7.022406182256977
+   },
+   "frac_neurons_in_band_groups": 0.7779577772634936,
+   "mean_rate_biased_Hz": 1.4478644346730438,
+   "groups_in_band": 6138,
+   "groups_low": 2448,
+   "groups_high": 48,
+   "neurons_low": 8512,
+   "neurons_high": 123,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2498.006953239441
+  },
+  {
+   "round": 52,
+   "seeds": [
+    2209,
+    2210,
+    2211,
+    2212
+   ],
+   "trial_mean_biased_Hz": [
+    1.4698,
+    1.4094,
+    1.4229,
+    1.4289
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1382240972927295,
+   "bias_before": {
+    "mean": 3.417282550467457,
+    "min": -15.0,
+    "max": 7.018586798162741
+   },
+   "frac_neurons_in_band_groups": 0.7746920723083648,
+   "mean_rate_biased_Hz": 1.4327637635321042,
+   "groups_in_band": 6172,
+   "groups_low": 2442,
+   "groups_high": 20,
+   "neurons_low": 8720,
+   "neurons_high": 42,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2546.93035197258
+  },
+  {
+   "round": 53,
+   "seeds": [
+    2213,
+    2214,
+    2215,
+    2216
+   ],
+   "trial_mean_biased_Hz": [
+    1.4444,
+    1.4577,
+    1.5261,
+    1.4426
+   ],
+   "runaway_seeds": [],
+   "gain": 0.14513530215736598,
+   "bias_before": {
+    "mean": 3.4666243526534446,
+    "min": -15.0,
+    "max": 7.024273731343605
+   },
+   "frac_neurons_in_band_groups": 0.7932577335493327,
+   "mean_rate_biased_Hz": 1.4676965208670831,
+   "groups_in_band": 6285,
+   "groups_low": 2320,
+   "groups_high": 29,
+   "neurons_low": 7980,
+   "neurons_high": 60,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2592.2099356651306
+  },
+  {
+   "round": 54,
+   "seeds": [
+    2217,
+    2218,
+    2219,
+    2220
+   ],
+   "trial_mean_biased_Hz": [
+    1.4359,
+    1.4004,
+    1.4781,
+    1.4678
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15239206726523427,
+   "bias_before": {
+    "mean": 3.5135127302815885,
+    "min": -15.0,
+    "max": 7.022769725116008
+   },
+   "frac_neurons_in_band_groups": 0.7926663066676952,
+   "mean_rate_biased_Hz": 1.445524441358739,
+   "groups_in_band": 6288,
+   "groups_low": 2327,
+   "groups_high": 19,
+   "neurons_low": 8023,
+   "neurons_high": 40,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2643.6366789340973
+  },
+  {
+   "round": 55,
+   "seeds": [
+    2221,
+    2222,
+    2223,
+    2224
+   ],
+   "trial_mean_biased_Hz": [
+    1.4835,
+    9.6645,
+    10.3205,
+    1.5047
+   ],
+   "runaway_seeds": [
+    2222,
+    2223
+   ],
+   "gain": 0.160011670628496,
+   "bias_before": {
+    "mean": 3.5620808774476465,
+    "min": -15.0,
+    "max": 7.026260305279269
+   },
+   "frac_neurons_in_band_groups": 0.7998662860963255,
+   "mean_rate_biased_Hz": 1.4940728740775027,
+   "groups_in_band": 6312,
+   "groups_low": 2283,
+   "groups_high": 39,
+   "neurons_low": 7701,
+   "neurons_high": 82,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2857,
+   "runaway_backoff_neurons": 10832,
+   "elapsed_s": 2697.0684599876404
+  },
+  {
+   "round": 56,
+   "seeds": [
+    2225,
+    2226,
+    2227,
+    2228
+   ],
+   "trial_mean_biased_Hz": [
+    1.2721,
+    1.3039,
+    1.3251,
+    1.3351
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1280093365027968,
+   "bias_before": {
+    "mean": 3.287994011628321,
+    "min": -15.0,
+    "max": 7.030073779478131
+   },
+   "frac_neurons_in_band_groups": 0.7060094114016817,
+   "mean_rate_biased_Hz": 1.3090398313147678,
+   "groups_in_band": 5526,
+   "groups_low": 3084,
+   "groups_high": 24,
+   "neurons_low": 11384,
+   "neurons_high": 49,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2746.7840456962585
+  },
+  {
+   "round": 57,
+   "seeds": [
+    2229,
+    2230,
+    2231,
+    2232
+   ],
+   "trial_mean_biased_Hz": [
+    1.3591,
+    9.557,
+    1.4096,
+    1.3714
+   ],
+   "runaway_seeds": [
+    2230
+   ],
+   "gain": 0.13440980332793664,
+   "bias_before": {
+    "mean": 3.3517461035668537,
+    "min": -15.0,
+    "max": 7.027434318204148
+   },
+   "frac_neurons_in_band_groups": 0.7000179999485716,
+   "mean_rate_biased_Hz": 1.3800560569826943,
+   "groups_in_band": 5438,
+   "groups_low": 3112,
+   "groups_high": 84,
+   "neurons_low": 11455,
+   "neurons_high": 211,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2244,
+   "runaway_backoff_neurons": 7965,
+   "elapsed_s": 2797.8526799678802
+  },
+  {
+   "round": 58,
+   "seeds": [
+    2233,
+    2234,
+    2235,
+    2236
+   ],
+   "trial_mean_biased_Hz": [
+    1.3242,
+    1.4245,
+    1.4152,
+    1.3816
+   ],
+   "runaway_seeds": [],
+   "gain": 0.10752784266234933,
+   "bias_before": {
+    "mean": 3.163079567638771,
+    "min": -15.0,
+    "max": 7.016600892628918
+   },
+   "frac_neurons_in_band_groups": 0.707037979891486,
+   "mean_rate_biased_Hz": 1.3863688960888683,
+   "groups_in_band": 5486,
+   "groups_low": 3073,
+   "groups_high": 75,
+   "neurons_low": 11198,
+   "neurons_high": 195,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2841.3718254566193
+  },
+  {
+   "round": 59,
+   "seeds": [
+    2237,
+    2238,
+    2239,
+    2240
+   ],
+   "trial_mean_biased_Hz": [
+    1.422,
+    1.3281,
+    1.3369,
+    1.3997
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1129042347954668,
+   "bias_before": {
+    "mean": 3.213557050071873,
+    "min": -15.0,
+    "max": 7.011234070594503
+   },
+   "frac_neurons_in_band_groups": 0.7104579701200854,
+   "mean_rate_biased_Hz": 1.371666795237728,
+   "groups_in_band": 5659,
+   "groups_low": 2924,
+   "groups_high": 51,
+   "neurons_low": 11128,
+   "neurons_high": 132,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2891.996563434601
+  },
+  {
+   "round": 60,
+   "seeds": [
+    2241,
+    2242,
+    2243,
+    2244
+   ],
+   "trial_mean_biased_Hz": [
+    1.3118,
+    1.4273,
+    1.3619,
+    1.3689
+   ],
+   "runaway_seeds": [],
+   "gain": 0.11854944653524015,
+   "bias_before": {
+    "mean": 3.2649607786967367,
+    "min": -15.0,
+    "max": 7.006870805703278
+   },
+   "frac_neurons_in_band_groups": 0.7223636503895703,
+   "mean_rate_biased_Hz": 1.3675075214070818,
+   "groups_in_band": 5749,
+   "groups_low": 2852,
+   "groups_high": 33,
+   "neurons_low": 10732,
+   "neurons_high": 65,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2940.9898262023926
+  },
+  {
+   "round": 61,
+   "seeds": [
+    2245,
+    2246,
+    2247,
+    2248
+   ],
+   "trial_mean_biased_Hz": [
+    1.3524,
+    1.4318,
+    1.4121,
+    1.357
+   ],
+   "runaway_seeds": [],
+   "gain": 0.12447691886200216,
+   "bias_before": {
+    "mean": 3.317089347519433,
+    "min": -15.0,
+    "max": 7.004531637594202
+   },
+   "frac_neurons_in_band_groups": 0.7205636555324128,
+   "mean_rate_biased_Hz": 1.3883360333256192,
+   "groups_in_band": 5701,
+   "groups_low": 2869,
+   "groups_high": 64,
+   "neurons_low": 10692,
+   "neurons_high": 175,
+   "meets_on_round_avg": false,
+   "elapsed_s": 2990.6745517253876
+  },
+  {
+   "round": 62,
+   "seeds": [
+    2249,
+    2250,
+    2251,
+    2252
+   ],
+   "trial_mean_biased_Hz": [
+    1.3893,
+    1.3742,
+    1.3636,
+    1.4066
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13070076480510226,
+   "bias_before": {
+    "mean": 3.3709589261184254,
+    "min": -15.0,
+    "max": 7.001304071309043
+   },
+   "frac_neurons_in_band_groups": 0.7436550181285196,
+   "mean_rate_biased_Hz": 1.383437475892926,
+   "groups_in_band": 5895,
+   "groups_low": 2719,
+   "groups_high": 20,
+   "neurons_low": 9927,
+   "neurons_high": 42,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3036.5470101833344
+  },
+  {
+   "round": 63,
+   "seeds": [
+    2253,
+    2254,
+    2255,
+    2256
+   ],
+   "trial_mean_biased_Hz": [
+    1.426,
+    1.4355,
+    1.4171,
+    1.4288
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13723580304535737,
+   "bias_before": {
+    "mean": 3.4242590609831405,
+    "min": -15.0,
+    "max": 7.008732942258626
+   },
+   "frac_neurons_in_band_groups": 0.7707835120471085,
+   "mean_rate_biased_Hz": 1.426862351821852,
+   "groups_in_band": 6107,
+   "groups_low": 2500,
+   "groups_high": 27,
+   "neurons_low": 8856,
+   "neurons_high": 58,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3090.6708447933197
+  },
+  {
+   "round": 64,
+   "seeds": [
+    2257,
+    2258,
+    2259,
+    2260
+   ],
+   "trial_mean_biased_Hz": [
+    1.4403,
+    1.4087,
+    1.4045,
+    1.4038
+   ],
+   "runaway_seeds": [],
+   "gain": 0.14409759319762525,
+   "bias_before": {
+    "mean": 3.4743742504549675,
+    "min": -15.0,
+    "max": 7.001706097154792
+   },
+   "frac_neurons_in_band_groups": 0.771632081051197,
+   "mean_rate_biased_Hz": 1.4143202447993006,
+   "groups_in_band": 6110,
+   "groups_low": 2495,
+   "groups_high": 29,
+   "neurons_low": 8822,
+   "neurons_high": 59,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3134.814751625061
+  },
+  {
+   "round": 65,
+   "seeds": [
+    2261,
+    2262,
+    2263,
+    2264
+   ],
+   "trial_mean_biased_Hz": [
+    1.4464,
+    1.4579,
+    1.4425,
+    5.3787
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1513024728575065,
+   "bias_before": {
+    "mean": 3.5254470267871874,
+    "min": -15.0,
+    "max": 7.002491372085677
+   },
+   "frac_neurons_in_band_groups": 0.8955231556481267,
+   "mean_rate_biased_Hz": 2.4313944817300523,
+   "groups_in_band": 7394,
+   "groups_low": 345,
+   "groups_high": 895,
+   "neurons_low": 863,
+   "neurons_high": 3200,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3186.0751299858093
+  },
+  {
+   "round": 66,
+   "seeds": [
+    2265,
+    2266,
+    2267,
+    2268
+   ],
+   "trial_mean_biased_Hz": [
+    1.4765,
+    7.8307,
+    1.5243,
+    1.4337
+   ],
+   "runaway_seeds": [
+    2266
+   ],
+   "gain": 0.15886759650038185,
+   "bias_before": {
+    "mean": 3.5109402491531116,
+    "min": -15.0,
+    "max": 7.007436565118304
+   },
+   "frac_neurons_in_band_groups": 0.7826891923165934,
+   "mean_rate_biased_Hz": 1.4781986337181896,
+   "groups_in_band": 6267,
+   "groups_low": 2322,
+   "groups_high": 45,
+   "neurons_low": 8357,
+   "neurons_high": 94,
+   "meets_on_round_avg": false,
+   "runaway_backoff_groups": 2340,
+   "runaway_backoff_neurons": 8444,
+   "elapsed_s": 3234.8090393543243
+  },
+  {
+   "round": 67,
+   "seeds": [
+    2269,
+    2270,
+    2271,
+    2272
+   ],
+   "trial_mean_biased_Hz": [
+    1.3799,
+    1.3699,
+    1.4115,
+    3.6266
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1270940772003055,
+   "bias_before": {
+    "mean": 3.2983687945942086,
+    "min": -15.0,
+    "max": 7.010145700622297
+   },
+   "frac_neurons_in_band_groups": 0.8339633315333385,
+   "mean_rate_biased_Hz": 1.9469708657975262,
+   "groups_in_band": 6752,
+   "groups_low": 1326,
+   "groups_high": 556,
+   "neurons_low": 4589,
+   "neurons_high": 1868,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3288.506021261215
+  },
+  {
+   "round": 68,
+   "seeds": [
+    2273,
+    2274,
+    2275,
+    2276
+   ],
+   "trial_mean_biased_Hz": [
+    1.3115,
+    1.4241,
+    1.4658,
+    1.488
+   ],
+   "runaway_seeds": [],
+   "gain": 0.13344878106032076,
+   "bias_before": {
+    "mean": 3.3060563220416586,
+    "min": -15.0,
+    "max": 7.018717087970211
+   },
+   "frac_neurons_in_band_groups": 0.7687263750674999,
+   "mean_rate_biased_Hz": 1.4223430790197742,
+   "groups_in_band": 6087,
+   "groups_low": 2519,
+   "groups_high": 28,
+   "neurons_low": 8939,
+   "neurons_high": 55,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3344.056173801422
+  },
+  {
+   "round": 69,
+   "seeds": [
+    2277,
+    2278,
+    2279,
+    2280
+   ],
+   "trial_mean_biased_Hz": [
+    1.4492,
+    1.4481,
+    1.4106,
+    1.3968
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1401212201133368,
+   "bias_before": {
+    "mean": 3.358881314679508,
+    "min": -15.0,
+    "max": 7.014610647629929
+   },
+   "frac_neurons_in_band_groups": 0.75684640901026,
+   "mean_rate_biased_Hz": 1.4261937823034792,
+   "groups_in_band": 5997,
+   "groups_low": 2562,
+   "groups_high": 75,
+   "neurons_low": 9260,
+   "neurons_high": 196,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3396.5461659431458
+  },
+  {
+   "round": 70,
+   "seeds": [
+    2281,
+    2282,
+    2283,
+    2284
+   ],
+   "trial_mean_biased_Hz": [
+    1.4168,
+    1.5111,
+    1.4142,
+    1.4845
+   ],
+   "runaway_seeds": [],
+   "gain": 0.14712728111900364,
+   "bias_before": {
+    "mean": 3.4144646838279376,
+    "min": -15.0,
+    "max": 7.016013784908934
+   },
+   "frac_neurons_in_band_groups": 0.7660520969940086,
+   "mean_rate_biased_Hz": 1.456645838154748,
+   "groups_in_band": 6026,
+   "groups_low": 2539,
+   "groups_high": 69,
+   "neurons_low": 8912,
+   "neurons_high": 186,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3446.028580904007
+  },
+  {
+   "round": 71,
+   "seeds": [
+    2285,
+    2286,
+    2287,
+    2288
+   ],
+   "trial_mean_biased_Hz": [
+    1.4712,
+    1.3994,
+    1.4261,
+    5.1834
+   ],
+   "runaway_seeds": [],
+   "gain": 0.15448364517495383,
+   "bias_before": {
+    "mean": 3.4682948383184304,
+    "min": -15.0,
+    "max": 7.018500123778044
+   },
+   "frac_neurons_in_band_groups": 0.8950088714032246,
+   "mean_rate_biased_Hz": 2.3700146571009797,
+   "groups_in_band": 7419,
+   "groups_low": 375,
+   "groups_high": 840,
+   "neurons_low": 1136,
+   "neurons_high": 2947,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3494.0953934192657
+  },
+  {
+   "round": 72,
+   "seeds": [
+    2289,
+    2290,
+    2291,
+    2292
+   ],
+   "trial_mean_biased_Hz": [
+    1.497,
+    1.4023,
+    1.4748,
+    1.4592
+   ],
+   "runaway_seeds": [],
+   "gain": 0.16220782743370152,
+   "bias_before": {
+    "mean": 3.4553339131112573,
+    "min": -15.0,
+    "max": 7.02809757081472
+   },
+   "frac_neurons_in_band_groups": 0.7771349224716501,
+   "mean_rate_biased_Hz": 1.4582979762914963,
+   "groups_in_band": 6160,
+   "groups_low": 2424,
+   "groups_high": 50,
+   "neurons_low": 8540,
+   "neurons_high": 127,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3532.778593301773
+  },
+  {
+   "round": 73,
+   "seeds": [
+    2293,
+    2294,
+    2295,
+    2296
+   ],
+   "trial_mean_biased_Hz": [
+    1.4492,
+    2.4902,
+    1.5189,
+    1.4491
+   ],
+   "runaway_seeds": [],
+   "gain": 0.1703182188053866,
+   "bias_before": {
+    "mean": 3.509578202623886,
+    "min": -15.0,
+    "max": 7.02729147649629
+   },
+   "frac_neurons_in_band_groups": 0.874128931060197,
+   "mean_rate_biased_Hz": 1.726857208979403,
+   "groups_in_band": 7321,
+   "groups_low": 1140,
+   "groups_high": 173,
+   "neurons_low": 4361,
+   "neurons_high": 534,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3571.013895750046
+  },
+  {
+   "round": 74,
+   "seeds": [
+    2297,
+    2298,
+    2299,
+    2300
+   ],
+   "trial_mean_biased_Hz": [
+    1.5199,
+    1.4769,
+    1.4509,
+    1.4991
+   ],
+   "runaway_seeds": [],
+   "gain": 0.17883412974565596,
+   "bias_before": {
+    "mean": 3.5219574658398294,
+    "min": -15.0,
+    "max": 7.029699664749749
+   },
+   "frac_neurons_in_band_groups": 0.7953920131656766,
+   "mean_rate_biased_Hz": 1.4866864666100954,
+   "groups_in_band": 6362,
+   "groups_low": 2253,
+   "groups_high": 19,
+   "neurons_low": 7917,
+   "neurons_high": 40,
+   "meets_on_round_avg": false,
+   "elapsed_s": 3611.936656475067
+  }
+ ],
+ "validations": [
+  {
+   "frac_neurons_in_band_groups": 0.8840031885623184,
+   "mean_rate_biased_Hz": 3.0033094191159457,
+   "groups_in_band": 7339,
+   "groups_low": 50,
+   "groups_high": 1245,
+   "neurons_low": 107,
+   "neurons_high": 4404,
+   "n_runaway": 1,
+   "bias_in_limits": true,
+   "meets_definition": false,
+   "seeds": [
+    2990,
+    2991,
+    2992,
+    2993,
+    2994,
+    2995,
+    2996,
+    2997,
+    2998,
+    2999
+   ],
+   "label": "final (time limit)",
+   "round": 75,
+   "trial_mean_biased_Hz": [
+    1.5147,
+    1.5488,
+    1.542,
+    1.4866,
+    4.0705,
+    10.6003,
+    4.7263,
+    1.5172,
+    1.508,
+    1.5186
+   ],
+   "readout_rates_Hz": {
+    "Scapula": {
+     "720575940626826288": 1.3,
+     "720575940624600840": 1.0
+    },
+    "Roundup": {
+     "720575940607272649": 1.5,
+     "720575940623211725": 2.0
+    },
+    "MN9": {
+     "720575940660219265": 18.5,
+     "720575940618238523": 22.0
+    }
+   },
+   "readout_biased": {
+    "Scapula": [
+     true,
+     true
+    ],
+    "Roundup": [
+     true,
+     true
+    ],
+    "MN9": [
+     false,
+     false
+    ]
+   },
+   "kc_mean_rate_Hz_per_trial": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    8.9422,
+    31.9486,
+    11.2283,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "per_trial_readout_spikes": {
+    "2990": {
+     "Scapula": [
+      3,
+      2
+     ],
+     "Roundup": [
+      4,
+      7
+     ],
+     "MN9": [
+      7,
+      5
+     ]
+    },
+    "2991": {
+     "Scapula": [
+      2,
+      3
+     ],
+     "Roundup": [
+      4,
+      5
+     ],
+     "MN9": [
+      8,
+      9
+     ]
+    },
+    "2992": {
+     "Scapula": [
+      1,
+      0
+     ],
+     "Roundup": [
+      1,
+      1
+     ],
+     "MN9": [
+      99,
+      126
+     ]
+    },
+    "2993": {
+     "Scapula": [
+      0,
+      1
+     ],
+     "Roundup": [
+      0,
+      0
+     ],
+     "MN9": [
+      4,
+      5
+     ]
+    },
+    "2994": {
+     "Scapula": [
+      1,
+      1
+     ],
+     "Roundup": [
+      0,
+      0
+     ],
+     "MN9": [
+      51,
+      59
+     ]
+    },
+    "2995": {
+     "Scapula": [
+      0,
+      0
+     ],
+     "Roundup": [
+      0,
+      0
+     ],
+     "MN9": [
+      1,
+      1
+     ]
+    },
+    "2996": {
+     "Scapula": [
+      2,
+      1
+     ],
+     "Roundup": [
+      0,
+      0
+     ],
+     "MN9": [
+      4,
+      3
+     ]
+    },
+    "2997": {
+     "Scapula": [
+      3,
+      0
+     ],
+     "Roundup": [
+      1,
+      1
+     ],
+     "MN9": [
+      1,
+      3
+     ]
+    },
+    "2998": {
+     "Scapula": [
+      1,
+      1
+     ],
+     "Roundup": [
+      2,
+      3
+     ],
+     "MN9": [
+      4,
+      4
+     ]
+    },
+    "2999": {
+     "Scapula": [
+      0,
+      1
+     ],
+     "Roundup": [
+      3,
+      3
+     ],
+     "MN9": [
+      6,
+      5
+     ]
+    }
+   },
+   "per_trial_runaway": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "elapsed_s": 3728.5269315242767,
+ "next_tune_seed": 2301,
+ "next_val_block_end": 2989,
+ "gain": 0.18777583623293878,
+ "status": "time_limit",
+ "warm_start": {
+  "file": "phantom/results/calib_feasibility_bias.npy",
+  "groups_found": 8634
+ },
+ "summary": {
+  "status": "time_limit",
+  "rounds": 75,
+  "compute_wall_min": 62.14211552540461,
+  "tuning_trials": 300,
+  "tuning_runaway_trials": 18,
+  "validation": {
+   "frac_neurons_in_band_groups": 0.8840031885623184,
+   "mean_rate_biased_Hz": 3.0033094191159457,
+   "bias_in_limits": true,
+   "n_runaway": 1,
+   "meets_definition": false,
+   "seeds": [
+    2990,
+    2991,
+    2992,
+    2993,
+    2994,
+    2995,
+    2996,
+    2997,
+    2998,
+    2999
+   ]
+  },
+  "bias_distribution_mV": {
+   "groups_negative": 888,
+   "neurons_negative": 2112,
+   "groups_at_minus15": 41,
+   "groups_at_plus15": 0,
+   "quantiles_by_group": {
+    "0": -15.0,
+    "0.1": -0.106,
+    "0.25": 2.741,
+    "0.5": 3.948,
+    "0.75": 4.457,
+    "0.9": 4.588,
+    "1": 7.03
+   },
+   "mean_neuron_weighted": 3.572645271801482
+  },
+  "kc_mean_rate_Hz_per_trial": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   8.9422,
+   31.9486,
+   11.2283,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "per_trial_readout_spikes": {
+   "2990": {
+    "Scapula": [
+     3,
+     2
+    ],
+    "Roundup": [
+     4,
+     7
+    ],
+    "MN9": [
+     7,
+     5
+    ]
+   },
+   "2991": {
+    "Scapula": [
+     2,
+     3
+    ],
+    "Roundup": [
+     4,
+     5
+    ],
+    "MN9": [
+     8,
+     9
+    ]
+   },
+   "2992": {
+    "Scapula": [
+     1,
+     0
+    ],
+    "Roundup": [
+     1,
+     1
+    ],
+    "MN9": [
+     99,
+     126
+    ]
+   },
+   "2993": {
+    "Scapula": [
+     0,
+     1
+    ],
+    "Roundup": [
+     0,
+     0
+    ],
+    "MN9": [
+     4,
+     5
+    ]
+   },
+   "2994": {
+    "Scapula": [
+     1,
+     1
+    ],
+    "Roundup": [
+     0,
+     0
+    ],
+    "MN9": [
+     51,
+     59
+    ]
+   },
+   "2995": {
+    "Scapula": [
+     0,
+     0
+    ],
+    "Roundup": [
+     0,
+     0
+    ],
+    "MN9": [
+     1,
+     1
+    ]
+   },
+   "2996": {
+    "Scapula": [
+     2,
+     1
+    ],
+    "Roundup": [
+     0,
+     0
+    ],
+    "MN9": [
+     4,
+     3
+    ]
+   },
+   "2997": {
+    "Scapula": [
+     3,
+     0
+    ],
+    "Roundup": [
+     1,
+     1
+    ],
+    "MN9": [
+     1,
+     3
+    ]
+   },
+   "2998": {
+    "Scapula": [
+     1,
+     1
+    ],
+    "Roundup": [
+     2,
+     3
+    ],
+    "MN9": [
+     4,
+     4
+    ]
+   },
+   "2999": {
+    "Scapula": [
+     0,
+     1
+    ],
+    "Roundup": [
+     3,
+     3
+    ],
+    "MN9": [
+     6,
+     5
+    ]
+   }
+  },
+  "per_trial_runaway": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "biased_neurons": 38889,
+  "groups": 8634,
+  "missing_band": {
+   "groups_low": 50,
+   "neurons_low": 107,
+   "groups_high": 1245,
+   "neurons_high": 4404,
+   "low_rate_quantiles_Hz": [
+    0.6,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.95,
+    0.975
+   ],
+   "high_rate_quantiles_Hz": [
+    4.0,
+    4.55,
+    5.875,
+    9.1,
+    15.5,
+    24.19,
+    55.75
+   ],
+   "low_groups_at_plus15": 0,
+   "high_groups_at_minus15": 24,
+   "largest_low_groups": {
+    "AVLP465b": [
+     6,
+     0.883,
+     2.57
+    ],
+    "SMP546,SMP547": [
+     4,
+     0.975,
+     2.96
+    ],
+    "CL127": [
+     4,
+     0.975,
+     1.22
+    ],
+    "PVLP104": [
+     4,
+     0.975,
+     2.86
+    ],
+    "CB3372": [
+     4,
+     0.975,
+     4.24
+    ],
+    "CB3399": [
+     3,
+     0.933,
+     4.34
+    ],
+    "SLP073": [
+     2,
+     0.85,
+     3.72
+    ],
+    "SMP390": [
+     2,
+     0.95,
+     3.87
+    ],
+    "PS090b": [
+     2,
+     0.95,
+     1.97
+    ],
+    "PS093": [
+     2,
+     0.95,
+     3.99
+    ]
+   },
+   "largest_high_groups": {
+    "PFNm": [
+     83,
+     5.631,
+     4.04
+    ],
+    "PAM08": [
+     45,
+     8.247,
+     2.72
+    ],
+    "PAM01": [
+     41,
+     5.202,
+     3.34
+    ],
+    "PAM04": [
+     32,
+     7.828,
+     2.71
+    ],
+    "lLN1_bc": [
+     30,
+     48.027,
+     -0.37
+    ],
+    "PAM12": [
+     23,
+     4.752,
+     3.44
+    ],
+    "SMP568": [
+     20,
+     5.405,
+     2.12
+    ],
+    "CB1079": [
+     18,
+     7.206,
+     3.53
+    ],
+    "PAM07": [
+     18,
+     7.694,
+     2.83
+    ],
+    "LHAV4a4": [
+     17,
+     12.776,
+     3.39
+    ]
+   }
+  },
+  "readout_rates_Hz_validation": {
+   "Scapula": {
+    "720575940626826288": 1.3,
+    "720575940624600840": 1.0
+   },
+   "Roundup": {
+    "720575940607272649": 1.5,
+    "720575940623211725": 2.0
+   },
+   "MN9": {
+    "720575940660219265": 18.5,
+    "720575940618238523": 22.0
+   }
+  },
+  "readout_biased": {
+   "Scapula": [
+    true,
+    true
+   ],
+   "Roundup": [
+    true,
+    true
+   ],
+   "MN9": [
+    false,
+    false
+   ]
+  }
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "brian2": "2.11.0",
+ "seed": 1,
+ "duration_s": 1.5,
+ "checks": {
+  "biased_set": {
+   "neurons_biased": 44066,
+   "groups": 8645,
+   "expected": [
+    44066,
+    8645
+   ],
+   "neurons_missing_from_annotations": 14,
+   "missing_treated_as": "biased (super_class unknown), each its own group, as in wiring_choices.py",
+   "untyped_own_groups": 318,
+   "duplicate_root_ids_in_annotations": 0,
+   "order_is_completeness_order": true,
+   "pass": true
+  },
+  "starting_voltages": {
+   "neurons_covered": 138639,
+   "neurons_in_model": 138639,
+   "min_mV": -51.99999460154134,
+   "max_mV": -45.000064081995895,
+   "mean_mV": -48.50053331823309,
+   "same_seed_identical": true,
+   "other_seed_differs": true,
+   "pass": true
+  },
+  "noise_events": {
+   "events": 6609963,
+   "channels": 88132,
+   "same_seed_identical": true,
+   "other_seed_differs": true,
+   "pooled_rate_plus_Hz": 49.993101257205105,
+   "pooled_rate_minus_Hz": 50.00785185857577,
+   "per_neuron_plus_mean_var": [
+    74.98965188580765,
+    74.39280355058159
+   ],
+   "per_neuron_minus_mean_var": [
+    75.01177778786366,
+    74.75674867989149
+   ],
+   "poisson_expected_mean_var": [
+    75.0,
+    74.625
+   ],
+   "per_neuron_min_max_plus": [
+    43,
+    115
+   ],
+   "per_neuron_min_max_minus": [
+    40,
+    116
+   ],
+   "corr_plus_minus_counts": -0.002545378696468999,
+   "duplicate_channel_step_events": 0,
+   "steps_within_trial": true,
+   "pass": true
+  },
+  "two_conditions": {
+   "conditions_compared": [
+    "no_stimulus",
+    "phantom_on",
+    "phantom_on_cut"
+   ],
+   "identical_noise": true,
+   "identical_starting_voltages": true,
+   "phantom_trains_identical_in_both_conditions": true,
+   "phantom_events_per_neuron": [
+    56,
+    62
+   ],
+   "phantom_event_steps_min_max": [
+    5193,
+    14939
+   ],
+   "two_phantom_neurons_differ": true,
+   "other_seed_train_differs": true,
+   "pass": true
+  },
+  "noise_path_off_equivalence": {
+   "trial": "phantom_on, seed 1 starting voltages, no noise events",
+   "spikes_runner_without_noise": 104,
+   "spikes_runner_with_noise_path": 104,
+   "only_in_one": 0,
+   "wall_s": 15.051428079605103,
+   "pass": true
+  },
+  "noise_reaches_only_biased": {
+   "trial": "all neurons at -52 mV, no stimulus, noise seed 1, zero bias",
+   "network_spikes": 3,
+   "neurons_spiking": 3,
+   "noise_synapse_targets_equal_biased_set": true,
+   "recorded_non_biased_flat_at_rest": true,
+   "recorded_voltages_match_planned_kicks": true,
+   "recorded_clean": 40,
+   "recorded": 40,
+   "neurons": [
+    {
+     "id": 720575940651412982,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 166,
+     "v_sd_mV": 1.0030113423162303,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940628333788,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 160,
+     "v_sd_mV": 0.8580268262934866,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940632370719,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 164,
+     "v_sd_mV": 0.9825027562552558,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940622009676,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 176,
+     "v_sd_mV": 0.9563016090856883,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940632698541,
+     "biased": true,
+     "super_class": "descending",
+     "clean_g0": true,
+     "kicks": 151,
+     "v_sd_mV": 1.069943456492796,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940626535189,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 150,
+     "v_sd_mV": 0.8792468607677018,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940640877400,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 159,
+     "v_sd_mV": 1.1249756452976498,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940615522978,
+     "biased": true,
+     "super_class": "visual_projection",
+     "clean_g0": true,
+     "kicks": 157,
+     "v_sd_mV": 0.9554128083548479,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940629163931,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 135,
+     "v_sd_mV": 0.9851109243818033,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940629765451,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 145,
+     "v_sd_mV": 1.002346875615387,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940627595848,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 159,
+     "v_sd_mV": 1.0414667213506128,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940620056990,
+     "biased": true,
+     "super_class": "visual_projection",
+     "clean_g0": true,
+     "kicks": 162,
+     "v_sd_mV": 1.2093527102885644,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940627226450,
+     "biased": true,
+     "super_class": "ascending",
+     "clean_g0": true,
+     "kicks": 171,
+     "v_sd_mV": 1.0644432363654295,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940617040385,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 151,
+     "v_sd_mV": 1.1147642731142855,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940634583694,
+     "biased": true,
+     "super_class": "descending",
+     "clean_g0": true,
+     "kicks": 138,
+     "v_sd_mV": 1.1672640575011979,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940620476381,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 155,
+     "v_sd_mV": 0.8356148466327699,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940629067163,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 156,
+     "v_sd_mV": 0.9679215003670988,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940617110028,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 137,
+     "v_sd_mV": 1.0709316849251493,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940616159675,
+     "biased": true,
+     "super_class": "central",
+     "clean_g0": true,
+     "kicks": 127,
+     "v_sd_mV": 0.8932227129032835,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940616541585,
+     "biased": true,
+     "super_class": "ascending",
+     "clean_g0": true,
+     "kicks": 191,
+     "v_sd_mV": 0.931771506120422,
+     "max_replay_err_V": 1.3877787807814457e-17
+    },
+    {
+     "id": 720575940611671416,
+     "biased": false,
+     "super_class": "sensory",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940617534676,
+     "biased": false,
+     "super_class": "sensory",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940615149566,
+     "biased": false,
+     "super_class": "sensory",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940630826231,
+     "biased": false,
+     "super_class": "sensory",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940622499455,
+     "biased": false,
+     "super_class": "sensory",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940617901447,
+     "biased": false,
+     "super_class": "sensory_ascending",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940625340945,
+     "biased": false,
+     "super_class": "sensory_ascending",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940632615359,
+     "biased": false,
+     "super_class": "sensory_ascending",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940624058549,
+     "biased": false,
+     "super_class": "sensory_ascending",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940623158154,
+     "biased": false,
+     "super_class": "sensory_ascending",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940637662697,
+     "biased": false,
+     "super_class": "motor",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940615500030,
+     "biased": false,
+     "super_class": "motor",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940613935535,
+     "biased": false,
+     "super_class": "motor",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940628781333,
+     "biased": false,
+     "super_class": "motor",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940633710756,
+     "biased": false,
+     "super_class": "motor",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940636152175,
+     "biased": false,
+     "super_class": "optic",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940628630889,
+     "biased": false,
+     "super_class": "optic",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940630888185,
+     "biased": false,
+     "super_class": "optic",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940631113487,
+     "biased": false,
+     "super_class": "optic",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    },
+    {
+     "id": 720575940630308087,
+     "biased": false,
+     "super_class": "optic",
+     "clean_g0": true,
+     "kicks": 0,
+     "v_sd_mV": 2.0816681711721685e-14,
+     "max_replay_err_V": 0.0
+    }
+   ],
+   "pass": true
+  },
+  "same_condition_twice": {
+   "phantom_on": {
+    "spikes": 718981,
+    "identical_spikes": true,
+    "identical_voltages": true
+   },
+   "phantom_on_cut": {
+    "spikes": 718981,
+    "identical_spikes": true,
+    "identical_voltages": true
+   },
+   "pass": true
+  },
+  "sanity_run": {
+   "trial": "no stimulus, seed 1, zero bias, noise on, random starting voltages, 1.5 s",
+   "spikes_total": 719011,
+   "spikes_biased": 692049,
+   "spikes_non_biased": 26962,
+   "mean_rate_biased_Hz_0_to_1.5s": 10.469886079970953,
+   "mean_rate_biased_Hz_0.5_to_1.5s": 10.621318022965552,
+   "biased_neurons_spiking": 9953,
+   "mn9_spikes_0.5_to_1.5s": 0,
+   "phantom_on_spikes_total": 718981,
+   "wall_s_per_simulated_s": 8.079948743184408,
+   "pass": true
+  },
+  "wall_time": {
+   "note": "runner.run() wall time per simulated second, 1.5 s trials, same machine and seed",
+   "no_stimulus_noise_off_s_per_s": 4.100525379180908,
+   "no_stimulus_noise_on_s_per_s": 8.079948743184408,
+   "phantom_on_noise_off_s_per_s": 3.8703061739603677,
+   "phantom_on_noise_on_s_per_s": 7.586373964945476,
+   "noise_event_generation_s_per_trial": 0.414492130279541,
+   "build_s_noise_off_on": [
+    1.6783084869384766,
+    3.5762951374053955
+   ],
+   "pass": true
+  }
+ },
+ "wall_raw": {
+  "noise_off": {
+   "build_s": 1.6783084869384766,
+   "phantom_on_s": 5.805459260940552,
+   "no_stimulus_s": 6.150788068771362,
+   "spikes_phantom_on": 104,
+   "spikes_no_stimulus": 0
+  },
+  "noise_on": {
+   "build_s": 3.5762951374053955,
+   "no_stimulus_s": 12.119923114776611,
+   "phantom_on_s": 11.379560947418213,
+   "noise_generation_s": 0.414492130279541
+  }
+ },
+ "all_pass": true
+}

@@ -1,0 +1,449 @@
+12:32:03 biased 38889 groups 8634
+12:32:04 warm start from phantom/results/calib_feasibility_bias.npy: 8634 of 8634 groups
+12:32:05 excitatory groups 5087 of 8634
+12:33:08 round 0 seeds 2001-2004 rates [1.5625, 1.5143, 1.5251, 1.5715] frac 0.845 low 5917 high 128 runaway 0 gain 0.300 bias mean 3.75 [-15.00, 7.60] t 55s
+12:34:02 round 1 seeds 2005-2008 rates [9.0293, 1.5854, 1.7874, 9.9244] frac 0.871 low 4851 high 170 runaway 2 gain 0.240 bias mean 3.54 [-15.00, 7.34] t 109s
+12:34:51 round 2 seeds 2009-2012 rates [1.5828, 9.2712, 1.6128, 1.6161] frac 0.758 low 9085 high 340 runaway 1 gain 0.192 bias mean 3.38 [-15.00, 7.24] t 158s
+12:35:39 round 3 seeds 2013-2016 rates [1.5171, 1.5661, 7.1297, 1.5214] frac 0.756 low 9044 high 449 runaway 1 gain 0.154 bias mean 3.24 [-15.00, 7.25] t 206s
+12:36:28 round 4 seeds 2017-2020 rates [1.4797, 1.4812, 1.5058, 1.4994] frac 0.755 low 9237 high 277 runaway 0 gain 0.161 bias mean 3.29 [-15.00, 7.20] t 255s
+12:37:14 round 5 seeds 2021-2024 rates [1.5191, 1.5456, 1.4642, 1.5375] frac 0.769 low 8775 high 211 runaway 0 gain 0.169 bias mean 3.35 [-15.00, 7.17] t 301s
+12:37:57 round 6 seeds 2025-2028 rates [1.6085, 1.5374, 1.5394, 1.5087] frac 0.786 low 8087 high 235 runaway 0 gain 0.178 bias mean 3.40 [-15.00, 7.12] t 344s
+12:38:44 round 7 seeds 2029-2032 rates [1.5021, 1.5014, 1.5114, 1.5162] frac 0.791 low 7983 high 136 runaway 0 gain 0.187 bias mean 3.46 [-15.00, 7.07] t 391s
+12:39:33 round 8 seeds 2033-2036 rates [1.5508, 1.5323, 3.0198, 1.5244] frac 0.887 low 3107 high 1273 runaway 0 gain 0.196 bias mean 3.46 [-15.00, 7.07] t 440s
+12:40:26 round 9 seeds 2037-2040 rates [9.516, 1.5086, 1.5045, 1.5175] frac 0.803 low 7541 high 133 runaway 1 gain 0.157 bias mean 3.22 [-15.00, 7.08] t 493s
+12:41:17 round 10 seeds 2041-2044 rates [1.4105, 1.4593, 1.4969, 1.4183] frac 0.753 low 9434 high 160 runaway 0 gain 0.165 bias mean 3.28 [-15.00, 7.08] t 544s
+12:42:04 round 11 seeds 2045-2048 rates [1.4405, 1.4008, 1.3778, 7.1082] frac 0.742 low 9879 high 141 runaway 1 gain 0.132 bias mean 3.13 [-15.00, 7.08] t 591s
+12:42:53 round 12 seeds 2049-2052 rates [1.4164, 1.4229, 1.4453, 1.4398] frac 0.750 low 9606 high 101 runaway 0 gain 0.138 bias mean 3.19 [-15.00, 7.08] t 640s
+12:43:39 round 13 seeds 2053-2056 rates [1.3854, 1.3956, 1.4562, 1.4749] frac 0.754 low 9487 high 62 runaway 0 gain 0.145 bias mean 3.24 [-15.00, 7.08] t 686s
+12:44:28 round 14 seeds 2057-2060 rates [1.4373, 1.4446, 1.4432, 1.4483] frac 0.764 low 9123 high 52 runaway 0 gain 0.153 bias mean 3.29 [-15.00, 7.07] t 735s
+12:45:22 round 15 seeds 2061-2064 rates [1.4187, 1.4467, 1.4492, 1.4219] frac 0.771 low 8818 high 80 runaway 0 gain 0.160 bias mean 3.35 [-15.00, 7.07] t 789s
+12:46:12 round 16 seeds 2065-2068 rates [1.4877, 1.454, 1.4703, 8.4746] frac 0.791 low 8029 high 101 runaway 1 gain 0.128 bias mean 3.14 [-15.00, 7.08] t 839s
+12:47:05 round 17 seeds 2069-2072 rates [1.4255, 1.364, 1.3935, 1.3697] frac 0.761 low 9241 high 46 runaway 0 gain 0.135 bias mean 3.19 [-15.00, 7.08] t 892s
+12:47:59 round 18 seeds 2073-2076 rates [1.376, 1.4325, 1.3849, 1.4102] frac 0.762 low 9208 high 46 runaway 0 gain 0.141 bias mean 3.25 [-15.00, 7.08] t 946s
+12:48:47 round 19 seeds 2077-2080 rates [1.4208, 1.4297, 1.4498, 1.3898] frac 0.768 low 8951 high 67 runaway 0 gain 0.148 bias mean 3.30 [-15.00, 7.08] t 994s
+12:49:40 round 20 seeds 2081-2084 rates [1.4107, 1.4373, 1.4565, 1.4982] frac 0.772 low 8690 high 166 runaway 0 gain 0.156 bias mean 3.36 [-15.00, 7.08] t 1047s
+12:50:27 round 21 seeds 2085-2088 rates [1.4822, 1.385, 1.4116, 1.393] frac 0.769 low 8875 high 122 runaway 0 gain 0.163 bias mean 3.42 [-15.00, 7.08] t 1094s
+12:51:16 round 22 seeds 2089-2092 rates [1.4433, 1.4211, 1.4439, 1.4434] frac 0.786 low 8282 high 52 runaway 0 gain 0.172 bias mean 3.47 [-15.00, 7.07] t 1143s
+12:52:04 round 23 seeds 2093-2096 rates [1.4945, 1.4763, 1.5476, 1.488] frac 0.801 low 7680 high 70 runaway 0 gain 0.180 bias mean 3.52 [-15.00, 7.07] t 1191s
+12:52:55 round 24 seeds 2097-2100 rates [1.5079, 1.4435, 5.7591, 1.466] frac 0.894 low 903 high 3214 runaway 0 gain 0.189 bias mean 3.50 [-15.00, 7.08] t 1242s
+12:53:45 round 25 seeds 2101-2104 rates [1.514, 7.8798, 1.5109, 1.4421] frac 0.799 low 7662 high 174 runaway 1 gain 0.151 bias mean 3.27 [-15.00, 7.08] t 1292s
+12:54:29 round 26 seeds 2105-2108 rates [1.3876, 1.4074, 1.4106, 1.4369] frac 0.751 low 9636 high 63 runaway 0 gain 0.159 bias mean 3.33 [-15.00, 7.08] t 1336s
+12:55:12 round 27 seeds 2109-2112 rates [1.3677, 1.3798, 1.4021, 1.4235] frac 0.746 low 9840 high 48 runaway 0 gain 0.167 bias mean 3.39 [-15.00, 7.08] t 1379s
+12:56:04 round 28 seeds 2113-2116 rates [1.413, 1.3908, 1.4019, 1.3894] frac 0.754 low 9515 high 40 runaway 0 gain 0.175 bias mean 3.46 [-15.00, 7.09] t 1431s
+12:56:52 round 29 seeds 2117-2120 rates [1.4235, 1.4664, 1.4523, 1.5309] frac 0.766 low 8917 high 170 runaway 0 gain 0.184 bias mean 3.52 [-15.00, 7.09] t 1479s
+12:57:37 round 30 seeds 2121-2124 rates [1.4821, 1.418, 1.5055, 1.4763] frac 0.783 low 8384 high 45 runaway 0 gain 0.193 bias mean 3.57 [-15.00, 7.08] t 1524s
+12:58:30 round 31 seeds 2125-2128 rates [10.1794, 1.5741, 1.4585, 1.4665] frac 0.797 low 7741 high 160 runaway 1 gain 0.155 bias mean 3.30 [-15.00, 7.07] t 1577s
+12:59:14 round 32 seeds 2129-2132 rates [1.3125, 1.3378, 1.3671, 1.335] frac 0.717 low 10951 high 47 runaway 0 gain 0.162 bias mean 3.38 [-15.00, 7.07] t 1621s
+12:59:58 round 33 seeds 2133-2136 rates [1.3695, 1.3867, 1.375, 1.3879] frac 0.720 low 10767 high 103 runaway 0 gain 0.170 bias mean 3.45 [-15.00, 7.07] t 1665s
+13:00:41 round 34 seeds 2137-2140 rates [1.3927, 1.3705, 1.3948, 1.3901] frac 0.726 low 10595 high 46 runaway 0 gain 0.179 bias mean 3.51 [-15.00, 7.06] t 1708s
+13:01:30 round 35 seeds 2141-2144 rates [1.3843, 9.8258, 7.7611, 1.4451] frac 0.730 low 10432 high 60 runaway 2 gain 0.143 bias mean 3.31 [-15.00, 7.06] t 1757s
+13:02:18 round 36 seeds 2145-2148 rates [1.3806, 1.415, 1.3483, 1.3412] frac 0.726 low 10614 high 45 runaway 0 gain 0.150 bias mean 3.37 [-15.00, 7.07] t 1805s
+13:03:04 round 37 seeds 2149-2152 rates [1.3386, 1.3939, 1.361, 1.4286] frac 0.736 low 10100 high 150 runaway 0 gain 0.158 bias mean 3.43 [-15.00, 7.06] t 1851s
+13:03:51 round 38 seeds 2153-2156 rates [1.4125, 1.4213, 1.4001, 1.4688] frac 0.764 low 9105 high 58 runaway 0 gain 0.166 bias mean 3.49 [-15.00, 7.06] t 1898s
+13:04:35 round 39 seeds 2157-2160 rates [1.4664, 1.4112, 1.4623, 6.793] frac 0.754 low 9389 high 195 runaway 1 gain 0.133 bias mean 3.31 [-15.00, 7.06] t 1942s
+13:05:22 round 40 seeds 2161-2164 rates [1.4194, 1.3807, 1.42, 1.4306] frac 0.756 low 9457 high 51 runaway 0 gain 0.139 bias mean 3.37 [-15.00, 7.05] t 1989s
+13:06:09 round 41 seeds 2165-2168 rates [1.446, 1.4138, 1.3666, 1.4301] frac 0.762 low 9210 high 47 runaway 0 gain 0.146 bias mean 3.42 [-15.00, 7.05] t 2036s
+13:06:55 round 42 seeds 2169-2172 rates [1.4244, 1.4205, 7.8003, 1.4326] frac 0.766 low 9048 high 57 runaway 1 gain 0.117 bias mean 3.21 [-15.00, 7.03] t 2082s
+13:07:40 round 43 seeds 2173-2176 rates [1.4119, 1.3487, 1.3549, 1.3714] frac 0.744 low 9885 high 85 runaway 0 gain 0.123 bias mean 3.26 [-15.00, 7.04] t 2127s
+13:08:27 round 44 seeds 2177-2180 rates [1.4386, 1.4042, 1.3423, 1.4002] frac 0.752 low 9551 high 98 runaway 0 gain 0.129 bias mean 3.32 [-15.00, 7.03] t 2174s
+13:09:12 round 45 seeds 2181-2184 rates [1.3829, 1.3521, 1.394, 8.2423] frac 0.743 low 9878 high 112 runaway 1 gain 0.103 bias mean 3.13 [-15.00, 7.03] t 2219s
+13:09:57 round 46 seeds 2185-2188 rates [1.3461, 1.312, 1.3337, 1.3713] frac 0.731 low 10429 high 40 runaway 0 gain 0.108 bias mean 3.18 [-15.00, 7.04] t 2265s
+13:10:50 round 47 seeds 2189-2192 rates [1.3934, 1.3328, 1.4675, 1.3949] frac 0.741 low 10013 high 65 runaway 0 gain 0.114 bias mean 3.22 [-15.00, 7.03] t 2317s
+13:11:32 round 48 seeds 2193-2196 rates [1.3631, 1.3693, 1.3776, 1.418] frac 0.744 low 9907 high 65 runaway 0 gain 0.119 bias mean 3.27 [-15.00, 7.02] t 2359s
+13:12:19 round 49 seeds 2197-2200 rates [1.3561, 1.37, 1.3738, 1.4287] frac 0.747 low 9788 high 64 runaway 0 gain 0.125 bias mean 3.32 [-15.00, 7.02] t 2406s
+13:13:04 round 50 seeds 2201-2204 rates [1.4096, 1.4378, 1.4187, 1.3668] frac 0.760 low 9296 high 52 runaway 0 gain 0.132 bias mean 3.37 [-15.00, 7.02] t 2451s
+13:13:51 round 51 seeds 2205-2208 rates [1.4301, 1.4818, 1.4668, 1.4128] frac 0.778 low 8512 high 123 runaway 0 gain 0.138 bias mean 3.42 [-15.00, 7.02] t 2498s
+13:14:40 round 52 seeds 2209-2212 rates [1.4698, 1.4094, 1.4229, 1.4289] frac 0.775 low 8720 high 42 runaway 0 gain 0.145 bias mean 3.47 [-15.00, 7.02] t 2547s
+13:15:25 round 53 seeds 2213-2216 rates [1.4444, 1.4577, 1.5261, 1.4426] frac 0.793 low 7980 high 60 runaway 0 gain 0.152 bias mean 3.51 [-15.00, 7.02] t 2592s
+13:16:17 round 54 seeds 2217-2220 rates [1.4359, 1.4004, 1.4781, 1.4678] frac 0.793 low 8023 high 40 runaway 0 gain 0.160 bias mean 3.56 [-15.00, 7.03] t 2644s
+13:17:10 round 55 seeds 2221-2224 rates [1.4835, 9.6645, 10.3205, 1.5047] frac 0.800 low 7701 high 82 runaway 2 gain 0.128 bias mean 3.29 [-15.00, 7.03] t 2697s
+13:18:00 round 56 seeds 2225-2228 rates [1.2721, 1.3039, 1.3251, 1.3351] frac 0.706 low 11384 high 49 runaway 0 gain 0.134 bias mean 3.35 [-15.00, 7.03] t 2747s
+13:18:51 round 57 seeds 2229-2232 rates [1.3591, 9.557, 1.4096, 1.3714] frac 0.700 low 11455 high 211 runaway 1 gain 0.108 bias mean 3.16 [-15.00, 7.02] t 2798s
+13:19:34 round 58 seeds 2233-2236 rates [1.3242, 1.4245, 1.4152, 1.3816] frac 0.707 low 11198 high 195 runaway 0 gain 0.113 bias mean 3.21 [-15.00, 7.01] t 2841s
+13:20:25 round 59 seeds 2237-2240 rates [1.422, 1.3281, 1.3369, 1.3997] frac 0.710 low 11128 high 132 runaway 0 gain 0.119 bias mean 3.26 [-15.00, 7.01] t 2892s
+13:21:14 round 60 seeds 2241-2244 rates [1.3118, 1.4273, 1.3619, 1.3689] frac 0.722 low 10732 high 65 runaway 0 gain 0.124 bias mean 3.32 [-15.00, 7.00] t 2941s
+13:22:04 round 61 seeds 2245-2248 rates [1.3524, 1.4318, 1.4121, 1.357] frac 0.721 low 10692 high 175 runaway 0 gain 0.131 bias mean 3.37 [-15.00, 7.00] t 2991s
+13:22:50 round 62 seeds 2249-2252 rates [1.3893, 1.3742, 1.3636, 1.4066] frac 0.744 low 9927 high 42 runaway 0 gain 0.137 bias mean 3.42 [-15.00, 7.01] t 3037s
+13:23:44 round 63 seeds 2253-2256 rates [1.426, 1.4355, 1.4171, 1.4288] frac 0.771 low 8856 high 58 runaway 0 gain 0.144 bias mean 3.47 [-15.00, 7.00] t 3091s
+13:24:28 round 64 seeds 2257-2260 rates [1.4403, 1.4087, 1.4045, 1.4038] frac 0.772 low 8822 high 59 runaway 0 gain 0.151 bias mean 3.53 [-15.00, 7.00] t 3135s
+13:25:19 round 65 seeds 2261-2264 rates [1.4464, 1.4579, 1.4425, 5.3787] frac 0.896 low 863 high 3200 runaway 0 gain 0.159 bias mean 3.51 [-15.00, 7.01] t 3186s
+13:26:08 round 66 seeds 2265-2268 rates [1.4765, 7.8307, 1.5243, 1.4337] frac 0.783 low 8357 high 94 runaway 1 gain 0.127 bias mean 3.30 [-15.00, 7.01] t 3235s
+13:27:01 round 67 seeds 2269-2272 rates [1.3799, 1.3699, 1.4115, 3.6266] frac 0.834 low 4589 high 1868 runaway 0 gain 0.133 bias mean 3.31 [-15.00, 7.02] t 3289s
+13:27:57 round 68 seeds 2273-2276 rates [1.3115, 1.4241, 1.4658, 1.488] frac 0.769 low 8939 high 55 runaway 0 gain 0.140 bias mean 3.36 [-15.00, 7.01] t 3344s
+13:28:49 round 69 seeds 2277-2280 rates [1.4492, 1.4481, 1.4106, 1.3968] frac 0.757 low 9260 high 196 runaway 0 gain 0.147 bias mean 3.41 [-15.00, 7.02] t 3397s
+13:29:39 round 70 seeds 2281-2284 rates [1.4168, 1.5111, 1.4142, 1.4845] frac 0.766 low 8912 high 186 runaway 0 gain 0.154 bias mean 3.47 [-15.00, 7.02] t 3446s
+13:30:27 round 71 seeds 2285-2288 rates [1.4712, 1.3994, 1.4261, 5.1834] frac 0.895 low 1136 high 2947 runaway 0 gain 0.162 bias mean 3.46 [-15.00, 7.03] t 3494s
+13:31:06 round 72 seeds 2289-2292 rates [1.497, 1.4023, 1.4748, 1.4592] frac 0.777 low 8540 high 127 runaway 0 gain 0.170 bias mean 3.51 [-15.00, 7.03] t 3533s
+13:31:44 round 73 seeds 2293-2296 rates [1.4492, 2.4902, 1.5189, 1.4491] frac 0.874 low 4361 high 534 runaway 0 gain 0.179 bias mean 3.52 [-15.00, 7.03] t 3571s
+13:32:25 round 74 seeds 2297-2300 rates [1.5199, 1.4769, 1.4509, 1.4991] frac 0.795 low 7917 high 40 runaway 0 gain 0.188 bias mean 3.57 [-15.00, 7.03] t 3612s
+13:32:25 time limit reached; final validation of the latest biases
+13:32:25 validation final (time limit) on seeds 2990-2999
+13:34:21 validation result: frac 0.884 mean 3.003 runaways 1 meets False
+13:34:21 {
+ "status": "time_limit",
+ "rounds": 75,
+ "compute_wall_min": 62.14211552540461,
+ "tuning_trials": 300,
+ "tuning_runaway_trials": 18,
+ "validation": {
+  "frac_neurons_in_band_groups": 0.8840031885623184,
+  "mean_rate_biased_Hz": 3.0033094191159457,
+  "bias_in_limits": true,
+  "n_runaway": 1,
+  "meets_definition": false,
+  "seeds": [
+   2990,
+   2991,
+   2992,
+   2993,
+   2994,
+   2995,
+   2996,
+   2997,
+   2998,
+   2999
+  ]
+ },
+ "bias_distribution_mV": {
+  "groups_negative": 888,
+  "neurons_negative": 2112,
+  "groups_at_minus15": 41,
+  "groups_at_plus15": 0,
+  "quantiles_by_group": {
+   "0": -15.0,
+   "0.1": -0.106,
+   "0.25": 2.741,
+   "0.5": 3.948,
+   "0.75": 4.457,
+   "0.9": 4.588,
+   "1": 7.03
+  },
+  "mean_neuron_weighted": 3.572645271801482
+ },
+ "kc_mean_rate_Hz_per_trial": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  8.9422,
+  31.9486,
+  11.2283,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "per_trial_readout_spikes": {
+  "2990": {
+   "Scapula": [
+    3,
+    2
+   ],
+   "Roundup": [
+    4,
+    7
+   ],
+   "MN9": [
+    7,
+    5
+   ]
+  },
+  "2991": {
+   "Scapula": [
+    2,
+    3
+   ],
+   "Roundup": [
+    4,
+    5
+   ],
+   "MN9": [
+    8,
+    9
+   ]
+  },
+  "2992": {
+   "Scapula": [
+    1,
+    0
+   ],
+   "Roundup": [
+    1,
+    1
+   ],
+   "MN9": [
+    99,
+    126
+   ]
+  },
+  "2993": {
+   "Scapula": [
+    0,
+    1
+   ],
+   "Roundup": [
+    0,
+    0
+   ],
+   "MN9": [
+    4,
+    5
+   ]
+  },
+  "2994": {
+   "Scapula": [
+    1,
+    1
+   ],
+   "Roundup": [
+    0,
+    0
+   ],
+   "MN9": [
+    51,
+    59
+   ]
+  },
+  "2995": {
+   "Scapula": [
+    0,
+    0
+   ],
+   "Roundup": [
+    0,
+    0
+   ],
+   "MN9": [
+    1,
+    1
+   ]
+  },
+  "2996": {
+   "Scapula": [
+    2,
+    1
+   ],
+   "Roundup": [
+    0,
+    0
+   ],
+   "MN9": [
+    4,
+    3
+   ]
+  },
+  "2997": {
+   "Scapula": [
+    3,
+    0
+   ],
+   "Roundup": [
+    1,
+    1
+   ],
+   "MN9": [
+    1,
+    3
+   ]
+  },
+  "2998": {
+   "Scapula": [
+    1,
+    1
+   ],
+   "Roundup": [
+    2,
+    3
+   ],
+   "MN9": [
+    4,
+    4
+   ]
+  },
+  "2999": {
+   "Scapula": [
+    0,
+    1
+   ],
+   "Roundup": [
+    3,
+    3
+   ],
+   "MN9": [
+    6,
+    5
+   ]
+  }
+ },
+ "per_trial_runaway": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  true,
+  false,
+  false,
+  false,
+  false
+ ],
+ "biased_neurons": 38889,
+ "groups": 8634,
+ "missing_band": {
+  "groups_low": 50,
+  "neurons_low": 107,
+  "groups_high": 1245,
+  "neurons_high": 4404,
+  "low_rate_quantiles_Hz": [
+   0.6,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   0.95,
+   0.975
+  ],
+  "high_rate_quantiles_Hz": [
+   4.0,
+   4.55,
+   5.875,
+   9.1,
+   15.5,
+   24.19,
+   55.75
+  ],
+  "low_groups_at_plus15": 0,
+  "high_groups_at_minus15": 24,
+  "largest_low_groups": {
+   "AVLP465b": [
+    6,
+    0.883,
+    2.57
+   ],
+   "SMP546,SMP547": [
+    4,
+    0.975,
+    2.96
+   ],
+   "CL127": [
+    4,
+    0.975,
+    1.22
+   ],
+   "PVLP104": [
+    4,
+    0.975,
+    2.86
+   ],
+   "CB3372": [
+    4,
+    0.975,
+    4.24
+   ],
+   "CB3399": [
+    3,
+    0.933,
+    4.34
+   ],
+   "SLP073": [
+    2,
+    0.85,
+    3.72
+   ],
+   "SMP390": [
+    2,
+    0.95,
+    3.87
+   ],
+   "PS090b": [
+    2,
+    0.95,
+    1.97
+   ],
+   "PS093": [
+    2,
+    0.95,
+    3.99
+   ]
+  },
+  "largest_high_groups": {
+   "PFNm": [
+    83,
+    5.631,
+    4.04
+   ],
+   "PAM08": [
+    45,
+    8.247,
+    2.72
+   ],
+   "PAM01": [
+    41,
+    5.202,
+    3.34
+   ],
+   "PAM04": [
+    32,
+    7.828,
+    2.71
+   ],
+   "lLN1_bc": [
+    30,
+    48.027,
+    -0.37
+   ],
+   "PAM12": [
+    23,
+    4.752,
+    3.44
+   ],
+   "SMP568": [
+    20,
+    5.405,
+    2.12
+   ],
+   "CB1079": [
+    18,
+    7.206,
+    3.53
+   ],
+   "PAM07": [
+    18,
+    7.694,
+    2.83
+   ],
+   "LHAV4a4": [
+    17,
+    12.776,
+    3.39
+   ]
+  }
+ },
+ "readout_rates_Hz_validation": {
+  "Scapula": {
+   "720575940626826288": 1.3,
+   "720575940624600840": 1.0
+  },
+  "Roundup": {
+   "720575940607272649": 1.5,
+   "720575940623211725": 2.0
+  },
+  "MN9": {
+   "720575940660219265": 18.5,
+   "720575940618238523": 22.0
+  }
+ },
+ "readout_biased": {
+  "Scapula": [
+   true,
+   true
+  ],
+  "Roundup": [
+   true,
+   true
+  ],
+  "MN9": [
+   false,
+   false
+  ]
+ }
+}

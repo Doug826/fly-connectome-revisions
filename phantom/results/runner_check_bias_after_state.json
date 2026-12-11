@@ -1,0 +1,174 @@
+{
+ "brian2": "2.11.0",
+ "bias_term": true,
+ "results": [
+  {
+   "experiment": "phantom",
+   "seed": 101,
+   "spikes_authors": 93,
+   "spikes_runner": 93,
+   "neurons_active": 2,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.8,
+   "seconds_runner": 6.4
+  },
+  {
+   "experiment": "phantom",
+   "seed": 102,
+   "spikes_authors": 98,
+   "spikes_runner": 98,
+   "neurons_active": 2,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.0,
+   "seconds_runner": 3.8
+  },
+  {
+   "experiment": "phantom",
+   "seed": 103,
+   "spikes_authors": 95,
+   "spikes_runner": 95,
+   "neurons_active": 2,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.0,
+   "seconds_runner": 4.3
+  },
+  {
+   "experiment": "roundup",
+   "seed": 101,
+   "spikes_authors": 3454,
+   "spikes_runner": 3454,
+   "neurons_active": 232,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.4,
+   "seconds_runner": 3.8
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via silence_ids",
+   "seed": 101,
+   "spikes_authors": 2762,
+   "spikes_runner": 2762,
+   "spikes_removed_by_silencing": 692,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via cut_pairs",
+   "seed": 101,
+   "spikes_authors": 2762,
+   "spikes_runner": 2762,
+   "spikes_removed_by_silencing": 692,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup",
+   "seed": 102,
+   "spikes_authors": 3483,
+   "spikes_runner": 3483,
+   "neurons_active": 218,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 4.7,
+   "seconds_runner": 3.8
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via silence_ids",
+   "seed": 102,
+   "spikes_authors": 3275,
+   "spikes_runner": 3275,
+   "spikes_removed_by_silencing": 208,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via cut_pairs",
+   "seed": 102,
+   "spikes_authors": 3275,
+   "spikes_runner": 3275,
+   "spikes_removed_by_silencing": 208,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup",
+   "seed": 103,
+   "spikes_authors": 3606,
+   "spikes_runner": 3606,
+   "neurons_active": 218,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 4.3,
+   "seconds_runner": 4.0
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via silence_ids",
+   "seed": 103,
+   "spikes_authors": 3026,
+   "spikes_runner": 3026,
+   "spikes_removed_by_silencing": 580,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "roundup, 3 neurons silenced via cut_pairs",
+   "seed": 103,
+   "spikes_authors": 3026,
+   "spikes_runner": 3026,
+   "spikes_removed_by_silencing": 580,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true
+  },
+  {
+   "experiment": "peacock",
+   "seed": 101,
+   "spikes_authors": 4882,
+   "spikes_runner": 4882,
+   "neurons_active": 544,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.4,
+   "seconds_runner": 4.2
+  },
+  {
+   "experiment": "peacock",
+   "seed": 102,
+   "spikes_authors": 210054,
+   "spikes_runner": 210054,
+   "neurons_active": 8415,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 5.2,
+   "seconds_runner": 4.8
+  },
+  {
+   "experiment": "peacock",
+   "seed": 103,
+   "spikes_authors": 8031,
+   "spikes_runner": 8031,
+   "neurons_active": 587,
+   "only_in_authors": 0,
+   "only_in_runner": 0,
+   "identical": true,
+   "seconds_authors": 4.9,
+   "seconds_runner": 4.1
+  }
+ ]
+}
