@@ -1,7 +1,8 @@
 # Phantom study: runner (phase 1)
 
 The Stage 1 plan was pre-registered before calibration and confirmatory runs, with earlier pilot and runner checks disclosed in the plan. [Archived plan](https://doi.org/10.5281/zenodo.24973937)
-Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. (https://doi.org/10.5281/zenodo.25092009)
+
+Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. [Archived outcome](https://doi.org/10.5281/zenodo.25092009)
 
 I am testing whether Phantom raises MN9 activity through Scapula when the circuit is in a state where that route can work. This first phase adds a runner for the paired experiments and checks it against the authors' model.
 

@@ -131,7 +131,8 @@ A November 2026 preprint by Asis studies odour learning in a whole-brain model b
 ## Next study: Phantom
 
 The Stage 1 plan was pre-registered before calibration and confirmatory runs, with earlier pilot and runner checks disclosed in the plan. [Archived plan](https://doi.org/10.5281/zenodo.24973937)
-Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. (https://doi.org/10.5281/zenodo.25092009)
+
+Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. [Archived outcome](https://doi.org/10.5281/zenodo.25092009)
 
 I have added a [Phantom study runner](phantom/README.md) for paired trials with replayed input events, connection cuts and voltage recording. Its saved checks compare it spike for spike with the authors' code. The voltage check measures Phantom's effect on Scapula in the silent model; it is a check of the runner, not a test of whether that pathway explains feeding. The circuit-state experiments are the next stage.
 
