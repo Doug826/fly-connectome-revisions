@@ -1,0 +1,199 @@
+13:34:26 latch neurons 87, removed from biased set 85; biased 38804 groups 8615
+13:34:27 excitatory groups 5068 of 8615
+13:34:29 network built, elapsed 4 s
+13:35:47 round 0 seeds 6001-6008 rates [1.5369, 9.4191, 1.5759, 1.5377, 1.562, 1.5821, 1.6007, 1.5467] all: frac 0.892 mean 2.545 runaway 1 backoff [955] gain 0.160 MN9 [6, 6, 19, 7, 14, 11, 13, 6] bias mean 3.70 [-15.00, 7.00] t 82s
+13:37:03 round 1 seeds 6009-6016 rates [1.5424, 1.5907, 1.5476, 1.5763, 1.6002, 1.53, 1.5996, 1.5551] all: frac 0.881 mean 1.568 runaway 0 backoff [] gain 0.168 MN9 [11, 2, 22, 12, 22, 5, 4, 10] bias mean 3.73 [-15.00, 7.00] t 159s
+13:38:21 round 2 seeds 6017-6024 rates [1.5685, 1.6333, 1.5592, 1.6037, 1.5882, 1.5694, 1.5782, 1.5907] all: frac 0.890 mean 1.586 runaway 0 backoff [] gain 0.176 MN9 [7, 14, 6, 8, 3, 8, 3, 7] bias mean 3.76 [-15.00, 7.00] t 236s
+13:39:39 round 3 seeds 6025-6032 rates [1.6234, 1.5649, 1.5192, 1.5767, 1.5559, 1.6516, 1.5805, 1.5934] all: frac 0.892 mean 1.583 runaway 0 backoff [] gain 0.185 MN9 [8, 6, 7, 6, 4, 9, 5, 14] bias mean 3.80 [-15.00, 7.00] t 314s
+13:40:57 round 4 seeds 6033-6040 rates [1.646, 1.6518, 1.5858, 1.6209, 1.6018, 1.5609, 1.6299, 1.6265] all: frac 0.901 mean 1.615 runaway 0 backoff [] gain 0.194 MN9 [0, 8, 5, 8, 8, 9, 8, 8] bias mean 3.80 [-15.00, 7.00] t 392s
+13:40:57 validation (converged at round 4) on seeds 6900-6919
+13:44:10 {
+ "status": "success",
+ "rounds": 5,
+ "compute_wall_min": 9.757981411616008,
+ "tuning_trials": 40,
+ "tuning_runaway_trials": 1,
+ "validation": {
+  "frac_neurons_in_band_groups": 0.9053448098134212,
+  "mean_rate_biased_Hz": 1.6264238222863623,
+  "bias_in_limits": true,
+  "n_runaway": 0,
+  "success": true
+ },
+ "missing_band": {
+  "groups_low": 997,
+  "neurons_low": 3619,
+  "groups_high": 26,
+  "neurons_high": 54,
+  "low_groups_at_plus15": 0,
+  "high_groups_at_minus15": 20
+ },
+ "bias_distribution_mV": {
+  "groups_negative": 733,
+  "neurons_negative": 1712,
+  "groups_at_minus15": 34,
+  "groups_at_plus15": 0,
+  "quantiles_by_group": {
+   "0": -15.0,
+   "0.1": 0.708,
+   "0.25": 3.189,
+   "0.5": 4.232,
+   "0.75": 4.534,
+   "0.9": 4.647,
+   "1": 7.001
+  },
+  "mean_neuron_weighted": 3.795601239819638
+ },
+ "largest_high_groups": {
+  "cL21": [
+   4,
+   9.438,
+   -15.0
+  ],
+  "CB1202": [
+   4,
+   4.075,
+   3.83
+  ],
+  "PVLP011": [
+   2,
+   39.325,
+   -15.0
+  ],
+  "PVLP061": [
+   2,
+   4.45,
+   -15.0
+  ],
+  "DNpe056": [
+   2,
+   4.225,
+   -4.17
+  ],
+  "ExR6": [
+   2,
+   5.575,
+   -15.0
+  ],
+  "CL001": [
+   2,
+   6.85,
+   -15.0
+  ],
+  "LHAD1g1": [
+   2,
+   11.8,
+   -15.0
+  ],
+  "AVLP532": [
+   2,
+   13.225,
+   -15.0
+  ],
+  "CB4055": [
+   2,
+   4.475,
+   -2.34
+  ]
+ },
+ "largest_low_groups": {
+  "PAM08": [
+   45,
+   0.188,
+   3.32
+  ],
+  "PAM01": [
+   41,
+   0.234,
+   3.43
+  ],
+  "PAM04": [
+   32,
+   0.203,
+   3.34
+  ],
+  "LHPV5c1": [
+   29,
+   0.283,
+   3.74
+  ],
+  "PAM12": [
+   23,
+   0.274,
+   3.47
+  ],
+  "vDeltaI_a": [
+   21,
+   0.964,
+   4.1
+  ],
+  "PAM05": [
+   21,
+   0.317,
+   3.65
+  ],
+  "LHPV5b1": [
+   20,
+   0.832,
+   4.17
+  ],
+  "LHPV5b3": [
+   20,
+   0.478,
+   4.0
+  ],
+  "SMP568": [
+   20,
+   0.133,
+   3.19
+  ]
+ },
+ "information": {
+  "MN9_mean_summed_spikes": 10.25,
+  "MN9_trials_above_4": 17,
+  "neurons": {
+   "Scapula_720575940626826288": {
+    "mean_rate_Hz": 1.05,
+    "mean_v_minus_threshold_mV": -12.432317560355836,
+    "biased": true
+   },
+   "Scapula_720575940624600840": {
+    "mean_rate_Hz": 1.65,
+    "mean_v_minus_threshold_mV": -12.163630791600522,
+    "biased": true
+   },
+   "Roundup_720575940607272649": {
+    "mean_rate_Hz": 2.15,
+    "mean_v_minus_threshold_mV": -14.153312017317779,
+    "biased": true
+   },
+   "Roundup_720575940623211725": {
+    "mean_rate_Hz": 2.45,
+    "mean_v_minus_threshold_mV": -15.323395639140802,
+    "biased": true
+   },
+   "CB0493_720575940621261296": {
+    "mean_rate_Hz": 1.5,
+    "mean_v_minus_threshold_mV": -11.622928886406104,
+    "biased": true
+   },
+   "CB0493_720575940632252743": {
+    "mean_rate_Hz": 1.75,
+    "mean_v_minus_threshold_mV": -12.68804094934055,
+    "biased": true
+   },
+   "DNge080_720575940609407939": {
+    "mean_rate_Hz": 2.0,
+    "mean_v_minus_threshold_mV": -9.316661431090559,
+    "biased": true
+   },
+   "DNge080_720575940627847752": {
+    "mean_rate_Hz": 1.9,
+    "mean_v_minus_threshold_mV": -10.047004267306752,
+    "biased": true
+   }
+  },
+  "kc_mean_Hz": 0.0,
+  "latch_mean_Hz": 0.6626436781609196
+ }
+}

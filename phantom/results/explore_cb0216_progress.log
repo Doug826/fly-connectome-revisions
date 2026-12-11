@@ -1,0 +1,33 @@
+13:24:31 wiring done; reciprocal pairs >= 102: 93
+13:24:31 stage wiring finished in 7 s
+13:25:00 mech seed 3908: MN9 [98, 127] lock 0.34550000000000003 CB0216 [160, 159]
+13:25:10 mech seed 3913: MN9 [73, 88] lock 0.751 CB0216 [119, 119]
+13:25:19 mech seed 3916: MN9 [96, 120] lock 0.30820000000000003 CB0216 [159, 159]
+13:25:19 stage mech finished in 42 s
+13:25:56 tests base_3908: MN9 [98, 127] CB0216 [160, 159] biased 1.617
+13:26:05 tests base_3913: MN9 [73, 88] CB0216 [119, 119] biased 1.616
+13:26:15 tests base_3916: MN9 [96, 120] CB0216 [159, 159] biased 1.651
+13:26:25 tests base_3900: MN9 [4, 5] CB0216 [0, 0] biased 1.575
+13:26:35 tests base_3901: MN9 [4, 1] CB0216 [0, 0] biased 1.592
+13:26:45 tests base_3902: MN9 [0, 4] CB0216 [0, 0] biased 1.555
+13:26:55 tests a_3908: MN9 [8, 3] CB0216 [0, 0] biased 1.497
+13:27:04 tests a_3913: MN9 [3, 1] CB0216 [0, 0] biased 1.549
+13:27:14 tests a_3916: MN9 [8, 4] CB0216 [0, 0] biased 1.604
+13:27:23 tests a_3900: MN9 [4, 5] CB0216 [0, 0] biased 1.575
+13:27:33 tests a_3901: MN9 [4, 1] CB0216 [0, 0] biased 1.592
+13:27:42 tests a_3902: MN9 [0, 4] CB0216 [0, 0] biased 1.555
+13:27:52 tests b_3908: MN9 [8, 3] CB0216 [0, 0] biased 1.497
+13:28:01 tests b_3913: MN9 [3, 1] CB0216 [0, 1] biased 1.549
+13:28:10 tests b_3916: MN9 [8, 4] CB0216 [0, 0] biased 1.604
+13:28:20 tests b_3900: MN9 [4, 5] CB0216 [0, 0] biased 1.575
+13:28:30 tests b_3901: MN9 [4, 1] CB0216 [0, 0] biased 1.592
+13:28:39 tests b_3902: MN9 [0, 4] CB0216 [0, 0] biased 1.555
+13:28:48 tests c_latch_3908: MN9 [3, 6] CB0216 [0, 0] biased 1.584
+13:28:58 tests c_latch_3913: MN9 [10, 4] CB0216 [0, 0] biased 1.556
+13:29:07 tests c_latch_3916: MN9 [5, 3] CB0216 [0, 0] biased 1.575
+13:29:17 tests c_latch_3900: MN9 [5, 2] CB0216 [0, 0] biased 1.567
+13:29:27 tests c_latch_3901: MN9 [9, 5] CB0216 [0, 0] biased 1.576
+13:29:36 tests c_latch_3902: MN9 [3, 1] CB0216 [0, 0] biased 1.530
+13:29:36 stage tests finished in 239 s
+13:29:55 silent: {"note": "Authors' silent model (no bias, no noise, every neuron starts at rest), Roundup pair stimulated at 50 Hz for 1 s via the runner (as check_runner.py), 1 s trial, one trial, seed 7001 for the input trains.", "seed": 7001, "n_input_events": 108, "total_spikes": 4319, "neurons_active": 228, "CB0216_spikes": [0, 0], "CB0216_first_spike_s": [null, null], "MN9_spikes": [87, 88], "Roundup_spikes": [82, 82], "Scapula_spikes": [10, 17]}
+13:29:55 stage silent finished in 11 s
