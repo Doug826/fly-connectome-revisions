@@ -1,17 +1,26 @@
 """One-command review check for this repository.
 
     python scripts/check.py
+    python scripts/check.py --add-to-manifest PATH   (see below)
 
 Needs: python with numpy, pandas, pyarrow, brian2==2.11.0, cython; git; GitHub
 access the first time (nothing else is downloaded, no keys, no cost).
-Takes about 6 minutes on 2 CPUs. Exit code 0 = every step passed, 1 = a step
-failed, 2 = the inputs could not be found or fetched.
+Takes about 3-4 minutes on 2 CPUs with a warm cache (measured about 3.2 minutes; the
+first run also clones the inputs). Exit code 0 = every step passed, 1 = a step
+failed, 2 = the inputs could not be found, fetched or verified.
 
 Steps:
+  0. frozen files unchanged: every file listed in scripts/check_manifest.sha256
+     (phantom/prereg/* and the phantom/results/* files of origin/main when the
+     manifest was made) has the same sha256. A changed or missing file fails. A new
+     file under those folders is reported as new and is not a failure.
   1. wiring_choices.py regenerates phantom/prereg/wiring_choices.json byte for byte.
-  2. check_state.py passes: biased set and groups 44,066 / 8,645 (STAGE1), seeded
-     state and noise replay identically, noise path, same-seed trials identical.
-  3. The amended biased set and groups are 38,804 / 8,615 (AMENDMENT1).
+  2. check_state.py passes. It reports 9 checks; 7 are substantive (biased set and
+     groups 44,066 / 8,645 per STAGE1, starting voltages, noise events, two
+     conditions, noise path off equivalence, noise reaches only biased, same
+     condition twice). sanity_run and wall_time always pass and are informational.
+  3. "amended set": imports phantom/exploratory/calib_nolatch.py and checks the
+     amended biased set and groups are 38,804 / 8,615 (AMENDMENT1).
   4. check_runner.py at seed 102 (phantom, roundup, roundup with 3 neurons silenced
      by two routes, peacock with about 210,000 spikes): the runner matches the
      authors' run_trial() spike for spike.
@@ -25,8 +34,21 @@ Inputs (the authors' model code and data are not in this repo):
                     repo is cloned into the cache.
   FLY_CHECK_CACHE   cache folder (default: .cache/fly-check in the repo, git-ignored).
 
-Nothing in the repo is written: outputs go to a temporary folder.
+Input pinning: the authors' repo must be at the pinned commit and clean (no changed
+files), and the five input files used (model.py, the two data files, the pickle and
+the annotations TSV) must match the sha256 recorded below. A folder without .git is
+accepted only if those hashes match. Any mismatch exits 2.
+
+Frozen manifest: to add a new results file on purpose, run
+    python scripts/check.py --add-to-manifest phantom/results/NEW_FILE
+which appends its hash to scripts/check_manifest.sha256; commit that change. An
+existing entry must not be changed without an amendment (a dated file in
+phantom/prereg/) or a clear stated reason in the commit message.
+
+Writes no tracked file: outputs go to a temporary folder. Clones are cached in
+.cache/ and Python writes __pycache__; both are git-ignored.
 """
+import hashlib
 import json
 import os
 import subprocess
@@ -42,10 +64,61 @@ ANNOT_URL = 'https://github.com/flyconnectome/flywire_annotations'
 ANNOT_SHA = 'a83b2776d60d5764cef36b927f5f9679c16c47a2'
 ANNOT_REL = 'supplemental_files/Supplemental_file1_neuron_annotations.tsv'
 RUNNER_SEED = '102'
+MANIFEST = ROOT / 'scripts' / 'check_manifest.sha256'
+FROZEN_DIRS = ('phantom/prereg', 'phantom/results')
+# sha256 of the input files, recorded from the pinned clones (STAGE1.md lists the two data hashes).
+INPUT_SHA256 = {
+    'comp': 'bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311',
+    'con': 'efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347',
+    'sez': '2bc5a2a8289924f2de39a8e68bdc07025cb6d6c6c6ddc83a973c0cace7cec2ce',
+    'model': 'fc45837d7122c6ce2a7f3f2f23c515992e4b232aadb919efabb72337fac88e4e',
+    'annot': 'b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd',
+}
+# informational checks inside check_state.py: they always pass
+STATE_INFO = ('sanity_run', 'wall_time')
 
 
 class InputError(Exception):
     pass
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def read_manifest():
+    out = {}
+    for line in MANIFEST.read_text().splitlines():
+        if line.strip():
+            digest, rel = line.split(None, 1)
+            out[rel.strip()] = digest
+    return out
+
+
+def frozen_files():
+    r = subprocess.run(['git', 'ls-files', *FROZEN_DIRS], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode == 0 and r.stdout.strip():
+        return sorted(r.stdout.splitlines())
+    return sorted(str(p.relative_to(ROOT)).replace(os.sep, '/') for d in FROZEN_DIRS
+                  for p in (ROOT / d).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+
+
+def add_to_manifest(path):
+    rel = str(Path(path).resolve().relative_to(ROOT)).replace(os.sep, '/')
+    if not rel.startswith(FROZEN_DIRS) or not (ROOT / rel).is_file():
+        print(f'{rel}: not a file under {" or ".join(FROZEN_DIRS)}')
+        return 2
+    if rel in read_manifest():
+        print(f'{rel} is already in the manifest; changing an entry needs an amendment or a stated reason')
+        return 2
+    with open(MANIFEST, 'a') as f:
+        f.write(f'{sha256(ROOT / rel)}  {rel}\n')
+    print(f'added {rel}; commit scripts/check_manifest.sha256')
+    return 0
 
 
 def git(*args, cwd=None):
@@ -69,8 +142,6 @@ def locate():
     env = os.environ.get('FLY_AUTHORS_REPO')
     if env:
         repo = Path(env)
-        if (repo / '.git').exists() and git('rev-parse', 'HEAD', cwd=repo) != AUTHORS_SHA:
-            raise InputError(f'{repo} is not at the pinned commit {AUTHORS_SHA[:7]}')
     else:
         repo = cache / 'shiu'
         fetch(AUTHORS_URL, AUTHORS_SHA, repo)
@@ -85,6 +156,15 @@ def locate():
     for k, p in need.items():
         if not p.is_file():
             raise InputError(f'missing {k}: {p}')
+    if (repo / '.git').exists():
+        if git('rev-parse', 'HEAD', cwd=repo) != AUTHORS_SHA:
+            raise InputError(f'{repo} is not at the pinned commit {AUTHORS_SHA[:7]}')
+        if git('status', '--porcelain', '--untracked-files=no', cwd=repo):
+            raise InputError(f'{repo} has changed tracked files; use a clean checkout')
+    for k, want in INPUT_SHA256.items():  # also the only check for a folder without .git
+        got = sha256(need[k])
+        if got != want:
+            raise InputError(f'{need[k]} has sha256 {got[:12]}..., expected {want[:12]}...')
     return {k: str(p) for k, p in need.items()} | {'repo': str(repo)}
 
 
@@ -93,6 +173,23 @@ def run(cmd, log):
     with open(log, 'w') as f:
         rc = subprocess.run(cmd, cwd=ROOT, stdout=f, stderr=subprocess.STDOUT).returncode
     return rc, time.time() - t0
+
+
+def step_frozen(p, tmp):
+    t0 = time.time()
+    man = read_manifest()
+    bad = []
+    for rel, want in man.items():
+        f = ROOT / rel
+        if not f.is_file():
+            bad.append(f'missing {rel}')
+        elif sha256(f) != want:
+            bad.append(f'changed {rel}')
+    new = [r for r in frozen_files() if r not in man]
+    note = f'; {len(new)} new file(s) not in manifest: {", ".join(new)}' if new else ''
+    if bad:
+        return False, f'{len(bad)} frozen file(s) differ: {"; ".join(bad)}', time.time() - t0
+    return True, f'{len(man)} frozen files match the manifest{note}', time.time() - t0
 
 
 def step_wiring(p, tmp):
@@ -118,7 +215,8 @@ def step_state(p, tmp):
         bs = res['checks'].get('biased_set', {})
         ok = rc == 0 and res.get('all_pass') and not bad \
             and (bs.get('neurons_biased'), bs.get('groups')) == (44066, 8645)
-        why = (f'{len(res["checks"])} checks pass; biased set {bs.get("neurons_biased"):,} '
+        sub = [k for k in res['checks'] if k not in STATE_INFO]
+        why = (f'{len(sub)} substantive checks pass (plus informational {", ".join(STATE_INFO)}); biased set {bs.get("neurons_biased"):,} '
                f'in {bs.get("groups"):,} groups' if ok else f'failed checks: {bad or rc}')
     return bool(ok), why, dt
 
@@ -135,6 +233,8 @@ def step_amended(p, tmp):
     t0 = time.time()
     r = subprocess.run([sys.executable, '-c', code], cwd=ROOT, capture_output=True, text=True)
     dt = time.time() - t0
+    if r.returncode != 0:
+        return False, f'amended-set subprocess exit {r.returncode}: {r.stderr.strip()[-200:]}', dt
     try:
         got = json.loads(r.stdout.strip().splitlines()[-1])
     except Exception:
@@ -158,6 +258,8 @@ def step_runner(p, tmp):
 
 
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] == '--add-to-manifest':
+        return add_to_manifest(sys.argv[2])
     t_all = time.time()
     print('fly-connectome-revisions check')
     try:
@@ -168,7 +270,8 @@ def main():
     print(f'  authors repo: {p["repo"]}\n  annotations:  {p["annot"]}', flush=True)
     results = []
     with tempfile.TemporaryDirectory(prefix='fly-check-') as tmp:
-        for name, fn in [('wiring_choices reproduces json', step_wiring),
+        for name, fn in [('frozen files unchanged', step_frozen),
+                         ('wiring_choices reproduces json', step_wiring),
                          ('state check (44,066 / 8,645, seeding)', step_state),
                          ('amended set (38,804 / 8,615)', step_amended),
                          ('runner vs authors, seed 102', step_runner)]:
