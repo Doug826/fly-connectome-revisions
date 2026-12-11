@@ -149,8 +149,8 @@ def main():
     keep = ~np.isin(b0['ids'], lat)
     bids, bgroups = b0['ids'][keep], b0['groups'][keep]
     glabels, ginv = np.unique(bgroups.to_numpy().astype(str), return_inverse=True)
-    if len(bids) != N_BIASED or len(glabels) != N_GROUPS or len(lat) != 85:
-        sys.exit(f'STOP: counts differ: biased {len(bids)}, groups {len(glabels)}, latch {len(lat)}')
+    if len(bids) != N_BIASED or len(glabels) != N_GROUPS or int((~keep).sum()) != 85:
+        sys.exit(f'STOP: counts differ: biased {len(bids)}, groups {len(glabels)}, latch removed {int((~keep).sum())}')
     isb = np.isin(ids, bids)
     bias = np.load(cn.BIAS_PATH)
     assert len(bias) == len(glabels)
@@ -193,7 +193,8 @@ def main():
                   rec['wall_s'], flush=True)
     out = compute(done)
     out['state'] = {'bias_file': cn.BIAS_PATH.as_posix(), 'sha256': sha, 'biased_neurons': int(len(bids)),
-                    'groups': int(len(glabels)), 'latch_neurons': int(len(lat)),
+                    'groups': int(len(glabels)), 'latch_neurons_removed_from_biased': int((~keep).sum()),
+                    'latch_ids_listed': int(len(lat)),
                     'silence_mechanism': 'Trial.silence_ids (runner.py): all output synapses of both '
                                          'Scapula neurons set to zero'}
     OUT.write_text(json.dumps(out, indent=1))
