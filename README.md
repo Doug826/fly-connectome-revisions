@@ -128,13 +128,17 @@ This project adds recovery of changed neuron IDs, 30 trials per condition, and a
 A November 2026 preprint by Asis studies odour learning in a whole-brain model based on Shiu et al.'s. Its v783 validation drops connections with fewer than five synapses and flips the signs of 44 antennal-lobe neurons, reporting reproduction of 8 of 13 benchmark results. Those model changes need to be considered when comparing its results with the original. [Preprint](https://arxiv.org/abs/2611.09930)
 
 
-## Next study: Phantom
+## Phantom study
 
 The Stage 1 plan was pre-registered before calibration and confirmatory runs, with earlier pilot and runner checks disclosed in the plan. [Archived plan](https://doi.org/10.5281/zenodo.24973937)
 
 Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. [Archived outcome](https://doi.org/10.5281/zenodo.25092009)
 
-I have added a [Phantom study runner](phantom/README.md) for paired trials with replayed input events, connection cuts and voltage recording. Its saved checks compare it spike for spike with the authors' code. The voltage check measures Phantom's effect on Scapula in the silent model; it is a check of the runner, not a test of whether that pathway explains feeding. The circuit-state experiments are the next stage.
+Amendment 1: openly listed changes to the resting state and one gate check, registered before the gate was run. [Archived amendment](https://doi.org/10.5281/zenodo.25093506)
+
+Gate outcome: the amended resting state failed the pre-registered gate. 6 of 100 trials ran away, against a limit of 5, and silencing Scapula raised MN9 by only 0.7 spikes. The study stops here, and Phantom was not tested. [Archived gate outcome](https://doi.org/10.5281/zenodo.25189364)
+
+I have added a [Phantom study runner](phantom/README.md) for paired trials with replayed input events, connection cuts and voltage recording. Its saved checks compare it spike for spike with the authors' code. The voltage check measures Phantom's effect on Scapula in the silent model; it is a check of the runner, not a test of whether that pathway explains feeding. The circuit-state work is in the gate outcome above.
 
 ## Repository contents
 
