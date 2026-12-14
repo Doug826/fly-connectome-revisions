@@ -4,6 +4,10 @@ The Stage 1 plan was pre-registered before calibration and confirmatory runs, wi
 
 Stage 1 outcome: no resting state could be calibrated, so Phantom was not tested. [Archived outcome](https://doi.org/10.5281/zenodo.25092009)
 
+Amendment 1: openly listed changes to the resting state and one gate check, registered before the gate was run. [Archived amendment](https://doi.org/10.5281/zenodo.25093506)
+
+Gate outcome: the amended resting state failed the pre-registered gate. 6 of 100 trials ran away, against a limit of 5, and silencing Scapula raised MN9 by only 0.7 spikes. The study stops here, and Phantom was not tested. [Archived gate outcome](https://doi.org/10.5281/zenodo.25189364)
+
 I am testing whether Phantom raises MN9 activity through Scapula when the circuit is in a state where that route can work. This first phase adds a runner for the paired experiments and checks it against the authors' model.
 
 ## Runner and checks
